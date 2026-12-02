@@ -1,0 +1,2323 @@
+season,round,raceName,circuitId,driverCode,constructorName,grid,position,positionText,points,status,finished,won,from_pole,race_id
+2022,1,Bahrain Grand Prix,bahrain,LEC,Ferrari,1,1,1,26.0,Finished,1,1,1,202201
+2022,1,Bahrain Grand Prix,bahrain,SAI,Ferrari,3,2,2,18.0,Finished,1,0,0,202201
+2022,1,Bahrain Grand Prix,bahrain,HAM,Mercedes,5,3,3,15.0,Finished,1,0,0,202201
+2022,1,Bahrain Grand Prix,bahrain,RUS,Mercedes,9,4,4,12.0,Finished,1,0,0,202201
+2022,1,Bahrain Grand Prix,bahrain,MAG,Haas F1 Team,7,5,5,10.0,Finished,1,0,0,202201
+2022,1,Bahrain Grand Prix,bahrain,BOT,Alfa Romeo,6,6,6,8.0,Finished,1,0,0,202201
+2022,1,Bahrain Grand Prix,bahrain,OCO,Alpine F1 Team,11,7,7,6.0,Finished,1,0,0,202201
+2022,1,Bahrain Grand Prix,bahrain,TSU,AlphaTauri,16,8,8,4.0,Finished,1,0,0,202201
+2022,1,Bahrain Grand Prix,bahrain,ALO,Alpine F1 Team,8,9,9,2.0,Finished,1,0,0,202201
+2022,1,Bahrain Grand Prix,bahrain,ZHO,Alfa Romeo,15,10,10,1.0,Finished,1,0,0,202201
+2022,1,Bahrain Grand Prix,bahrain,MSC,Haas F1 Team,12,11,11,0.0,Finished,1,0,0,202201
+2022,1,Bahrain Grand Prix,bahrain,STR,Aston Martin,19,12,12,0.0,Finished,1,0,0,202201
+2022,1,Bahrain Grand Prix,bahrain,ALB,Williams,14,13,13,0.0,Finished,1,0,0,202201
+2022,1,Bahrain Grand Prix,bahrain,RIC,McLaren,18,14,14,0.0,Finished,1,0,0,202201
+2022,1,Bahrain Grand Prix,bahrain,NOR,McLaren,13,15,15,0.0,Finished,1,0,0,202201
+2022,1,Bahrain Grand Prix,bahrain,LAT,Williams,20,16,16,0.0,Finished,1,0,0,202201
+2022,1,Bahrain Grand Prix,bahrain,HUL,Aston Martin,17,17,17,0.0,Finished,1,0,0,202201
+2022,1,Bahrain Grand Prix,bahrain,PER,Red Bull,4,18,18,0.0,Fuel pressure,1,0,0,202201
+2022,1,Bahrain Grand Prix,bahrain,VER,Red Bull,2,19,19,0.0,Fuel pressure,1,0,0,202201
+2022,1,Bahrain Grand Prix,bahrain,GAS,AlphaTauri,10,20,R,0.0,Power Unit,0,0,0,202201
+2022,2,Saudi Arabian Grand Prix,jeddah,VER,Red Bull,4,1,1,25.0,Finished,1,1,0,202202
+2022,2,Saudi Arabian Grand Prix,jeddah,LEC,Ferrari,2,2,2,19.0,Finished,1,0,0,202202
+2022,2,Saudi Arabian Grand Prix,jeddah,SAI,Ferrari,3,3,3,15.0,Finished,1,0,0,202202
+2022,2,Saudi Arabian Grand Prix,jeddah,PER,Red Bull,1,4,4,12.0,Finished,1,0,1,202202
+2022,2,Saudi Arabian Grand Prix,jeddah,RUS,Mercedes,6,5,5,10.0,Finished,1,0,0,202202
+2022,2,Saudi Arabian Grand Prix,jeddah,OCO,Alpine F1 Team,5,6,6,8.0,Finished,1,0,0,202202
+2022,2,Saudi Arabian Grand Prix,jeddah,NOR,McLaren,11,7,7,6.0,Finished,1,0,0,202202
+2022,2,Saudi Arabian Grand Prix,jeddah,GAS,AlphaTauri,9,8,8,4.0,Finished,1,0,0,202202
+2022,2,Saudi Arabian Grand Prix,jeddah,MAG,Haas F1 Team,10,9,9,2.0,Finished,1,0,0,202202
+2022,2,Saudi Arabian Grand Prix,jeddah,HAM,Mercedes,15,10,10,1.0,Finished,1,0,0,202202
+2022,2,Saudi Arabian Grand Prix,jeddah,ZHO,Alfa Romeo,12,11,11,0.0,Finished,1,0,0,202202
+2022,2,Saudi Arabian Grand Prix,jeddah,HUL,Aston Martin,17,12,12,0.0,Finished,1,0,0,202202
+2022,2,Saudi Arabian Grand Prix,jeddah,STR,Aston Martin,13,13,13,0.0,+1 Lap,1,0,0,202202
+2022,2,Saudi Arabian Grand Prix,jeddah,ALB,Williams,16,14,14,0.0,Collision damage,1,0,0,202202
+2022,2,Saudi Arabian Grand Prix,jeddah,BOT,Alfa Romeo,8,15,R,0.0,Cooling system,0,0,0,202202
+2022,2,Saudi Arabian Grand Prix,jeddah,ALO,Alpine F1 Team,7,16,R,0.0,Water pump,0,0,0,202202
+2022,2,Saudi Arabian Grand Prix,jeddah,RIC,McLaren,14,17,R,0.0,Gearbox,0,0,0,202202
+2022,2,Saudi Arabian Grand Prix,jeddah,LAT,Williams,18,18,R,0.0,Accident,0,0,0,202202
+2022,2,Saudi Arabian Grand Prix,jeddah,TSU,AlphaTauri,19,19,R,0.0,Power Unit,0,0,0,202202
+2022,2,Saudi Arabian Grand Prix,jeddah,MSC,Haas F1 Team,20,20,W,0.0,Withdrew,0,0,0,202202
+2022,3,Australian Grand Prix,albert_park,LEC,Ferrari,1,1,1,26.0,Finished,1,1,1,202203
+2022,3,Australian Grand Prix,albert_park,PER,Red Bull,3,2,2,18.0,Finished,1,0,0,202203
+2022,3,Australian Grand Prix,albert_park,RUS,Mercedes,6,3,3,15.0,Finished,1,0,0,202203
+2022,3,Australian Grand Prix,albert_park,HAM,Mercedes,5,4,4,12.0,Finished,1,0,0,202203
+2022,3,Australian Grand Prix,albert_park,NOR,McLaren,4,5,5,10.0,Finished,1,0,0,202203
+2022,3,Australian Grand Prix,albert_park,RIC,McLaren,7,6,6,8.0,Finished,1,0,0,202203
+2022,3,Australian Grand Prix,albert_park,OCO,Alpine F1 Team,8,7,7,6.0,Finished,1,0,0,202203
+2022,3,Australian Grand Prix,albert_park,BOT,Alfa Romeo,12,8,8,4.0,Finished,1,0,0,202203
+2022,3,Australian Grand Prix,albert_park,GAS,AlphaTauri,11,9,9,2.0,Finished,1,0,0,202203
+2022,3,Australian Grand Prix,albert_park,ALB,Williams,20,10,10,1.0,Finished,1,0,0,202203
+2022,3,Australian Grand Prix,albert_park,ZHO,Alfa Romeo,14,11,11,0.0,Finished,1,0,0,202203
+2022,3,Australian Grand Prix,albert_park,STR,Aston Martin,19,12,12,0.0,Finished,1,0,0,202203
+2022,3,Australian Grand Prix,albert_park,MSC,Haas F1 Team,15,13,13,0.0,+1 Lap,1,0,0,202203
+2022,3,Australian Grand Prix,albert_park,MAG,Haas F1 Team,16,14,14,0.0,+1 Lap,1,0,0,202203
+2022,3,Australian Grand Prix,albert_park,TSU,AlphaTauri,13,15,15,0.0,+1 Lap,1,0,0,202203
+2022,3,Australian Grand Prix,albert_park,LAT,Williams,18,16,16,0.0,+1 Lap,1,0,0,202203
+2022,3,Australian Grand Prix,albert_park,ALO,Alpine F1 Team,10,17,17,0.0,+1 Lap,1,0,0,202203
+2022,3,Australian Grand Prix,albert_park,VER,Red Bull,2,18,R,0.0,Fuel leak,0,0,0,202203
+2022,3,Australian Grand Prix,albert_park,VET,Aston Martin,17,19,R,0.0,Accident,0,0,0,202203
+2022,3,Australian Grand Prix,albert_park,SAI,Ferrari,9,20,R,0.0,Spun off,0,0,0,202203
+2022,4,Emilia Romagna Grand Prix,imola,VER,Red Bull,1,1,1,26.0,Finished,1,1,1,202204
+2022,4,Emilia Romagna Grand Prix,imola,PER,Red Bull,3,2,2,18.0,Finished,1,0,0,202204
+2022,4,Emilia Romagna Grand Prix,imola,NOR,McLaren,5,3,3,15.0,Finished,1,0,0,202204
+2022,4,Emilia Romagna Grand Prix,imola,RUS,Mercedes,11,4,4,12.0,Finished,1,0,0,202204
+2022,4,Emilia Romagna Grand Prix,imola,BOT,Alfa Romeo,7,5,5,10.0,Finished,1,0,0,202204
+2022,4,Emilia Romagna Grand Prix,imola,LEC,Ferrari,2,6,6,8.0,Finished,1,0,0,202204
+2022,4,Emilia Romagna Grand Prix,imola,TSU,AlphaTauri,12,7,7,6.0,Finished,1,0,0,202204
+2022,4,Emilia Romagna Grand Prix,imola,VET,Aston Martin,13,8,8,4.0,Finished,1,0,0,202204
+2022,4,Emilia Romagna Grand Prix,imola,MAG,Haas F1 Team,8,9,9,2.0,Finished,1,0,0,202204
+2022,4,Emilia Romagna Grand Prix,imola,STR,Aston Martin,15,10,10,1.0,+1 Lap,1,0,0,202204
+2022,4,Emilia Romagna Grand Prix,imola,ALB,Williams,18,11,11,0.0,+1 Lap,1,0,0,202204
+2022,4,Emilia Romagna Grand Prix,imola,GAS,AlphaTauri,17,12,12,0.0,+1 Lap,1,0,0,202204
+2022,4,Emilia Romagna Grand Prix,imola,HAM,Mercedes,14,13,13,0.0,+1 Lap,1,0,0,202204
+2022,4,Emilia Romagna Grand Prix,imola,OCO,Alpine F1 Team,16,14,14,0.0,+1 Lap,1,0,0,202204
+2022,4,Emilia Romagna Grand Prix,imola,ZHO,Alfa Romeo,20,15,15,0.0,+1 Lap,1,0,0,202204
+2022,4,Emilia Romagna Grand Prix,imola,LAT,Williams,19,16,16,0.0,+1 Lap,1,0,0,202204
+2022,4,Emilia Romagna Grand Prix,imola,MSC,Haas F1 Team,10,17,17,0.0,+1 Lap,1,0,0,202204
+2022,4,Emilia Romagna Grand Prix,imola,RIC,McLaren,6,18,18,0.0,+1 Lap,1,0,0,202204
+2022,4,Emilia Romagna Grand Prix,imola,ALO,Alpine F1 Team,9,19,R,0.0,Collision damage,0,0,0,202204
+2022,4,Emilia Romagna Grand Prix,imola,SAI,Ferrari,4,20,R,0.0,Collision,0,0,0,202204
+2022,5,Miami Grand Prix,miami,VER,Red Bull,3,1,1,26.0,Finished,1,1,0,202205
+2022,5,Miami Grand Prix,miami,LEC,Ferrari,1,2,2,18.0,Finished,1,0,1,202205
+2022,5,Miami Grand Prix,miami,SAI,Ferrari,2,3,3,15.0,Finished,1,0,0,202205
+2022,5,Miami Grand Prix,miami,PER,Red Bull,4,4,4,12.0,Finished,1,0,0,202205
+2022,5,Miami Grand Prix,miami,RUS,Mercedes,12,5,5,10.0,Finished,1,0,0,202205
+2022,5,Miami Grand Prix,miami,HAM,Mercedes,6,6,6,8.0,Finished,1,0,0,202205
+2022,5,Miami Grand Prix,miami,BOT,Alfa Romeo,5,7,7,6.0,Finished,1,0,0,202205
+2022,5,Miami Grand Prix,miami,OCO,Alpine F1 Team,20,8,8,4.0,Finished,1,0,0,202205
+2022,5,Miami Grand Prix,miami,ALB,Williams,18,9,9,2.0,Finished,1,0,0,202205
+2022,5,Miami Grand Prix,miami,STR,Aston Martin,21,10,10,1.0,Finished,1,0,0,202205
+2022,5,Miami Grand Prix,miami,ALO,Alpine F1 Team,11,11,11,0.0,Finished,1,0,0,202205
+2022,5,Miami Grand Prix,miami,TSU,AlphaTauri,9,12,12,0.0,Finished,1,0,0,202205
+2022,5,Miami Grand Prix,miami,RIC,McLaren,14,13,13,0.0,Finished,1,0,0,202205
+2022,5,Miami Grand Prix,miami,LAT,Williams,19,14,14,0.0,Finished,1,0,0,202205
+2022,5,Miami Grand Prix,miami,MSC,Haas F1 Team,15,15,15,0.0,Finished,1,0,0,202205
+2022,5,Miami Grand Prix,miami,MAG,Haas F1 Team,16,16,16,0.0,Front wing,1,0,0,202205
+2022,5,Miami Grand Prix,miami,VET,Aston Martin,21,17,17,0.0,Collision,1,0,0,202205
+2022,5,Miami Grand Prix,miami,GAS,AlphaTauri,7,18,R,0.0,Suspension,0,0,0,202205
+2022,5,Miami Grand Prix,miami,NOR,McLaren,8,19,R,0.0,Collision,0,0,0,202205
+2022,5,Miami Grand Prix,miami,ZHO,Alfa Romeo,17,20,R,0.0,Water leak,0,0,0,202205
+2022,6,Spanish Grand Prix,catalunya,VER,Red Bull,2,1,1,25.0,Finished,1,1,0,202206
+2022,6,Spanish Grand Prix,catalunya,PER,Red Bull,5,2,2,19.0,Finished,1,0,0,202206
+2022,6,Spanish Grand Prix,catalunya,RUS,Mercedes,4,3,3,15.0,Finished,1,0,0,202206
+2022,6,Spanish Grand Prix,catalunya,SAI,Ferrari,3,4,4,12.0,Finished,1,0,0,202206
+2022,6,Spanish Grand Prix,catalunya,HAM,Mercedes,6,5,5,10.0,Finished,1,0,0,202206
+2022,6,Spanish Grand Prix,catalunya,BOT,Alfa Romeo,7,6,6,8.0,Finished,1,0,0,202206
+2022,6,Spanish Grand Prix,catalunya,OCO,Alpine F1 Team,12,7,7,6.0,Finished,1,0,0,202206
+2022,6,Spanish Grand Prix,catalunya,NOR,McLaren,11,8,8,4.0,Finished,1,0,0,202206
+2022,6,Spanish Grand Prix,catalunya,ALO,Alpine F1 Team,20,9,9,2.0,+1 Lap,1,0,0,202206
+2022,6,Spanish Grand Prix,catalunya,TSU,AlphaTauri,13,10,10,1.0,+1 Lap,1,0,0,202206
+2022,6,Spanish Grand Prix,catalunya,VET,Aston Martin,16,11,11,0.0,+1 Lap,1,0,0,202206
+2022,6,Spanish Grand Prix,catalunya,RIC,McLaren,9,12,12,0.0,+1 Lap,1,0,0,202206
+2022,6,Spanish Grand Prix,catalunya,GAS,AlphaTauri,14,13,13,0.0,+1 Lap,1,0,0,202206
+2022,6,Spanish Grand Prix,catalunya,MSC,Haas F1 Team,10,14,14,0.0,+1 Lap,1,0,0,202206
+2022,6,Spanish Grand Prix,catalunya,STR,Aston Martin,17,15,15,0.0,+1 Lap,1,0,0,202206
+2022,6,Spanish Grand Prix,catalunya,LAT,Williams,19,16,16,0.0,+2 Laps,1,0,0,202206
+2022,6,Spanish Grand Prix,catalunya,MAG,Haas F1 Team,8,17,17,0.0,+2 Laps,1,0,0,202206
+2022,6,Spanish Grand Prix,catalunya,ALB,Williams,18,18,18,0.0,+2 Laps,1,0,0,202206
+2022,6,Spanish Grand Prix,catalunya,ZHO,Alfa Romeo,15,19,R,0.0,Power loss,0,0,0,202206
+2022,6,Spanish Grand Prix,catalunya,LEC,Ferrari,1,20,R,0.0,Turbo,0,0,1,202206
+2022,7,Monaco Grand Prix,monaco,PER,Red Bull,3,1,1,25.0,Finished,1,1,0,202207
+2022,7,Monaco Grand Prix,monaco,SAI,Ferrari,2,2,2,18.0,Finished,1,0,0,202207
+2022,7,Monaco Grand Prix,monaco,VER,Red Bull,4,3,3,15.0,Finished,1,0,0,202207
+2022,7,Monaco Grand Prix,monaco,LEC,Ferrari,1,4,4,12.0,Finished,1,0,1,202207
+2022,7,Monaco Grand Prix,monaco,RUS,Mercedes,6,5,5,10.0,Finished,1,0,0,202207
+2022,7,Monaco Grand Prix,monaco,NOR,McLaren,5,6,6,9.0,Finished,1,0,0,202207
+2022,7,Monaco Grand Prix,monaco,ALO,Alpine F1 Team,7,7,7,6.0,Finished,1,0,0,202207
+2022,7,Monaco Grand Prix,monaco,HAM,Mercedes,8,8,8,4.0,Finished,1,0,0,202207
+2022,7,Monaco Grand Prix,monaco,BOT,Alfa Romeo,12,9,9,2.0,Finished,1,0,0,202207
+2022,7,Monaco Grand Prix,monaco,VET,Aston Martin,9,10,10,1.0,Finished,1,0,0,202207
+2022,7,Monaco Grand Prix,monaco,GAS,AlphaTauri,17,11,11,0.0,Finished,1,0,0,202207
+2022,7,Monaco Grand Prix,monaco,OCO,Alpine F1 Team,10,12,12,0.0,Finished,1,0,0,202207
+2022,7,Monaco Grand Prix,monaco,RIC,McLaren,14,13,13,0.0,Finished,1,0,0,202207
+2022,7,Monaco Grand Prix,monaco,STR,Aston Martin,18,14,14,0.0,Finished,1,0,0,202207
+2022,7,Monaco Grand Prix,monaco,LAT,Williams,19,15,15,0.0,+1 Lap,1,0,0,202207
+2022,7,Monaco Grand Prix,monaco,ZHO,Alfa Romeo,20,16,16,0.0,+1 Lap,1,0,0,202207
+2022,7,Monaco Grand Prix,monaco,TSU,AlphaTauri,11,17,17,0.0,+1 Lap,1,0,0,202207
+2022,7,Monaco Grand Prix,monaco,ALB,Williams,16,18,R,0.0,Mechanical,0,0,0,202207
+2022,7,Monaco Grand Prix,monaco,MSC,Haas F1 Team,15,19,R,0.0,Accident,0,0,0,202207
+2022,7,Monaco Grand Prix,monaco,MAG,Haas F1 Team,13,20,R,0.0,Water pressure,0,0,0,202207
+2022,8,Azerbaijan Grand Prix,baku,VER,Red Bull,3,1,1,25.0,Finished,1,1,0,202208
+2022,8,Azerbaijan Grand Prix,baku,PER,Red Bull,2,2,2,19.0,Finished,1,0,0,202208
+2022,8,Azerbaijan Grand Prix,baku,RUS,Mercedes,5,3,3,15.0,Finished,1,0,0,202208
+2022,8,Azerbaijan Grand Prix,baku,HAM,Mercedes,7,4,4,12.0,Finished,1,0,0,202208
+2022,8,Azerbaijan Grand Prix,baku,GAS,AlphaTauri,6,5,5,10.0,Finished,1,0,0,202208
+2022,8,Azerbaijan Grand Prix,baku,VET,Aston Martin,9,6,6,8.0,Finished,1,0,0,202208
+2022,8,Azerbaijan Grand Prix,baku,ALO,Alpine F1 Team,10,7,7,6.0,Finished,1,0,0,202208
+2022,8,Azerbaijan Grand Prix,baku,RIC,McLaren,12,8,8,4.0,Finished,1,0,0,202208
+2022,8,Azerbaijan Grand Prix,baku,NOR,McLaren,11,9,9,2.0,Finished,1,0,0,202208
+2022,8,Azerbaijan Grand Prix,baku,OCO,Alpine F1 Team,13,10,10,1.0,Finished,1,0,0,202208
+2022,8,Azerbaijan Grand Prix,baku,BOT,Alfa Romeo,15,11,11,0.0,+1 Lap,1,0,0,202208
+2022,8,Azerbaijan Grand Prix,baku,ALB,Williams,17,12,12,0.0,+1 Lap,1,0,0,202208
+2022,8,Azerbaijan Grand Prix,baku,TSU,AlphaTauri,8,13,13,0.0,+1 Lap,1,0,0,202208
+2022,8,Azerbaijan Grand Prix,baku,MSC,Haas F1 Team,20,14,14,0.0,+1 Lap,1,0,0,202208
+2022,8,Azerbaijan Grand Prix,baku,LAT,Williams,18,15,15,0.0,+1 Lap,1,0,0,202208
+2022,8,Azerbaijan Grand Prix,baku,STR,Aston Martin,19,16,16,0.0,Vibrations,1,0,0,202208
+2022,8,Azerbaijan Grand Prix,baku,MAG,Haas F1 Team,16,17,R,0.0,Power Unit,0,0,0,202208
+2022,8,Azerbaijan Grand Prix,baku,ZHO,Alfa Romeo,14,18,R,0.0,Hydraulics,0,0,0,202208
+2022,8,Azerbaijan Grand Prix,baku,LEC,Ferrari,1,19,R,0.0,Power Unit,0,0,1,202208
+2022,8,Azerbaijan Grand Prix,baku,SAI,Ferrari,4,20,R,0.0,Hydraulics,0,0,0,202208
+2022,9,Canadian Grand Prix,villeneuve,VER,Red Bull,1,1,1,25.0,Finished,1,1,1,202209
+2022,9,Canadian Grand Prix,villeneuve,SAI,Ferrari,3,2,2,19.0,Finished,1,0,0,202209
+2022,9,Canadian Grand Prix,villeneuve,HAM,Mercedes,4,3,3,15.0,Finished,1,0,0,202209
+2022,9,Canadian Grand Prix,villeneuve,RUS,Mercedes,8,4,4,12.0,Finished,1,0,0,202209
+2022,9,Canadian Grand Prix,villeneuve,LEC,Ferrari,19,5,5,10.0,Finished,1,0,0,202209
+2022,9,Canadian Grand Prix,villeneuve,OCO,Alpine F1 Team,7,6,6,8.0,Finished,1,0,0,202209
+2022,9,Canadian Grand Prix,villeneuve,BOT,Alfa Romeo,11,7,7,6.0,Finished,1,0,0,202209
+2022,9,Canadian Grand Prix,villeneuve,ZHO,Alfa Romeo,10,8,8,4.0,Finished,1,0,0,202209
+2022,9,Canadian Grand Prix,villeneuve,ALO,Alpine F1 Team,2,9,9,2.0,Finished,1,0,0,202209
+2022,9,Canadian Grand Prix,villeneuve,STR,Aston Martin,17,10,10,1.0,Finished,1,0,0,202209
+2022,9,Canadian Grand Prix,villeneuve,RIC,McLaren,9,11,11,0.0,Finished,1,0,0,202209
+2022,9,Canadian Grand Prix,villeneuve,VET,Aston Martin,16,12,12,0.0,Finished,1,0,0,202209
+2022,9,Canadian Grand Prix,villeneuve,ALB,Williams,12,13,13,0.0,Finished,1,0,0,202209
+2022,9,Canadian Grand Prix,villeneuve,GAS,AlphaTauri,15,14,14,0.0,Finished,1,0,0,202209
+2022,9,Canadian Grand Prix,villeneuve,NOR,McLaren,14,15,15,0.0,Finished,1,0,0,202209
+2022,9,Canadian Grand Prix,villeneuve,LAT,Williams,18,16,16,0.0,Finished,1,0,0,202209
+2022,9,Canadian Grand Prix,villeneuve,MAG,Haas F1 Team,5,17,17,0.0,Finished,1,0,0,202209
+2022,9,Canadian Grand Prix,villeneuve,TSU,AlphaTauri,20,18,R,0.0,Accident,0,0,0,202209
+2022,9,Canadian Grand Prix,villeneuve,MSC,Haas F1 Team,6,19,R,0.0,Engine,0,0,0,202209
+2022,9,Canadian Grand Prix,villeneuve,PER,Red Bull,13,20,R,0.0,Gearbox,0,0,0,202209
+2022,10,British Grand Prix,silverstone,SAI,Ferrari,1,1,1,25.0,Finished,1,1,1,202210
+2022,10,British Grand Prix,silverstone,PER,Red Bull,4,2,2,18.0,Finished,1,0,0,202210
+2022,10,British Grand Prix,silverstone,HAM,Mercedes,5,3,3,16.0,Finished,1,0,0,202210
+2022,10,British Grand Prix,silverstone,LEC,Ferrari,3,4,4,12.0,Finished,1,0,0,202210
+2022,10,British Grand Prix,silverstone,ALO,Alpine F1 Team,7,5,5,10.0,Finished,1,0,0,202210
+2022,10,British Grand Prix,silverstone,NOR,McLaren,6,6,6,8.0,Finished,1,0,0,202210
+2022,10,British Grand Prix,silverstone,VER,Red Bull,2,7,7,6.0,Finished,1,0,0,202210
+2022,10,British Grand Prix,silverstone,MSC,Haas F1 Team,19,8,8,4.0,Finished,1,0,0,202210
+2022,10,British Grand Prix,silverstone,VET,Aston Martin,18,9,9,2.0,Finished,1,0,0,202210
+2022,10,British Grand Prix,silverstone,MAG,Haas F1 Team,17,10,10,1.0,Finished,1,0,0,202210
+2022,10,British Grand Prix,silverstone,STR,Aston Martin,20,11,11,0.0,Finished,1,0,0,202210
+2022,10,British Grand Prix,silverstone,LAT,Williams,10,12,12,0.0,Finished,1,0,0,202210
+2022,10,British Grand Prix,silverstone,RIC,McLaren,14,13,13,0.0,Finished,1,0,0,202210
+2022,10,British Grand Prix,silverstone,TSU,AlphaTauri,13,14,14,0.0,Finished,1,0,0,202210
+2022,10,British Grand Prix,silverstone,OCO,Alpine F1 Team,15,15,R,0.0,Fuel pump,0,0,0,202210
+2022,10,British Grand Prix,silverstone,GAS,AlphaTauri,11,16,R,0.0,Collision damage,0,0,0,202210
+2022,10,British Grand Prix,silverstone,BOT,Alfa Romeo,12,17,R,0.0,Gearbox,0,0,0,202210
+2022,10,British Grand Prix,silverstone,RUS,Mercedes,8,18,R,0.0,Collision,0,0,0,202210
+2022,10,British Grand Prix,silverstone,ZHO,Alfa Romeo,9,19,R,0.0,Collision,0,0,0,202210
+2022,10,British Grand Prix,silverstone,ALB,Williams,16,20,R,0.0,Collision,0,0,0,202210
+2022,11,Austrian Grand Prix,red_bull_ring,LEC,Ferrari,2,1,1,25.0,Finished,1,1,0,202211
+2022,11,Austrian Grand Prix,red_bull_ring,VER,Red Bull,1,2,2,19.0,Finished,1,0,1,202211
+2022,11,Austrian Grand Prix,red_bull_ring,HAM,Mercedes,8,3,3,15.0,Finished,1,0,0,202211
+2022,11,Austrian Grand Prix,red_bull_ring,RUS,Mercedes,4,4,4,12.0,Finished,1,0,0,202211
+2022,11,Austrian Grand Prix,red_bull_ring,OCO,Alpine F1 Team,6,5,5,10.0,Finished,1,0,0,202211
+2022,11,Austrian Grand Prix,red_bull_ring,MSC,Haas F1 Team,9,6,6,8.0,+1 Lap,1,0,0,202211
+2022,11,Austrian Grand Prix,red_bull_ring,NOR,McLaren,10,7,7,6.0,+1 Lap,1,0,0,202211
+2022,11,Austrian Grand Prix,red_bull_ring,MAG,Haas F1 Team,7,8,8,4.0,+1 Lap,1,0,0,202211
+2022,11,Austrian Grand Prix,red_bull_ring,RIC,McLaren,11,9,9,2.0,+1 Lap,1,0,0,202211
+2022,11,Austrian Grand Prix,red_bull_ring,ALO,Alpine F1 Team,19,10,10,1.0,+1 Lap,1,0,0,202211
+2022,11,Austrian Grand Prix,red_bull_ring,BOT,Alfa Romeo,20,11,11,0.0,+1 Lap,1,0,0,202211
+2022,11,Austrian Grand Prix,red_bull_ring,ALB,Williams,15,12,12,0.0,+1 Lap,1,0,0,202211
+2022,11,Austrian Grand Prix,red_bull_ring,STR,Aston Martin,12,13,13,0.0,+1 Lap,1,0,0,202211
+2022,11,Austrian Grand Prix,red_bull_ring,ZHO,Alfa Romeo,13,14,14,0.0,+1 Lap,1,0,0,202211
+2022,11,Austrian Grand Prix,red_bull_ring,GAS,AlphaTauri,14,15,15,0.0,+1 Lap,1,0,0,202211
+2022,11,Austrian Grand Prix,red_bull_ring,TSU,AlphaTauri,16,16,16,0.0,+1 Lap,1,0,0,202211
+2022,11,Austrian Grand Prix,red_bull_ring,VET,Aston Martin,18,17,17,0.0,+1 Lap,1,0,0,202211
+2022,11,Austrian Grand Prix,red_bull_ring,SAI,Ferrari,3,18,R,0.0,Power Unit,0,0,0,202211
+2022,11,Austrian Grand Prix,red_bull_ring,LAT,Williams,17,19,R,0.0,Undertray,0,0,0,202211
+2022,11,Austrian Grand Prix,red_bull_ring,PER,Red Bull,5,20,R,0.0,Collision damage,0,0,0,202211
+2022,12,French Grand Prix,ricard,VER,Red Bull,2,1,1,25.0,Finished,1,1,0,202212
+2022,12,French Grand Prix,ricard,HAM,Mercedes,4,2,2,18.0,Finished,1,0,0,202212
+2022,12,French Grand Prix,ricard,RUS,Mercedes,6,3,3,15.0,Finished,1,0,0,202212
+2022,12,French Grand Prix,ricard,PER,Red Bull,3,4,4,12.0,Finished,1,0,0,202212
+2022,12,French Grand Prix,ricard,SAI,Ferrari,19,5,5,11.0,Finished,1,0,0,202212
+2022,12,French Grand Prix,ricard,ALO,Alpine F1 Team,7,6,6,8.0,Finished,1,0,0,202212
+2022,12,French Grand Prix,ricard,NOR,McLaren,5,7,7,6.0,Finished,1,0,0,202212
+2022,12,French Grand Prix,ricard,OCO,Alpine F1 Team,10,8,8,4.0,Finished,1,0,0,202212
+2022,12,French Grand Prix,ricard,RIC,McLaren,9,9,9,2.0,Finished,1,0,0,202212
+2022,12,French Grand Prix,ricard,STR,Aston Martin,15,10,10,1.0,Finished,1,0,0,202212
+2022,12,French Grand Prix,ricard,VET,Aston Martin,12,11,11,0.0,Finished,1,0,0,202212
+2022,12,French Grand Prix,ricard,GAS,AlphaTauri,14,12,12,0.0,Finished,1,0,0,202212
+2022,12,French Grand Prix,ricard,ALB,Williams,13,13,13,0.0,Finished,1,0,0,202212
+2022,12,French Grand Prix,ricard,BOT,Alfa Romeo,11,14,14,0.0,Finished,1,0,0,202212
+2022,12,French Grand Prix,ricard,MSC,Haas F1 Team,17,15,15,0.0,Finished,1,0,0,202212
+2022,12,French Grand Prix,ricard,ZHO,Alfa Romeo,16,16,16,0.0,+6 Laps,1,0,0,202212
+2022,12,French Grand Prix,ricard,LAT,Williams,18,17,R,0.0,Collision damage,0,0,0,202212
+2022,12,French Grand Prix,ricard,MAG,Haas F1 Team,20,18,R,0.0,Collision damage,0,0,0,202212
+2022,12,French Grand Prix,ricard,LEC,Ferrari,1,19,R,0.0,Accident,0,0,1,202212
+2022,12,French Grand Prix,ricard,TSU,AlphaTauri,8,20,R,0.0,Undertray,0,0,0,202212
+2022,13,Hungarian Grand Prix,hungaroring,VER,Red Bull,10,1,1,25.0,Finished,1,1,0,202213
+2022,13,Hungarian Grand Prix,hungaroring,HAM,Mercedes,7,2,2,19.0,Finished,1,0,0,202213
+2022,13,Hungarian Grand Prix,hungaroring,RUS,Mercedes,1,3,3,15.0,Finished,1,0,1,202213
+2022,13,Hungarian Grand Prix,hungaroring,SAI,Ferrari,2,4,4,12.0,Finished,1,0,0,202213
+2022,13,Hungarian Grand Prix,hungaroring,PER,Red Bull,11,5,5,10.0,Finished,1,0,0,202213
+2022,13,Hungarian Grand Prix,hungaroring,LEC,Ferrari,3,6,6,8.0,Finished,1,0,0,202213
+2022,13,Hungarian Grand Prix,hungaroring,NOR,McLaren,4,7,7,6.0,Finished,1,0,0,202213
+2022,13,Hungarian Grand Prix,hungaroring,ALO,Alpine F1 Team,6,8,8,4.0,+1 Lap,1,0,0,202213
+2022,13,Hungarian Grand Prix,hungaroring,OCO,Alpine F1 Team,5,9,9,2.0,+1 Lap,1,0,0,202213
+2022,13,Hungarian Grand Prix,hungaroring,VET,Aston Martin,18,10,10,1.0,+1 Lap,1,0,0,202213
+2022,13,Hungarian Grand Prix,hungaroring,STR,Aston Martin,14,11,11,0.0,+1 Lap,1,0,0,202213
+2022,13,Hungarian Grand Prix,hungaroring,GAS,AlphaTauri,20,12,12,0.0,+1 Lap,1,0,0,202213
+2022,13,Hungarian Grand Prix,hungaroring,ZHO,Alfa Romeo,12,13,13,0.0,+1 Lap,1,0,0,202213
+2022,13,Hungarian Grand Prix,hungaroring,MSC,Haas F1 Team,15,14,14,0.0,+1 Lap,1,0,0,202213
+2022,13,Hungarian Grand Prix,hungaroring,RIC,McLaren,9,15,15,0.0,+1 Lap,1,0,0,202213
+2022,13,Hungarian Grand Prix,hungaroring,MAG,Haas F1 Team,13,16,16,0.0,+1 Lap,1,0,0,202213
+2022,13,Hungarian Grand Prix,hungaroring,ALB,Williams,17,17,17,0.0,+1 Lap,1,0,0,202213
+2022,13,Hungarian Grand Prix,hungaroring,LAT,Williams,19,18,18,0.0,+1 Lap,1,0,0,202213
+2022,13,Hungarian Grand Prix,hungaroring,TSU,AlphaTauri,16,19,19,0.0,+2 Laps,1,0,0,202213
+2022,13,Hungarian Grand Prix,hungaroring,BOT,Alfa Romeo,8,20,20,0.0,Power Unit,1,0,0,202213
+2022,14,Belgian Grand Prix,spa,VER,Red Bull,14,1,1,26.0,Finished,1,1,0,202214
+2022,14,Belgian Grand Prix,spa,PER,Red Bull,2,2,2,18.0,Finished,1,0,0,202214
+2022,14,Belgian Grand Prix,spa,SAI,Ferrari,1,3,3,15.0,Finished,1,0,1,202214
+2022,14,Belgian Grand Prix,spa,RUS,Mercedes,5,4,4,12.0,Finished,1,0,0,202214
+2022,14,Belgian Grand Prix,spa,ALO,Alpine F1 Team,3,5,5,10.0,Finished,1,0,0,202214
+2022,14,Belgian Grand Prix,spa,LEC,Ferrari,15,6,6,8.0,Finished,1,0,0,202214
+2022,14,Belgian Grand Prix,spa,OCO,Alpine F1 Team,16,7,7,6.0,Finished,1,0,0,202214
+2022,14,Belgian Grand Prix,spa,VET,Aston Martin,10,8,8,4.0,Finished,1,0,0,202214
+2022,14,Belgian Grand Prix,spa,GAS,AlphaTauri,20,9,9,2.0,Finished,1,0,0,202214
+2022,14,Belgian Grand Prix,spa,ALB,Williams,6,10,10,1.0,Finished,1,0,0,202214
+2022,14,Belgian Grand Prix,spa,STR,Aston Martin,9,11,11,0.0,Finished,1,0,0,202214
+2022,14,Belgian Grand Prix,spa,NOR,McLaren,17,12,12,0.0,Finished,1,0,0,202214
+2022,14,Belgian Grand Prix,spa,TSU,AlphaTauri,20,13,13,0.0,Finished,1,0,0,202214
+2022,14,Belgian Grand Prix,spa,ZHO,Alfa Romeo,18,14,14,0.0,Finished,1,0,0,202214
+2022,14,Belgian Grand Prix,spa,RIC,McLaren,7,15,15,0.0,Finished,1,0,0,202214
+2022,14,Belgian Grand Prix,spa,MAG,Haas F1 Team,12,16,16,0.0,+1 Lap,1,0,0,202214
+2022,14,Belgian Grand Prix,spa,MSC,Haas F1 Team,19,17,17,0.0,+1 Lap,1,0,0,202214
+2022,14,Belgian Grand Prix,spa,LAT,Williams,11,18,18,0.0,+1 Lap,1,0,0,202214
+2022,14,Belgian Grand Prix,spa,BOT,Alfa Romeo,13,19,R,0.0,Accident,0,0,0,202214
+2022,14,Belgian Grand Prix,spa,HAM,Mercedes,4,20,R,0.0,Collision damage,0,0,0,202214
+2022,15,Dutch Grand Prix,zandvoort,VER,Red Bull,1,1,1,26.0,Finished,1,1,1,202215
+2022,15,Dutch Grand Prix,zandvoort,RUS,Mercedes,6,2,2,18.0,Finished,1,0,0,202215
+2022,15,Dutch Grand Prix,zandvoort,LEC,Ferrari,2,3,3,15.0,Finished,1,0,0,202215
+2022,15,Dutch Grand Prix,zandvoort,HAM,Mercedes,4,4,4,12.0,Finished,1,0,0,202215
+2022,15,Dutch Grand Prix,zandvoort,PER,Red Bull,5,5,5,10.0,Finished,1,0,0,202215
+2022,15,Dutch Grand Prix,zandvoort,ALO,Alpine F1 Team,13,6,6,8.0,Finished,1,0,0,202215
+2022,15,Dutch Grand Prix,zandvoort,NOR,McLaren,7,7,7,6.0,Finished,1,0,0,202215
+2022,15,Dutch Grand Prix,zandvoort,SAI,Ferrari,3,8,8,4.0,Finished,1,0,0,202215
+2022,15,Dutch Grand Prix,zandvoort,OCO,Alpine F1 Team,12,9,9,2.0,Finished,1,0,0,202215
+2022,15,Dutch Grand Prix,zandvoort,STR,Aston Martin,10,10,10,1.0,Finished,1,0,0,202215
+2022,15,Dutch Grand Prix,zandvoort,GAS,AlphaTauri,11,11,11,0.0,Finished,1,0,0,202215
+2022,15,Dutch Grand Prix,zandvoort,ALB,Williams,15,12,12,0.0,Finished,1,0,0,202215
+2022,15,Dutch Grand Prix,zandvoort,MSC,Haas F1 Team,8,13,13,0.0,Finished,1,0,0,202215
+2022,15,Dutch Grand Prix,zandvoort,VET,Aston Martin,19,14,14,0.0,Finished,1,0,0,202215
+2022,15,Dutch Grand Prix,zandvoort,MAG,Haas F1 Team,18,15,15,0.0,Finished,1,0,0,202215
+2022,15,Dutch Grand Prix,zandvoort,ZHO,Alfa Romeo,14,16,16,0.0,Finished,1,0,0,202215
+2022,15,Dutch Grand Prix,zandvoort,RIC,McLaren,17,17,17,0.0,Finished,1,0,0,202215
+2022,15,Dutch Grand Prix,zandvoort,LAT,Williams,20,18,18,0.0,+1 Lap,1,0,0,202215
+2022,15,Dutch Grand Prix,zandvoort,BOT,Alfa Romeo,16,19,R,0.0,Engine,0,0,0,202215
+2022,15,Dutch Grand Prix,zandvoort,TSU,AlphaTauri,9,20,R,0.0,Differential,0,0,0,202215
+2022,16,Italian Grand Prix,monza,VER,Red Bull,7,1,1,25.0,Finished,1,1,0,202216
+2022,16,Italian Grand Prix,monza,LEC,Ferrari,1,2,2,18.0,Finished,1,0,1,202216
+2022,16,Italian Grand Prix,monza,RUS,Mercedes,2,3,3,15.0,Finished,1,0,0,202216
+2022,16,Italian Grand Prix,monza,SAI,Ferrari,18,4,4,12.0,Finished,1,0,0,202216
+2022,16,Italian Grand Prix,monza,HAM,Mercedes,19,5,5,10.0,Finished,1,0,0,202216
+2022,16,Italian Grand Prix,monza,PER,Red Bull,13,6,6,9.0,Finished,1,0,0,202216
+2022,16,Italian Grand Prix,monza,NOR,McLaren,3,7,7,6.0,Finished,1,0,0,202216
+2022,16,Italian Grand Prix,monza,GAS,AlphaTauri,5,8,8,4.0,Finished,1,0,0,202216
+2022,16,Italian Grand Prix,monza,DEV,Williams,8,9,9,2.0,Finished,1,0,0,202216
+2022,16,Italian Grand Prix,monza,ZHO,Alfa Romeo,9,10,10,1.0,Finished,1,0,0,202216
+2022,16,Italian Grand Prix,monza,OCO,Alpine F1 Team,14,11,11,0.0,Finished,1,0,0,202216
+2022,16,Italian Grand Prix,monza,MSC,Haas F1 Team,17,12,12,0.0,Finished,1,0,0,202216
+2022,16,Italian Grand Prix,monza,BOT,Alfa Romeo,15,13,13,0.0,+1 Lap,1,0,0,202216
+2022,16,Italian Grand Prix,monza,TSU,AlphaTauri,20,14,14,0.0,+1 Lap,1,0,0,202216
+2022,16,Italian Grand Prix,monza,LAT,Williams,10,15,15,0.0,+1 Lap,1,0,0,202216
+2022,16,Italian Grand Prix,monza,MAG,Haas F1 Team,16,16,16,0.0,+1 Lap,1,0,0,202216
+2022,16,Italian Grand Prix,monza,RIC,McLaren,4,17,R,0.0,Oil leak,0,0,0,202216
+2022,16,Italian Grand Prix,monza,STR,Aston Martin,12,18,R,0.0,Engine,0,0,0,202216
+2022,16,Italian Grand Prix,monza,ALO,Alpine F1 Team,6,19,R,0.0,Water pressure,0,0,0,202216
+2022,16,Italian Grand Prix,monza,VET,Aston Martin,11,20,R,0.0,Engine,0,0,0,202216
+2022,17,Singapore Grand Prix,marina_bay,PER,Red Bull,2,1,1,25.0,Finished,1,1,0,202217
+2022,17,Singapore Grand Prix,marina_bay,LEC,Ferrari,1,2,2,18.0,Finished,1,0,1,202217
+2022,17,Singapore Grand Prix,marina_bay,SAI,Ferrari,4,3,3,15.0,Finished,1,0,0,202217
+2022,17,Singapore Grand Prix,marina_bay,NOR,McLaren,6,4,4,12.0,Finished,1,0,0,202217
+2022,17,Singapore Grand Prix,marina_bay,RIC,McLaren,16,5,5,10.0,Finished,1,0,0,202217
+2022,17,Singapore Grand Prix,marina_bay,STR,Aston Martin,11,6,6,8.0,Finished,1,0,0,202217
+2022,17,Singapore Grand Prix,marina_bay,VER,Red Bull,8,7,7,6.0,Finished,1,0,0,202217
+2022,17,Singapore Grand Prix,marina_bay,VET,Aston Martin,13,8,8,4.0,Finished,1,0,0,202217
+2022,17,Singapore Grand Prix,marina_bay,HAM,Mercedes,3,9,9,2.0,Finished,1,0,0,202217
+2022,17,Singapore Grand Prix,marina_bay,GAS,AlphaTauri,7,10,10,1.0,Finished,1,0,0,202217
+2022,17,Singapore Grand Prix,marina_bay,BOT,Alfa Romeo,15,11,11,0.0,Finished,1,0,0,202217
+2022,17,Singapore Grand Prix,marina_bay,MAG,Haas F1 Team,9,12,12,0.0,Finished,1,0,0,202217
+2022,17,Singapore Grand Prix,marina_bay,MSC,Haas F1 Team,12,13,13,0.0,+1 Lap,1,0,0,202217
+2022,17,Singapore Grand Prix,marina_bay,RUS,Mercedes,20,14,14,0.0,+2 Laps,1,0,0,202217
+2022,17,Singapore Grand Prix,marina_bay,TSU,AlphaTauri,10,15,R,0.0,Accident,0,0,0,202217
+2022,17,Singapore Grand Prix,marina_bay,OCO,Alpine F1 Team,17,16,R,0.0,Engine,0,0,0,202217
+2022,17,Singapore Grand Prix,marina_bay,ALB,Williams,18,17,R,0.0,Collision damage,0,0,0,202217
+2022,17,Singapore Grand Prix,marina_bay,ALO,Alpine F1 Team,5,18,R,0.0,Engine,0,0,0,202217
+2022,17,Singapore Grand Prix,marina_bay,LAT,Williams,19,19,R,0.0,Collision damage,0,0,0,202217
+2022,17,Singapore Grand Prix,marina_bay,ZHO,Alfa Romeo,14,20,R,0.0,Collision,0,0,0,202217
+2022,18,Japanese Grand Prix,suzuka,VER,Red Bull,1,1,1,25.0,Finished,1,1,1,202218
+2022,18,Japanese Grand Prix,suzuka,PER,Red Bull,4,2,2,18.0,Finished,1,0,0,202218
+2022,18,Japanese Grand Prix,suzuka,LEC,Ferrari,2,3,3,15.0,Finished,1,0,0,202218
+2022,18,Japanese Grand Prix,suzuka,OCO,Alpine F1 Team,5,4,4,12.0,Finished,1,0,0,202218
+2022,18,Japanese Grand Prix,suzuka,HAM,Mercedes,6,5,5,10.0,Finished,1,0,0,202218
+2022,18,Japanese Grand Prix,suzuka,VET,Aston Martin,9,6,6,8.0,Finished,1,0,0,202218
+2022,18,Japanese Grand Prix,suzuka,ALO,Alpine F1 Team,7,7,7,6.0,Finished,1,0,0,202218
+2022,18,Japanese Grand Prix,suzuka,RUS,Mercedes,8,8,8,4.0,Finished,1,0,0,202218
+2022,18,Japanese Grand Prix,suzuka,LAT,Williams,20,9,9,2.0,Finished,1,0,0,202218
+2022,18,Japanese Grand Prix,suzuka,NOR,McLaren,10,10,10,1.0,Finished,1,0,0,202218
+2022,18,Japanese Grand Prix,suzuka,RIC,McLaren,11,11,11,0.0,Finished,1,0,0,202218
+2022,18,Japanese Grand Prix,suzuka,STR,Aston Martin,19,12,12,0.0,Finished,1,0,0,202218
+2022,18,Japanese Grand Prix,suzuka,TSU,AlphaTauri,13,13,13,0.0,Finished,1,0,0,202218
+2022,18,Japanese Grand Prix,suzuka,MAG,Haas F1 Team,18,14,14,0.0,Finished,1,0,0,202218
+2022,18,Japanese Grand Prix,suzuka,BOT,Alfa Romeo,12,15,15,0.0,Finished,1,0,0,202218
+2022,18,Japanese Grand Prix,suzuka,ZHO,Alfa Romeo,14,16,16,0.0,Finished,1,0,0,202218
+2022,18,Japanese Grand Prix,suzuka,MSC,Haas F1 Team,15,17,17,0.0,Finished,1,0,0,202218
+2022,18,Japanese Grand Prix,suzuka,GAS,AlphaTauri,17,18,18,0.0,Finished,1,0,0,202218
+2022,18,Japanese Grand Prix,suzuka,SAI,Ferrari,3,19,R,0.0,Accident,0,0,0,202218
+2022,18,Japanese Grand Prix,suzuka,ALB,Williams,16,20,R,0.0,Hydraulics,0,0,0,202218
+2022,19,United States Grand Prix,americas,VER,Red Bull,2,1,1,25.0,Finished,1,1,0,202219
+2022,19,United States Grand Prix,americas,HAM,Mercedes,3,2,2,18.0,Finished,1,0,0,202219
+2022,19,United States Grand Prix,americas,LEC,Ferrari,12,3,3,15.0,Finished,1,0,0,202219
+2022,19,United States Grand Prix,americas,PER,Red Bull,9,4,4,12.0,Finished,1,0,0,202219
+2022,19,United States Grand Prix,americas,RUS,Mercedes,4,5,5,11.0,Finished,1,0,0,202219
+2022,19,United States Grand Prix,americas,NOR,McLaren,6,6,6,8.0,Finished,1,0,0,202219
+2022,19,United States Grand Prix,americas,ALO,Alpine F1 Team,14,7,7,6.0,Finished,1,0,0,202219
+2022,19,United States Grand Prix,americas,VET,Aston Martin,10,8,8,4.0,Finished,1,0,0,202219
+2022,19,United States Grand Prix,americas,MAG,Haas F1 Team,13,9,9,2.0,Finished,1,0,0,202219
+2022,19,United States Grand Prix,americas,TSU,AlphaTauri,19,10,10,1.0,Finished,1,0,0,202219
+2022,19,United States Grand Prix,americas,OCO,Alpine F1 Team,20,11,11,0.0,Finished,1,0,0,202219
+2022,19,United States Grand Prix,americas,ZHO,Alfa Romeo,18,12,12,0.0,Finished,1,0,0,202219
+2022,19,United States Grand Prix,americas,ALB,Williams,8,13,13,0.0,Finished,1,0,0,202219
+2022,19,United States Grand Prix,americas,GAS,AlphaTauri,11,14,14,0.0,Finished,1,0,0,202219
+2022,19,United States Grand Prix,americas,MSC,Haas F1 Team,16,15,15,0.0,Finished,1,0,0,202219
+2022,19,United States Grand Prix,americas,RIC,McLaren,15,16,16,0.0,Finished,1,0,0,202219
+2022,19,United States Grand Prix,americas,LAT,Williams,17,17,17,0.0,Finished,1,0,0,202219
+2022,19,United States Grand Prix,americas,STR,Aston Martin,5,18,R,0.0,Collision,0,0,0,202219
+2022,19,United States Grand Prix,americas,BOT,Alfa Romeo,7,19,R,0.0,Spun off,0,0,0,202219
+2022,19,United States Grand Prix,americas,SAI,Ferrari,1,20,R,0.0,Collision damage,0,0,1,202219
+2022,20,Mexico City Grand Prix,rodriguez,VER,Red Bull,1,1,1,25.0,Finished,1,1,1,202220
+2022,20,Mexico City Grand Prix,rodriguez,HAM,Mercedes,3,2,2,18.0,Finished,1,0,0,202220
+2022,20,Mexico City Grand Prix,rodriguez,PER,Red Bull,4,3,3,15.0,Finished,1,0,0,202220
+2022,20,Mexico City Grand Prix,rodriguez,RUS,Mercedes,2,4,4,13.0,Finished,1,0,0,202220
+2022,20,Mexico City Grand Prix,rodriguez,SAI,Ferrari,5,5,5,10.0,Finished,1,0,0,202220
+2022,20,Mexico City Grand Prix,rodriguez,LEC,Ferrari,7,6,6,8.0,Finished,1,0,0,202220
+2022,20,Mexico City Grand Prix,rodriguez,RIC,McLaren,11,7,7,6.0,+1 Lap,1,0,0,202220
+2022,20,Mexico City Grand Prix,rodriguez,OCO,Alpine F1 Team,10,8,8,4.0,+1 Lap,1,0,0,202220
+2022,20,Mexico City Grand Prix,rodriguez,NOR,McLaren,8,9,9,2.0,+1 Lap,1,0,0,202220
+2022,20,Mexico City Grand Prix,rodriguez,BOT,Alfa Romeo,6,10,10,1.0,+1 Lap,1,0,0,202220
+2022,20,Mexico City Grand Prix,rodriguez,GAS,AlphaTauri,14,11,11,0.0,+1 Lap,1,0,0,202220
+2022,20,Mexico City Grand Prix,rodriguez,ALB,Williams,17,12,12,0.0,+1 Lap,1,0,0,202220
+2022,20,Mexico City Grand Prix,rodriguez,ZHO,Alfa Romeo,12,13,13,0.0,+1 Lap,1,0,0,202220
+2022,20,Mexico City Grand Prix,rodriguez,VET,Aston Martin,16,14,14,0.0,+1 Lap,1,0,0,202220
+2022,20,Mexico City Grand Prix,rodriguez,STR,Aston Martin,20,15,15,0.0,+1 Lap,1,0,0,202220
+2022,20,Mexico City Grand Prix,rodriguez,MSC,Haas F1 Team,15,16,16,0.0,+1 Lap,1,0,0,202220
+2022,20,Mexico City Grand Prix,rodriguez,MAG,Haas F1 Team,19,17,17,0.0,+1 Lap,1,0,0,202220
+2022,20,Mexico City Grand Prix,rodriguez,LAT,Williams,18,18,18,0.0,+2 Laps,1,0,0,202220
+2022,20,Mexico City Grand Prix,rodriguez,ALO,Alpine F1 Team,9,19,19,0.0,Engine,1,0,0,202220
+2022,20,Mexico City Grand Prix,rodriguez,TSU,AlphaTauri,13,20,R,0.0,Collision damage,0,0,0,202220
+2022,21,São Paulo Grand Prix,interlagos,RUS,Mercedes,1,1,1,26.0,Finished,1,1,1,202221
+2022,21,São Paulo Grand Prix,interlagos,HAM,Mercedes,2,2,2,18.0,Finished,1,0,0,202221
+2022,21,São Paulo Grand Prix,interlagos,SAI,Ferrari,7,3,3,15.0,Finished,1,0,0,202221
+2022,21,São Paulo Grand Prix,interlagos,LEC,Ferrari,5,4,4,12.0,Finished,1,0,0,202221
+2022,21,São Paulo Grand Prix,interlagos,ALO,Alpine F1 Team,17,5,5,10.0,Finished,1,0,0,202221
+2022,21,São Paulo Grand Prix,interlagos,VER,Red Bull,3,6,6,8.0,Finished,1,0,0,202221
+2022,21,São Paulo Grand Prix,interlagos,PER,Red Bull,4,7,7,6.0,Finished,1,0,0,202221
+2022,21,São Paulo Grand Prix,interlagos,OCO,Alpine F1 Team,16,8,8,4.0,Finished,1,0,0,202221
+2022,21,São Paulo Grand Prix,interlagos,BOT,Alfa Romeo,14,9,9,2.0,Finished,1,0,0,202221
+2022,21,São Paulo Grand Prix,interlagos,STR,Aston Martin,15,10,10,1.0,Finished,1,0,0,202221
+2022,21,São Paulo Grand Prix,interlagos,VET,Aston Martin,9,11,11,0.0,Finished,1,0,0,202221
+2022,21,São Paulo Grand Prix,interlagos,ZHO,Alfa Romeo,13,12,12,0.0,Finished,1,0,0,202221
+2022,21,São Paulo Grand Prix,interlagos,MSC,Haas F1 Team,12,13,13,0.0,Finished,1,0,0,202221
+2022,21,São Paulo Grand Prix,interlagos,GAS,AlphaTauri,10,14,14,0.0,Finished,1,0,0,202221
+2022,21,São Paulo Grand Prix,interlagos,ALB,Williams,19,15,15,0.0,Finished,1,0,0,202221
+2022,21,São Paulo Grand Prix,interlagos,LAT,Williams,18,16,16,0.0,Finished,1,0,0,202221
+2022,21,São Paulo Grand Prix,interlagos,TSU,AlphaTauri,20,17,17,0.0,+1 Lap,1,0,0,202221
+2022,21,São Paulo Grand Prix,interlagos,NOR,McLaren,6,18,R,0.0,Gearbox,0,0,0,202221
+2022,21,São Paulo Grand Prix,interlagos,MAG,Haas F1 Team,8,19,R,0.0,Collision,0,0,0,202221
+2022,21,São Paulo Grand Prix,interlagos,RIC,McLaren,11,20,R,0.0,Collision,0,0,0,202221
+2022,22,Abu Dhabi Grand Prix,yas_marina,VER,Red Bull,1,1,1,25.0,Finished,1,1,1,202222
+2022,22,Abu Dhabi Grand Prix,yas_marina,LEC,Ferrari,3,2,2,18.0,Finished,1,0,0,202222
+2022,22,Abu Dhabi Grand Prix,yas_marina,PER,Red Bull,2,3,3,15.0,Finished,1,0,0,202222
+2022,22,Abu Dhabi Grand Prix,yas_marina,SAI,Ferrari,4,4,4,12.0,Finished,1,0,0,202222
+2022,22,Abu Dhabi Grand Prix,yas_marina,RUS,Mercedes,6,5,5,10.0,Finished,1,0,0,202222
+2022,22,Abu Dhabi Grand Prix,yas_marina,NOR,McLaren,7,6,6,9.0,Finished,1,0,0,202222
+2022,22,Abu Dhabi Grand Prix,yas_marina,OCO,Alpine F1 Team,8,7,7,6.0,Finished,1,0,0,202222
+2022,22,Abu Dhabi Grand Prix,yas_marina,STR,Aston Martin,14,8,8,4.0,Finished,1,0,0,202222
+2022,22,Abu Dhabi Grand Prix,yas_marina,RIC,McLaren,13,9,9,2.0,Finished,1,0,0,202222
+2022,22,Abu Dhabi Grand Prix,yas_marina,VET,Aston Martin,9,10,10,1.0,Finished,1,0,0,202222
+2022,22,Abu Dhabi Grand Prix,yas_marina,TSU,AlphaTauri,11,11,11,0.0,Finished,1,0,0,202222
+2022,22,Abu Dhabi Grand Prix,yas_marina,ZHO,Alfa Romeo,15,12,12,0.0,+1 Lap,1,0,0,202222
+2022,22,Abu Dhabi Grand Prix,yas_marina,ALB,Williams,19,13,13,0.0,+1 Lap,1,0,0,202222
+2022,22,Abu Dhabi Grand Prix,yas_marina,GAS,AlphaTauri,17,14,14,0.0,+1 Lap,1,0,0,202222
+2022,22,Abu Dhabi Grand Prix,yas_marina,BOT,Alfa Romeo,18,15,15,0.0,+1 Lap,1,0,0,202222
+2022,22,Abu Dhabi Grand Prix,yas_marina,MSC,Haas F1 Team,12,16,16,0.0,+1 Lap,1,0,0,202222
+2022,22,Abu Dhabi Grand Prix,yas_marina,MAG,Haas F1 Team,16,17,17,0.0,+1 Lap,1,0,0,202222
+2022,22,Abu Dhabi Grand Prix,yas_marina,HAM,Mercedes,5,18,18,0.0,Hydraulics,1,0,0,202222
+2022,22,Abu Dhabi Grand Prix,yas_marina,LAT,Williams,20,19,19,0.0,Collision damage,1,0,0,202222
+2022,22,Abu Dhabi Grand Prix,yas_marina,ALO,Alpine F1 Team,10,20,R,0.0,Water leak,0,0,0,202222
+2023,1,Bahrain Grand Prix,bahrain,VER,Red Bull,1,1,1,25.0,Finished,1,1,1,202301
+2023,1,Bahrain Grand Prix,bahrain,PER,Red Bull,2,2,2,18.0,Finished,1,0,0,202301
+2023,1,Bahrain Grand Prix,bahrain,ALO,Aston Martin,5,3,3,15.0,Finished,1,0,0,202301
+2023,1,Bahrain Grand Prix,bahrain,SAI,Ferrari,4,4,4,12.0,Finished,1,0,0,202301
+2023,1,Bahrain Grand Prix,bahrain,HAM,Mercedes,7,5,5,10.0,Finished,1,0,0,202301
+2023,1,Bahrain Grand Prix,bahrain,STR,Aston Martin,8,6,6,8.0,Finished,1,0,0,202301
+2023,1,Bahrain Grand Prix,bahrain,RUS,Mercedes,6,7,7,6.0,Finished,1,0,0,202301
+2023,1,Bahrain Grand Prix,bahrain,BOT,Alfa Romeo,12,8,8,4.0,Finished,1,0,0,202301
+2023,1,Bahrain Grand Prix,bahrain,GAS,Alpine F1 Team,20,9,9,2.0,Finished,1,0,0,202301
+2023,1,Bahrain Grand Prix,bahrain,ALB,Williams,15,10,10,1.0,Finished,1,0,0,202301
+2023,1,Bahrain Grand Prix,bahrain,TSU,AlphaTauri,14,11,11,0.0,Finished,1,0,0,202301
+2023,1,Bahrain Grand Prix,bahrain,SAR,Williams,16,12,12,0.0,Lapped,1,0,0,202301
+2023,1,Bahrain Grand Prix,bahrain,MAG,Haas F1 Team,17,13,13,0.0,Lapped,1,0,0,202301
+2023,1,Bahrain Grand Prix,bahrain,DEV,AlphaTauri,19,14,14,0.0,Lapped,1,0,0,202301
+2023,1,Bahrain Grand Prix,bahrain,HUL,Haas F1 Team,10,15,15,0.0,Lapped,1,0,0,202301
+2023,1,Bahrain Grand Prix,bahrain,ZHO,Alfa Romeo,13,16,16,0.0,Lapped,1,0,0,202301
+2023,1,Bahrain Grand Prix,bahrain,NOR,McLaren,11,17,17,0.0,Lapped,1,0,0,202301
+2023,1,Bahrain Grand Prix,bahrain,OCO,Alpine F1 Team,9,18,R,0.0,Retired,0,0,0,202301
+2023,1,Bahrain Grand Prix,bahrain,LEC,Ferrari,3,19,R,0.0,Retired,0,0,0,202301
+2023,1,Bahrain Grand Prix,bahrain,PIA,McLaren,18,20,R,0.0,Retired,0,0,0,202301
+2023,2,Saudi Arabian Grand Prix,jeddah,PER,Red Bull,1,1,1,25.0,Finished,1,1,1,202302
+2023,2,Saudi Arabian Grand Prix,jeddah,VER,Red Bull,15,2,2,19.0,Finished,1,0,0,202302
+2023,2,Saudi Arabian Grand Prix,jeddah,ALO,Aston Martin,2,3,3,15.0,Finished,1,0,0,202302
+2023,2,Saudi Arabian Grand Prix,jeddah,RUS,Mercedes,3,4,4,12.0,Finished,1,0,0,202302
+2023,2,Saudi Arabian Grand Prix,jeddah,HAM,Mercedes,7,5,5,10.0,Finished,1,0,0,202302
+2023,2,Saudi Arabian Grand Prix,jeddah,SAI,Ferrari,4,6,6,8.0,Finished,1,0,0,202302
+2023,2,Saudi Arabian Grand Prix,jeddah,LEC,Ferrari,12,7,7,6.0,Finished,1,0,0,202302
+2023,2,Saudi Arabian Grand Prix,jeddah,OCO,Alpine F1 Team,6,8,8,4.0,Finished,1,0,0,202302
+2023,2,Saudi Arabian Grand Prix,jeddah,GAS,Alpine F1 Team,9,9,9,2.0,Finished,1,0,0,202302
+2023,2,Saudi Arabian Grand Prix,jeddah,MAG,Haas F1 Team,13,10,10,1.0,Finished,1,0,0,202302
+2023,2,Saudi Arabian Grand Prix,jeddah,TSU,AlphaTauri,16,11,11,0.0,Finished,1,0,0,202302
+2023,2,Saudi Arabian Grand Prix,jeddah,HUL,Haas F1 Team,10,12,12,0.0,Finished,1,0,0,202302
+2023,2,Saudi Arabian Grand Prix,jeddah,ZHO,Alfa Romeo,11,13,13,0.0,Finished,1,0,0,202302
+2023,2,Saudi Arabian Grand Prix,jeddah,DEV,AlphaTauri,18,14,14,0.0,Finished,1,0,0,202302
+2023,2,Saudi Arabian Grand Prix,jeddah,PIA,McLaren,8,15,15,0.0,Finished,1,0,0,202302
+2023,2,Saudi Arabian Grand Prix,jeddah,SAR,Williams,20,16,16,0.0,Finished,1,0,0,202302
+2023,2,Saudi Arabian Grand Prix,jeddah,NOR,McLaren,19,17,17,0.0,Finished,1,0,0,202302
+2023,2,Saudi Arabian Grand Prix,jeddah,BOT,Alfa Romeo,14,18,18,0.0,Lapped,1,0,0,202302
+2023,2,Saudi Arabian Grand Prix,jeddah,ALB,Williams,17,19,R,0.0,Retired,0,0,0,202302
+2023,2,Saudi Arabian Grand Prix,jeddah,STR,Aston Martin,5,20,R,0.0,Retired,0,0,0,202302
+2023,3,Australian Grand Prix,albert_park,VER,Red Bull,1,1,1,25.0,Finished,1,1,1,202303
+2023,3,Australian Grand Prix,albert_park,HAM,Mercedes,3,2,2,18.0,Finished,1,0,0,202303
+2023,3,Australian Grand Prix,albert_park,ALO,Aston Martin,4,3,3,15.0,Finished,1,0,0,202303
+2023,3,Australian Grand Prix,albert_park,STR,Aston Martin,6,4,4,12.0,Finished,1,0,0,202303
+2023,3,Australian Grand Prix,albert_park,PER,Red Bull,20,5,5,11.0,Finished,1,0,0,202303
+2023,3,Australian Grand Prix,albert_park,NOR,McLaren,13,6,6,8.0,Finished,1,0,0,202303
+2023,3,Australian Grand Prix,albert_park,HUL,Haas F1 Team,10,7,7,6.0,Finished,1,0,0,202303
+2023,3,Australian Grand Prix,albert_park,PIA,McLaren,16,8,8,4.0,Finished,1,0,0,202303
+2023,3,Australian Grand Prix,albert_park,ZHO,Alfa Romeo,17,9,9,2.0,Finished,1,0,0,202303
+2023,3,Australian Grand Prix,albert_park,TSU,AlphaTauri,12,10,10,1.0,Finished,1,0,0,202303
+2023,3,Australian Grand Prix,albert_park,BOT,Alfa Romeo,19,11,11,0.0,Finished,1,0,0,202303
+2023,3,Australian Grand Prix,albert_park,SAI,Ferrari,5,12,12,0.0,Finished,1,0,0,202303
+2023,3,Australian Grand Prix,albert_park,GAS,Alpine F1 Team,9,13,13,0.0,Retired,1,0,0,202303
+2023,3,Australian Grand Prix,albert_park,OCO,Alpine F1 Team,11,14,14,0.0,Retired,1,0,0,202303
+2023,3,Australian Grand Prix,albert_park,DEV,AlphaTauri,15,15,15,0.0,Retired,1,0,0,202303
+2023,3,Australian Grand Prix,albert_park,SAR,Williams,18,16,16,0.0,Retired,1,0,0,202303
+2023,3,Australian Grand Prix,albert_park,MAG,Haas F1 Team,14,17,17,0.0,Retired,1,0,0,202303
+2023,3,Australian Grand Prix,albert_park,RUS,Mercedes,2,18,R,0.0,Retired,0,0,0,202303
+2023,3,Australian Grand Prix,albert_park,ALB,Williams,8,19,R,0.0,Retired,0,0,0,202303
+2023,3,Australian Grand Prix,albert_park,LEC,Ferrari,7,20,R,0.0,Retired,0,0,0,202303
+2023,4,Azerbaijan Grand Prix,baku,PER,Red Bull,3,1,1,25.0,Finished,1,1,0,202304
+2023,4,Azerbaijan Grand Prix,baku,VER,Red Bull,2,2,2,18.0,Finished,1,0,0,202304
+2023,4,Azerbaijan Grand Prix,baku,LEC,Ferrari,1,3,3,15.0,Finished,1,0,1,202304
+2023,4,Azerbaijan Grand Prix,baku,ALO,Aston Martin,6,4,4,12.0,Finished,1,0,0,202304
+2023,4,Azerbaijan Grand Prix,baku,SAI,Ferrari,4,5,5,10.0,Finished,1,0,0,202304
+2023,4,Azerbaijan Grand Prix,baku,HAM,Mercedes,5,6,6,8.0,Finished,1,0,0,202304
+2023,4,Azerbaijan Grand Prix,baku,STR,Aston Martin,9,7,7,6.0,Finished,1,0,0,202304
+2023,4,Azerbaijan Grand Prix,baku,RUS,Mercedes,11,8,8,5.0,Finished,1,0,0,202304
+2023,4,Azerbaijan Grand Prix,baku,NOR,McLaren,7,9,9,2.0,Finished,1,0,0,202304
+2023,4,Azerbaijan Grand Prix,baku,TSU,AlphaTauri,8,10,10,1.0,Finished,1,0,0,202304
+2023,4,Azerbaijan Grand Prix,baku,PIA,McLaren,10,11,11,0.0,Finished,1,0,0,202304
+2023,4,Azerbaijan Grand Prix,baku,ALB,Williams,12,12,12,0.0,Finished,1,0,0,202304
+2023,4,Azerbaijan Grand Prix,baku,MAG,Haas F1 Team,16,13,13,0.0,Finished,1,0,0,202304
+2023,4,Azerbaijan Grand Prix,baku,GAS,Alpine F1 Team,17,14,14,0.0,Finished,1,0,0,202304
+2023,4,Azerbaijan Grand Prix,baku,OCO,Alpine F1 Team,19,15,15,0.0,Finished,1,0,0,202304
+2023,4,Azerbaijan Grand Prix,baku,SAR,Williams,14,16,16,0.0,Finished,1,0,0,202304
+2023,4,Azerbaijan Grand Prix,baku,HUL,Haas F1 Team,20,17,17,0.0,Lapped,1,0,0,202304
+2023,4,Azerbaijan Grand Prix,baku,BOT,Alfa Romeo,13,18,18,0.0,Lapped,1,0,0,202304
+2023,4,Azerbaijan Grand Prix,baku,ZHO,Alfa Romeo,15,19,R,0.0,Retired,0,0,0,202304
+2023,4,Azerbaijan Grand Prix,baku,DEV,AlphaTauri,18,20,R,0.0,Retired,0,0,0,202304
+2023,5,Miami Grand Prix,miami,VER,Red Bull,9,1,1,26.0,Finished,1,1,0,202305
+2023,5,Miami Grand Prix,miami,PER,Red Bull,1,2,2,18.0,Finished,1,0,1,202305
+2023,5,Miami Grand Prix,miami,ALO,Aston Martin,2,3,3,15.0,Finished,1,0,0,202305
+2023,5,Miami Grand Prix,miami,RUS,Mercedes,6,4,4,12.0,Finished,1,0,0,202305
+2023,5,Miami Grand Prix,miami,SAI,Ferrari,3,5,5,10.0,Finished,1,0,0,202305
+2023,5,Miami Grand Prix,miami,HAM,Mercedes,13,6,6,8.0,Finished,1,0,0,202305
+2023,5,Miami Grand Prix,miami,LEC,Ferrari,7,7,7,6.0,Finished,1,0,0,202305
+2023,5,Miami Grand Prix,miami,GAS,Alpine F1 Team,5,8,8,4.0,Finished,1,0,0,202305
+2023,5,Miami Grand Prix,miami,OCO,Alpine F1 Team,8,9,9,2.0,Finished,1,0,0,202305
+2023,5,Miami Grand Prix,miami,MAG,Haas F1 Team,4,10,10,1.0,Finished,1,0,0,202305
+2023,5,Miami Grand Prix,miami,TSU,AlphaTauri,17,11,11,0.0,Finished,1,0,0,202305
+2023,5,Miami Grand Prix,miami,STR,Aston Martin,18,12,12,0.0,Finished,1,0,0,202305
+2023,5,Miami Grand Prix,miami,BOT,Alfa Romeo,10,13,13,0.0,Finished,1,0,0,202305
+2023,5,Miami Grand Prix,miami,ALB,Williams,11,14,14,0.0,Finished,1,0,0,202305
+2023,5,Miami Grand Prix,miami,HUL,Haas F1 Team,12,15,15,0.0,Finished,1,0,0,202305
+2023,5,Miami Grand Prix,miami,ZHO,Alfa Romeo,14,16,16,0.0,Finished,1,0,0,202305
+2023,5,Miami Grand Prix,miami,NOR,McLaren,16,17,17,0.0,Finished,1,0,0,202305
+2023,5,Miami Grand Prix,miami,DEV,AlphaTauri,15,18,18,0.0,Finished,1,0,0,202305
+2023,5,Miami Grand Prix,miami,PIA,McLaren,19,19,19,0.0,Lapped,1,0,0,202305
+2023,5,Miami Grand Prix,miami,SAR,Williams,20,20,20,0.0,Lapped,1,0,0,202305
+2023,6,Monaco Grand Prix,monaco,VER,Red Bull,1,1,1,25.0,Finished,1,1,1,202306
+2023,6,Monaco Grand Prix,monaco,ALO,Aston Martin,2,2,2,18.0,Finished,1,0,0,202306
+2023,6,Monaco Grand Prix,monaco,OCO,Alpine F1 Team,3,3,3,15.0,Finished,1,0,0,202306
+2023,6,Monaco Grand Prix,monaco,HAM,Mercedes,5,4,4,13.0,Finished,1,0,0,202306
+2023,6,Monaco Grand Prix,monaco,RUS,Mercedes,8,5,5,10.0,Finished,1,0,0,202306
+2023,6,Monaco Grand Prix,monaco,LEC,Ferrari,6,6,6,8.0,Finished,1,0,0,202306
+2023,6,Monaco Grand Prix,monaco,GAS,Alpine F1 Team,7,7,7,6.0,Finished,1,0,0,202306
+2023,6,Monaco Grand Prix,monaco,SAI,Ferrari,4,8,8,4.0,Finished,1,0,0,202306
+2023,6,Monaco Grand Prix,monaco,NOR,McLaren,10,9,9,2.0,Lapped,1,0,0,202306
+2023,6,Monaco Grand Prix,monaco,PIA,McLaren,11,10,10,1.0,Lapped,1,0,0,202306
+2023,6,Monaco Grand Prix,monaco,BOT,Alfa Romeo,15,11,11,0.0,Lapped,1,0,0,202306
+2023,6,Monaco Grand Prix,monaco,DEV,AlphaTauri,12,12,12,0.0,Lapped,1,0,0,202306
+2023,6,Monaco Grand Prix,monaco,ZHO,Alfa Romeo,19,13,13,0.0,Lapped,1,0,0,202306
+2023,6,Monaco Grand Prix,monaco,ALB,Williams,13,14,14,0.0,Lapped,1,0,0,202306
+2023,6,Monaco Grand Prix,monaco,TSU,AlphaTauri,9,15,15,0.0,Lapped,1,0,0,202306
+2023,6,Monaco Grand Prix,monaco,PER,Red Bull,20,16,16,0.0,Lapped,1,0,0,202306
+2023,6,Monaco Grand Prix,monaco,HUL,Haas F1 Team,18,17,17,0.0,Lapped,1,0,0,202306
+2023,6,Monaco Grand Prix,monaco,SAR,Williams,16,18,18,0.0,Lapped,1,0,0,202306
+2023,6,Monaco Grand Prix,monaco,MAG,Haas F1 Team,17,19,19,0.0,Retired,1,0,0,202306
+2023,6,Monaco Grand Prix,monaco,STR,Aston Martin,14,20,R,0.0,Retired,0,0,0,202306
+2023,7,Spanish Grand Prix,catalunya,VER,Red Bull,1,1,1,26.0,Finished,1,1,1,202307
+2023,7,Spanish Grand Prix,catalunya,HAM,Mercedes,4,2,2,18.0,Finished,1,0,0,202307
+2023,7,Spanish Grand Prix,catalunya,RUS,Mercedes,12,3,3,15.0,Finished,1,0,0,202307
+2023,7,Spanish Grand Prix,catalunya,PER,Red Bull,11,4,4,12.0,Finished,1,0,0,202307
+2023,7,Spanish Grand Prix,catalunya,SAI,Ferrari,2,5,5,10.0,Finished,1,0,0,202307
+2023,7,Spanish Grand Prix,catalunya,STR,Aston Martin,5,6,6,8.0,Finished,1,0,0,202307
+2023,7,Spanish Grand Prix,catalunya,ALO,Aston Martin,8,7,7,6.0,Finished,1,0,0,202307
+2023,7,Spanish Grand Prix,catalunya,OCO,Alpine F1 Team,6,8,8,4.0,Finished,1,0,0,202307
+2023,7,Spanish Grand Prix,catalunya,ZHO,Alfa Romeo,13,9,9,2.0,Finished,1,0,0,202307
+2023,7,Spanish Grand Prix,catalunya,GAS,Alpine F1 Team,10,10,10,1.0,Finished,1,0,0,202307
+2023,7,Spanish Grand Prix,catalunya,LEC,Ferrari,19,11,11,0.0,Finished,1,0,0,202307
+2023,7,Spanish Grand Prix,catalunya,TSU,AlphaTauri,15,12,12,0.0,Finished,1,0,0,202307
+2023,7,Spanish Grand Prix,catalunya,PIA,McLaren,9,13,13,0.0,Lapped,1,0,0,202307
+2023,7,Spanish Grand Prix,catalunya,DEV,AlphaTauri,14,14,14,0.0,Lapped,1,0,0,202307
+2023,7,Spanish Grand Prix,catalunya,HUL,Haas F1 Team,7,15,15,0.0,Lapped,1,0,0,202307
+2023,7,Spanish Grand Prix,catalunya,ALB,Williams,18,16,16,0.0,Lapped,1,0,0,202307
+2023,7,Spanish Grand Prix,catalunya,NOR,McLaren,3,17,17,0.0,Lapped,1,0,0,202307
+2023,7,Spanish Grand Prix,catalunya,MAG,Haas F1 Team,17,18,18,0.0,Lapped,1,0,0,202307
+2023,7,Spanish Grand Prix,catalunya,BOT,Alfa Romeo,16,19,19,0.0,Lapped,1,0,0,202307
+2023,7,Spanish Grand Prix,catalunya,SAR,Williams,20,20,20,0.0,Lapped,1,0,0,202307
+2023,8,Canadian Grand Prix,villeneuve,VER,Red Bull,1,1,1,25.0,Finished,1,1,1,202308
+2023,8,Canadian Grand Prix,villeneuve,ALO,Aston Martin,2,2,2,18.0,Finished,1,0,0,202308
+2023,8,Canadian Grand Prix,villeneuve,HAM,Mercedes,3,3,3,15.0,Finished,1,0,0,202308
+2023,8,Canadian Grand Prix,villeneuve,LEC,Ferrari,10,4,4,12.0,Finished,1,0,0,202308
+2023,8,Canadian Grand Prix,villeneuve,SAI,Ferrari,11,5,5,10.0,Finished,1,0,0,202308
+2023,8,Canadian Grand Prix,villeneuve,PER,Red Bull,12,6,6,9.0,Finished,1,0,0,202308
+2023,8,Canadian Grand Prix,villeneuve,ALB,Williams,9,7,7,6.0,Finished,1,0,0,202308
+2023,8,Canadian Grand Prix,villeneuve,OCO,Alpine F1 Team,6,8,8,4.0,Finished,1,0,0,202308
+2023,8,Canadian Grand Prix,villeneuve,STR,Aston Martin,16,9,9,2.0,Finished,1,0,0,202308
+2023,8,Canadian Grand Prix,villeneuve,BOT,Alfa Romeo,14,10,10,1.0,Finished,1,0,0,202308
+2023,8,Canadian Grand Prix,villeneuve,PIA,McLaren,8,11,11,0.0,Finished,1,0,0,202308
+2023,8,Canadian Grand Prix,villeneuve,GAS,Alpine F1 Team,15,12,12,0.0,Finished,1,0,0,202308
+2023,8,Canadian Grand Prix,villeneuve,NOR,McLaren,7,13,13,0.0,Finished,1,0,0,202308
+2023,8,Canadian Grand Prix,villeneuve,TSU,AlphaTauri,19,14,14,0.0,Finished,1,0,0,202308
+2023,8,Canadian Grand Prix,villeneuve,HUL,Haas F1 Team,5,15,15,0.0,Lapped,1,0,0,202308
+2023,8,Canadian Grand Prix,villeneuve,ZHO,Alfa Romeo,20,16,16,0.0,Lapped,1,0,0,202308
+2023,8,Canadian Grand Prix,villeneuve,MAG,Haas F1 Team,13,17,17,0.0,Lapped,1,0,0,202308
+2023,8,Canadian Grand Prix,villeneuve,DEV,AlphaTauri,17,18,18,0.0,Lapped,1,0,0,202308
+2023,8,Canadian Grand Prix,villeneuve,RUS,Mercedes,4,19,R,0.0,Retired,0,0,0,202308
+2023,8,Canadian Grand Prix,villeneuve,SAR,Williams,18,20,R,0.0,Retired,0,0,0,202308
+2023,9,Austrian Grand Prix,red_bull_ring,VER,Red Bull,1,1,1,26.0,Finished,1,1,1,202309
+2023,9,Austrian Grand Prix,red_bull_ring,LEC,Ferrari,2,2,2,18.0,Finished,1,0,0,202309
+2023,9,Austrian Grand Prix,red_bull_ring,PER,Red Bull,15,3,3,15.0,Finished,1,0,0,202309
+2023,9,Austrian Grand Prix,red_bull_ring,NOR,McLaren,4,4,4,12.0,Finished,1,0,0,202309
+2023,9,Austrian Grand Prix,red_bull_ring,ALO,Aston Martin,7,5,5,10.0,Finished,1,0,0,202309
+2023,9,Austrian Grand Prix,red_bull_ring,SAI,Ferrari,3,6,6,8.0,Finished,1,0,0,202309
+2023,9,Austrian Grand Prix,red_bull_ring,RUS,Mercedes,11,7,7,6.0,Finished,1,0,0,202309
+2023,9,Austrian Grand Prix,red_bull_ring,HAM,Mercedes,5,8,8,4.0,Finished,1,0,0,202309
+2023,9,Austrian Grand Prix,red_bull_ring,STR,Aston Martin,6,9,9,2.0,Finished,1,0,0,202309
+2023,9,Austrian Grand Prix,red_bull_ring,GAS,Alpine F1 Team,9,10,10,1.0,Finished,1,0,0,202309
+2023,9,Austrian Grand Prix,red_bull_ring,ALB,Williams,10,11,11,0.0,Finished,1,0,0,202309
+2023,9,Austrian Grand Prix,red_bull_ring,ZHO,Alfa Romeo,17,12,12,0.0,Lapped,1,0,0,202309
+2023,9,Austrian Grand Prix,red_bull_ring,SAR,Williams,18,13,13,0.0,Lapped,1,0,0,202309
+2023,9,Austrian Grand Prix,red_bull_ring,OCO,Alpine F1 Team,12,14,14,0.0,Lapped,1,0,0,202309
+2023,9,Austrian Grand Prix,red_bull_ring,BOT,Alfa Romeo,14,15,15,0.0,Lapped,1,0,0,202309
+2023,9,Austrian Grand Prix,red_bull_ring,PIA,McLaren,13,16,16,0.0,Lapped,1,0,0,202309
+2023,9,Austrian Grand Prix,red_bull_ring,DEV,AlphaTauri,20,17,17,0.0,Lapped,1,0,0,202309
+2023,9,Austrian Grand Prix,red_bull_ring,MAG,Haas F1 Team,19,18,18,0.0,Lapped,1,0,0,202309
+2023,9,Austrian Grand Prix,red_bull_ring,TSU,AlphaTauri,16,19,19,0.0,Lapped,1,0,0,202309
+2023,9,Austrian Grand Prix,red_bull_ring,HUL,Haas F1 Team,8,20,R,0.0,Retired,0,0,0,202309
+2023,10,British Grand Prix,silverstone,VER,Red Bull,1,1,1,26.0,Finished,1,1,1,202310
+2023,10,British Grand Prix,silverstone,NOR,McLaren,2,2,2,18.0,Finished,1,0,0,202310
+2023,10,British Grand Prix,silverstone,HAM,Mercedes,7,3,3,15.0,Finished,1,0,0,202310
+2023,10,British Grand Prix,silverstone,PIA,McLaren,3,4,4,12.0,Finished,1,0,0,202310
+2023,10,British Grand Prix,silverstone,RUS,Mercedes,6,5,5,10.0,Finished,1,0,0,202310
+2023,10,British Grand Prix,silverstone,PER,Red Bull,15,6,6,8.0,Finished,1,0,0,202310
+2023,10,British Grand Prix,silverstone,ALO,Aston Martin,9,7,7,6.0,Finished,1,0,0,202310
+2023,10,British Grand Prix,silverstone,ALB,Williams,8,8,8,4.0,Finished,1,0,0,202310
+2023,10,British Grand Prix,silverstone,LEC,Ferrari,4,9,9,2.0,Finished,1,0,0,202310
+2023,10,British Grand Prix,silverstone,SAI,Ferrari,5,10,10,1.0,Finished,1,0,0,202310
+2023,10,British Grand Prix,silverstone,SAR,Williams,14,11,11,0.0,Finished,1,0,0,202310
+2023,10,British Grand Prix,silverstone,BOT,Alfa Romeo,20,12,12,0.0,Finished,1,0,0,202310
+2023,10,British Grand Prix,silverstone,HUL,Haas F1 Team,11,13,13,0.0,Finished,1,0,0,202310
+2023,10,British Grand Prix,silverstone,STR,Aston Martin,12,14,14,0.0,Finished,1,0,0,202310
+2023,10,British Grand Prix,silverstone,ZHO,Alfa Romeo,17,15,15,0.0,Finished,1,0,0,202310
+2023,10,British Grand Prix,silverstone,TSU,AlphaTauri,16,16,16,0.0,Finished,1,0,0,202310
+2023,10,British Grand Prix,silverstone,DEV,AlphaTauri,18,17,17,0.0,Finished,1,0,0,202310
+2023,10,British Grand Prix,silverstone,GAS,Alpine F1 Team,10,18,18,0.0,Retired,1,0,0,202310
+2023,10,British Grand Prix,silverstone,MAG,Haas F1 Team,19,19,R,0.0,Retired,0,0,0,202310
+2023,10,British Grand Prix,silverstone,OCO,Alpine F1 Team,13,20,R,0.0,Retired,0,0,0,202310
+2023,11,Hungarian Grand Prix,hungaroring,VER,Red Bull,2,1,1,26.0,Finished,1,1,0,202311
+2023,11,Hungarian Grand Prix,hungaroring,NOR,McLaren,3,2,2,18.0,Finished,1,0,0,202311
+2023,11,Hungarian Grand Prix,hungaroring,PER,Red Bull,9,3,3,15.0,Finished,1,0,0,202311
+2023,11,Hungarian Grand Prix,hungaroring,HAM,Mercedes,1,4,4,12.0,Finished,1,0,1,202311
+2023,11,Hungarian Grand Prix,hungaroring,PIA,McLaren,4,5,5,10.0,Finished,1,0,0,202311
+2023,11,Hungarian Grand Prix,hungaroring,RUS,Mercedes,18,6,6,8.0,Finished,1,0,0,202311
+2023,11,Hungarian Grand Prix,hungaroring,LEC,Ferrari,6,7,7,6.0,Finished,1,0,0,202311
+2023,11,Hungarian Grand Prix,hungaroring,SAI,Ferrari,11,8,8,4.0,Finished,1,0,0,202311
+2023,11,Hungarian Grand Prix,hungaroring,ALO,Aston Martin,8,9,9,2.0,Finished,1,0,0,202311
+2023,11,Hungarian Grand Prix,hungaroring,STR,Aston Martin,14,10,10,1.0,Lapped,1,0,0,202311
+2023,11,Hungarian Grand Prix,hungaroring,ALB,Williams,16,11,11,0.0,Lapped,1,0,0,202311
+2023,11,Hungarian Grand Prix,hungaroring,BOT,Alfa Romeo,7,12,12,0.0,Lapped,1,0,0,202311
+2023,11,Hungarian Grand Prix,hungaroring,RIC,AlphaTauri,13,13,13,0.0,Lapped,1,0,0,202311
+2023,11,Hungarian Grand Prix,hungaroring,HUL,Haas F1 Team,10,14,14,0.0,Lapped,1,0,0,202311
+2023,11,Hungarian Grand Prix,hungaroring,TSU,AlphaTauri,17,15,15,0.0,Lapped,1,0,0,202311
+2023,11,Hungarian Grand Prix,hungaroring,ZHO,Alfa Romeo,5,16,16,0.0,Lapped,1,0,0,202311
+2023,11,Hungarian Grand Prix,hungaroring,MAG,Haas F1 Team,19,17,17,0.0,Lapped,1,0,0,202311
+2023,11,Hungarian Grand Prix,hungaroring,SAR,Williams,20,18,18,0.0,Retired,1,0,0,202311
+2023,11,Hungarian Grand Prix,hungaroring,OCO,Alpine F1 Team,12,19,R,0.0,Retired,0,0,0,202311
+2023,11,Hungarian Grand Prix,hungaroring,GAS,Alpine F1 Team,15,20,R,0.0,Retired,0,0,0,202311
+2023,12,Belgian Grand Prix,spa,VER,Red Bull,6,1,1,25.0,Finished,1,1,0,202312
+2023,12,Belgian Grand Prix,spa,PER,Red Bull,2,2,2,18.0,Finished,1,0,0,202312
+2023,12,Belgian Grand Prix,spa,LEC,Ferrari,1,3,3,15.0,Finished,1,0,1,202312
+2023,12,Belgian Grand Prix,spa,HAM,Mercedes,3,4,4,13.0,Finished,1,0,0,202312
+2023,12,Belgian Grand Prix,spa,ALO,Aston Martin,9,5,5,10.0,Finished,1,0,0,202312
+2023,12,Belgian Grand Prix,spa,RUS,Mercedes,8,6,6,8.0,Finished,1,0,0,202312
+2023,12,Belgian Grand Prix,spa,NOR,McLaren,7,7,7,6.0,Finished,1,0,0,202312
+2023,12,Belgian Grand Prix,spa,OCO,Alpine F1 Team,14,8,8,4.0,Finished,1,0,0,202312
+2023,12,Belgian Grand Prix,spa,STR,Aston Martin,10,9,9,2.0,Finished,1,0,0,202312
+2023,12,Belgian Grand Prix,spa,TSU,AlphaTauri,11,10,10,1.0,Finished,1,0,0,202312
+2023,12,Belgian Grand Prix,spa,GAS,Alpine F1 Team,12,11,11,0.0,Finished,1,0,0,202312
+2023,12,Belgian Grand Prix,spa,BOT,Alfa Romeo,13,12,12,0.0,Finished,1,0,0,202312
+2023,12,Belgian Grand Prix,spa,ZHO,Alfa Romeo,17,13,13,0.0,Finished,1,0,0,202312
+2023,12,Belgian Grand Prix,spa,ALB,Williams,15,14,14,0.0,Finished,1,0,0,202312
+2023,12,Belgian Grand Prix,spa,MAG,Haas F1 Team,16,15,15,0.0,Finished,1,0,0,202312
+2023,12,Belgian Grand Prix,spa,RIC,AlphaTauri,19,16,16,0.0,Finished,1,0,0,202312
+2023,12,Belgian Grand Prix,spa,SAR,Williams,18,17,17,0.0,Finished,1,0,0,202312
+2023,12,Belgian Grand Prix,spa,HUL,Haas F1 Team,20,18,18,0.0,Finished,1,0,0,202312
+2023,12,Belgian Grand Prix,spa,SAI,Ferrari,4,19,R,0.0,Retired,0,0,0,202312
+2023,12,Belgian Grand Prix,spa,PIA,McLaren,5,20,R,0.0,Retired,0,0,0,202312
+2023,13,Dutch Grand Prix,zandvoort,VER,Red Bull,1,1,1,25.0,Finished,1,1,1,202313
+2023,13,Dutch Grand Prix,zandvoort,ALO,Aston Martin,5,2,2,19.0,Finished,1,0,0,202313
+2023,13,Dutch Grand Prix,zandvoort,GAS,Alpine F1 Team,12,3,3,15.0,Finished,1,0,0,202313
+2023,13,Dutch Grand Prix,zandvoort,PER,Red Bull,7,4,4,12.0,Finished,1,0,0,202313
+2023,13,Dutch Grand Prix,zandvoort,SAI,Ferrari,6,5,5,10.0,Finished,1,0,0,202313
+2023,13,Dutch Grand Prix,zandvoort,HAM,Mercedes,13,6,6,8.0,Finished,1,0,0,202313
+2023,13,Dutch Grand Prix,zandvoort,NOR,McLaren,2,7,7,6.0,Finished,1,0,0,202313
+2023,13,Dutch Grand Prix,zandvoort,ALB,Williams,4,8,8,4.0,Finished,1,0,0,202313
+2023,13,Dutch Grand Prix,zandvoort,PIA,McLaren,8,9,9,2.0,Finished,1,0,0,202313
+2023,13,Dutch Grand Prix,zandvoort,OCO,Alpine F1 Team,16,10,10,1.0,Finished,1,0,0,202313
+2023,13,Dutch Grand Prix,zandvoort,STR,Aston Martin,11,11,11,0.0,Finished,1,0,0,202313
+2023,13,Dutch Grand Prix,zandvoort,HUL,Haas F1 Team,14,12,12,0.0,Finished,1,0,0,202313
+2023,13,Dutch Grand Prix,zandvoort,LAW,AlphaTauri,19,13,13,0.0,Finished,1,0,0,202313
+2023,13,Dutch Grand Prix,zandvoort,BOT,Alfa Romeo,18,14,14,0.0,Finished,1,0,0,202313
+2023,13,Dutch Grand Prix,zandvoort,TSU,AlphaTauri,17,15,15,0.0,Finished,1,0,0,202313
+2023,13,Dutch Grand Prix,zandvoort,MAG,Haas F1 Team,20,16,16,0.0,Finished,1,0,0,202313
+2023,13,Dutch Grand Prix,zandvoort,RUS,Mercedes,3,17,17,0.0,Finished,1,0,0,202313
+2023,13,Dutch Grand Prix,zandvoort,ZHO,Alfa Romeo,15,18,R,0.0,Accident,0,0,0,202313
+2023,13,Dutch Grand Prix,zandvoort,LEC,Ferrari,9,19,R,0.0,Undertray,0,0,0,202313
+2023,13,Dutch Grand Prix,zandvoort,SAR,Williams,10,20,R,0.0,Accident,0,0,0,202313
+2023,14,Italian Grand Prix,monza,VER,Red Bull,2,1,1,25.0,Finished,1,1,0,202314
+2023,14,Italian Grand Prix,monza,PER,Red Bull,5,2,2,18.0,Finished,1,0,0,202314
+2023,14,Italian Grand Prix,monza,SAI,Ferrari,1,3,3,15.0,Finished,1,0,1,202314
+2023,14,Italian Grand Prix,monza,LEC,Ferrari,3,4,4,12.0,Finished,1,0,0,202314
+2023,14,Italian Grand Prix,monza,RUS,Mercedes,4,5,5,10.0,Finished,1,0,0,202314
+2023,14,Italian Grand Prix,monza,HAM,Mercedes,8,6,6,8.0,Finished,1,0,0,202314
+2023,14,Italian Grand Prix,monza,ALB,Williams,6,7,7,6.0,Finished,1,0,0,202314
+2023,14,Italian Grand Prix,monza,NOR,McLaren,9,8,8,4.0,Finished,1,0,0,202314
+2023,14,Italian Grand Prix,monza,ALO,Aston Martin,10,9,9,2.0,Finished,1,0,0,202314
+2023,14,Italian Grand Prix,monza,BOT,Alfa Romeo,14,10,10,1.0,Finished,1,0,0,202314
+2023,14,Italian Grand Prix,monza,LAW,AlphaTauri,12,11,11,0.0,Finished,1,0,0,202314
+2023,14,Italian Grand Prix,monza,PIA,McLaren,7,12,12,0.0,Finished,1,0,0,202314
+2023,14,Italian Grand Prix,monza,SAR,Williams,15,13,13,0.0,Finished,1,0,0,202314
+2023,14,Italian Grand Prix,monza,ZHO,Alfa Romeo,16,14,14,0.0,Finished,1,0,0,202314
+2023,14,Italian Grand Prix,monza,GAS,Alpine F1 Team,17,15,15,0.0,Finished,1,0,0,202314
+2023,14,Italian Grand Prix,monza,STR,Aston Martin,20,16,16,0.0,Finished,1,0,0,202314
+2023,14,Italian Grand Prix,monza,HUL,Haas F1 Team,13,17,17,0.0,Lapped,1,0,0,202314
+2023,14,Italian Grand Prix,monza,MAG,Haas F1 Team,19,18,18,0.0,Lapped,1,0,0,202314
+2023,14,Italian Grand Prix,monza,OCO,Alpine F1 Team,18,19,R,0.0,Retired,0,0,0,202314
+2023,14,Italian Grand Prix,monza,TSU,AlphaTauri,11,20,W,0.0,Did not start,0,0,0,202314
+2023,15,Singapore Grand Prix,marina_bay,SAI,Ferrari,1,1,1,25.0,Finished,1,1,1,202315
+2023,15,Singapore Grand Prix,marina_bay,NOR,McLaren,4,2,2,18.0,Finished,1,0,0,202315
+2023,15,Singapore Grand Prix,marina_bay,HAM,Mercedes,5,3,3,16.0,Finished,1,0,0,202315
+2023,15,Singapore Grand Prix,marina_bay,LEC,Ferrari,3,4,4,12.0,Finished,1,0,0,202315
+2023,15,Singapore Grand Prix,marina_bay,VER,Red Bull,11,5,5,10.0,Finished,1,0,0,202315
+2023,15,Singapore Grand Prix,marina_bay,GAS,Alpine F1 Team,12,6,6,8.0,Finished,1,0,0,202315
+2023,15,Singapore Grand Prix,marina_bay,PIA,McLaren,17,7,7,6.0,Finished,1,0,0,202315
+2023,15,Singapore Grand Prix,marina_bay,PER,Red Bull,13,8,8,4.0,Finished,1,0,0,202315
+2023,15,Singapore Grand Prix,marina_bay,LAW,AlphaTauri,10,9,9,2.0,Finished,1,0,0,202315
+2023,15,Singapore Grand Prix,marina_bay,MAG,Haas F1 Team,6,10,10,1.0,Finished,1,0,0,202315
+2023,15,Singapore Grand Prix,marina_bay,ALB,Williams,14,11,11,0.0,Finished,1,0,0,202315
+2023,15,Singapore Grand Prix,marina_bay,ZHO,Alfa Romeo,19,12,12,0.0,Finished,1,0,0,202315
+2023,15,Singapore Grand Prix,marina_bay,HUL,Haas F1 Team,9,13,13,0.0,Finished,1,0,0,202315
+2023,15,Singapore Grand Prix,marina_bay,SAR,Williams,18,14,14,0.0,Finished,1,0,0,202315
+2023,15,Singapore Grand Prix,marina_bay,ALO,Aston Martin,7,15,15,0.0,Finished,1,0,0,202315
+2023,15,Singapore Grand Prix,marina_bay,RUS,Mercedes,2,16,16,0.0,Retired,1,0,0,202315
+2023,15,Singapore Grand Prix,marina_bay,BOT,Alfa Romeo,16,17,R,0.0,Retired,0,0,0,202315
+2023,15,Singapore Grand Prix,marina_bay,OCO,Alpine F1 Team,8,18,R,0.0,Retired,0,0,0,202315
+2023,15,Singapore Grand Prix,marina_bay,TSU,AlphaTauri,15,19,R,0.0,Retired,0,0,0,202315
+2023,15,Singapore Grand Prix,marina_bay,STR,Aston Martin,20,20,W,0.0,Withdrew,0,0,0,202315
+2023,16,Japanese Grand Prix,suzuka,VER,Red Bull,1,1,1,26.0,Finished,1,1,1,202316
+2023,16,Japanese Grand Prix,suzuka,NOR,McLaren,3,2,2,18.0,Finished,1,0,0,202316
+2023,16,Japanese Grand Prix,suzuka,PIA,McLaren,2,3,3,15.0,Finished,1,0,0,202316
+2023,16,Japanese Grand Prix,suzuka,LEC,Ferrari,4,4,4,12.0,Finished,1,0,0,202316
+2023,16,Japanese Grand Prix,suzuka,HAM,Mercedes,7,5,5,10.0,Finished,1,0,0,202316
+2023,16,Japanese Grand Prix,suzuka,SAI,Ferrari,6,6,6,8.0,Finished,1,0,0,202316
+2023,16,Japanese Grand Prix,suzuka,RUS,Mercedes,8,7,7,6.0,Finished,1,0,0,202316
+2023,16,Japanese Grand Prix,suzuka,ALO,Aston Martin,10,8,8,4.0,Finished,1,0,0,202316
+2023,16,Japanese Grand Prix,suzuka,OCO,Alpine F1 Team,14,9,9,2.0,Finished,1,0,0,202316
+2023,16,Japanese Grand Prix,suzuka,GAS,Alpine F1 Team,12,10,10,1.0,Finished,1,0,0,202316
+2023,16,Japanese Grand Prix,suzuka,LAW,AlphaTauri,11,11,11,0.0,Lapped,1,0,0,202316
+2023,16,Japanese Grand Prix,suzuka,TSU,AlphaTauri,9,12,12,0.0,Lapped,1,0,0,202316
+2023,16,Japanese Grand Prix,suzuka,ZHO,Alfa Romeo,19,13,13,0.0,Lapped,1,0,0,202316
+2023,16,Japanese Grand Prix,suzuka,HUL,Haas F1 Team,18,14,14,0.0,Lapped,1,0,0,202316
+2023,16,Japanese Grand Prix,suzuka,MAG,Haas F1 Team,15,15,15,0.0,Lapped,1,0,0,202316
+2023,16,Japanese Grand Prix,suzuka,ALB,Williams,13,16,R,0.0,Retired,0,0,0,202316
+2023,16,Japanese Grand Prix,suzuka,SAR,Williams,20,17,R,0.0,Retired,0,0,0,202316
+2023,16,Japanese Grand Prix,suzuka,STR,Aston Martin,17,18,R,0.0,Retired,0,0,0,202316
+2023,16,Japanese Grand Prix,suzuka,PER,Red Bull,5,19,R,0.0,Retired,0,0,0,202316
+2023,16,Japanese Grand Prix,suzuka,BOT,Alfa Romeo,16,20,R,0.0,Retired,0,0,0,202316
+2023,17,Qatar Grand Prix,losail,VER,Red Bull,1,1,1,26.0,Finished,1,1,1,202317
+2023,17,Qatar Grand Prix,losail,PIA,McLaren,6,2,2,18.0,Finished,1,0,0,202317
+2023,17,Qatar Grand Prix,losail,NOR,McLaren,10,3,3,15.0,Finished,1,0,0,202317
+2023,17,Qatar Grand Prix,losail,RUS,Mercedes,2,4,4,12.0,Finished,1,0,0,202317
+2023,17,Qatar Grand Prix,losail,LEC,Ferrari,5,5,5,10.0,Finished,1,0,0,202317
+2023,17,Qatar Grand Prix,losail,ALO,Aston Martin,4,6,6,8.0,Finished,1,0,0,202317
+2023,17,Qatar Grand Prix,losail,OCO,Alpine F1 Team,8,7,7,6.0,Finished,1,0,0,202317
+2023,17,Qatar Grand Prix,losail,BOT,Alfa Romeo,9,8,8,4.0,Finished,1,0,0,202317
+2023,17,Qatar Grand Prix,losail,ZHO,Alfa Romeo,19,9,9,2.0,Finished,1,0,0,202317
+2023,17,Qatar Grand Prix,losail,PER,Red Bull,20,10,10,1.0,Finished,1,0,0,202317
+2023,17,Qatar Grand Prix,losail,STR,Aston Martin,16,11,11,0.0,Finished,1,0,0,202317
+2023,17,Qatar Grand Prix,losail,GAS,Alpine F1 Team,7,12,12,0.0,Finished,1,0,0,202317
+2023,17,Qatar Grand Prix,losail,ALB,Williams,13,13,13,0.0,Finished,1,0,0,202317
+2023,17,Qatar Grand Prix,losail,MAG,Haas F1 Team,18,14,14,0.0,Lapped,1,0,0,202317
+2023,17,Qatar Grand Prix,losail,TSU,AlphaTauri,11,15,15,0.0,Lapped,1,0,0,202317
+2023,17,Qatar Grand Prix,losail,HUL,Haas F1 Team,14,16,16,0.0,Lapped,1,0,0,202317
+2023,17,Qatar Grand Prix,losail,LAW,AlphaTauri,17,17,17,0.0,Lapped,1,0,0,202317
+2023,17,Qatar Grand Prix,losail,SAR,Williams,15,18,R,0.0,Retired,0,0,0,202317
+2023,17,Qatar Grand Prix,losail,HAM,Mercedes,3,19,R,0.0,Retired,0,0,0,202317
+2023,17,Qatar Grand Prix,losail,SAI,Ferrari,12,20,W,0.0,Did not start,0,0,0,202317
+2023,18,United States Grand Prix,americas,VER,Red Bull,6,1,1,25.0,Finished,1,1,0,202318
+2023,18,United States Grand Prix,americas,NOR,McLaren,2,2,2,18.0,Finished,1,0,0,202318
+2023,18,United States Grand Prix,americas,SAI,Ferrari,4,3,3,15.0,Finished,1,0,0,202318
+2023,18,United States Grand Prix,americas,PER,Red Bull,9,4,4,12.0,Finished,1,0,0,202318
+2023,18,United States Grand Prix,americas,RUS,Mercedes,5,5,5,10.0,Finished,1,0,0,202318
+2023,18,United States Grand Prix,americas,GAS,Alpine F1 Team,7,6,6,8.0,Finished,1,0,0,202318
+2023,18,United States Grand Prix,americas,STR,Aston Martin,20,7,7,6.0,Finished,1,0,0,202318
+2023,18,United States Grand Prix,americas,TSU,AlphaTauri,11,8,8,5.0,Finished,1,0,0,202318
+2023,18,United States Grand Prix,americas,ALB,Williams,15,9,9,2.0,Finished,1,0,0,202318
+2023,18,United States Grand Prix,americas,SAR,Williams,16,10,10,1.0,Finished,1,0,0,202318
+2023,18,United States Grand Prix,americas,HUL,Haas F1 Team,18,11,11,0.0,Finished,1,0,0,202318
+2023,18,United States Grand Prix,americas,BOT,Alfa Romeo,13,12,12,0.0,Finished,1,0,0,202318
+2023,18,United States Grand Prix,americas,ZHO,Alfa Romeo,12,13,13,0.0,Lapped,1,0,0,202318
+2023,18,United States Grand Prix,americas,MAG,Haas F1 Team,17,14,14,0.0,Lapped,1,0,0,202318
+2023,18,United States Grand Prix,americas,RIC,AlphaTauri,14,15,15,0.0,Lapped,1,0,0,202318
+2023,18,United States Grand Prix,americas,ALO,Aston Martin,19,16,R,0.0,Retired,0,0,0,202318
+2023,18,United States Grand Prix,americas,PIA,McLaren,10,17,R,0.0,Retired,0,0,0,202318
+2023,18,United States Grand Prix,americas,OCO,Alpine F1 Team,8,18,R,0.0,Retired,0,0,0,202318
+2023,18,United States Grand Prix,americas,HAM,Mercedes,3,19,19,0.0,Disqualified,1,0,0,202318
+2023,18,United States Grand Prix,americas,LEC,Ferrari,1,20,20,0.0,Disqualified,1,0,1,202318
+2023,19,Mexico City Grand Prix,rodriguez,VER,Red Bull,3,1,1,25.0,Finished,1,1,0,202319
+2023,19,Mexico City Grand Prix,rodriguez,HAM,Mercedes,6,2,2,19.0,Finished,1,0,0,202319
+2023,19,Mexico City Grand Prix,rodriguez,LEC,Ferrari,1,3,3,15.0,Finished,1,0,1,202319
+2023,19,Mexico City Grand Prix,rodriguez,SAI,Ferrari,2,4,4,12.0,Finished,1,0,0,202319
+2023,19,Mexico City Grand Prix,rodriguez,NOR,McLaren,17,5,5,10.0,Finished,1,0,0,202319
+2023,19,Mexico City Grand Prix,rodriguez,RUS,Mercedes,8,6,6,8.0,Finished,1,0,0,202319
+2023,19,Mexico City Grand Prix,rodriguez,RIC,AlphaTauri,4,7,7,6.0,Finished,1,0,0,202319
+2023,19,Mexico City Grand Prix,rodriguez,PIA,McLaren,7,8,8,4.0,Finished,1,0,0,202319
+2023,19,Mexico City Grand Prix,rodriguez,ALB,Williams,14,9,9,2.0,Finished,1,0,0,202319
+2023,19,Mexico City Grand Prix,rodriguez,OCO,Alpine F1 Team,15,10,10,1.0,Finished,1,0,0,202319
+2023,19,Mexico City Grand Prix,rodriguez,GAS,Alpine F1 Team,11,11,11,0.0,Finished,1,0,0,202319
+2023,19,Mexico City Grand Prix,rodriguez,TSU,AlphaTauri,18,12,12,0.0,Finished,1,0,0,202319
+2023,19,Mexico City Grand Prix,rodriguez,HUL,Haas F1 Team,12,13,13,0.0,Finished,1,0,0,202319
+2023,19,Mexico City Grand Prix,rodriguez,ZHO,Alfa Romeo,10,14,14,0.0,Finished,1,0,0,202319
+2023,19,Mexico City Grand Prix,rodriguez,BOT,Alfa Romeo,9,15,15,0.0,Finished,1,0,0,202319
+2023,19,Mexico City Grand Prix,rodriguez,SAR,Williams,19,16,16,0.0,Retired,1,0,0,202319
+2023,19,Mexico City Grand Prix,rodriguez,STR,Aston Martin,20,17,17,0.0,Collision damage,1,0,0,202319
+2023,19,Mexico City Grand Prix,rodriguez,ALO,Aston Martin,13,18,W,0.0,Withdrew,0,0,0,202319
+2023,19,Mexico City Grand Prix,rodriguez,MAG,Haas F1 Team,16,19,R,0.0,Accident,0,0,0,202319
+2023,19,Mexico City Grand Prix,rodriguez,PER,Red Bull,5,20,R,0.0,Collision damage,0,0,0,202319
+2023,20,São Paulo Grand Prix,interlagos,VER,Red Bull,1,1,1,25.0,Finished,1,1,1,202320
+2023,20,São Paulo Grand Prix,interlagos,NOR,McLaren,6,2,2,19.0,Finished,1,0,0,202320
+2023,20,São Paulo Grand Prix,interlagos,ALO,Aston Martin,4,3,3,15.0,Finished,1,0,0,202320
+2023,20,São Paulo Grand Prix,interlagos,PER,Red Bull,9,4,4,12.0,Finished,1,0,0,202320
+2023,20,São Paulo Grand Prix,interlagos,STR,Aston Martin,3,5,5,10.0,Finished,1,0,0,202320
+2023,20,São Paulo Grand Prix,interlagos,SAI,Ferrari,7,6,6,8.0,Finished,1,0,0,202320
+2023,20,São Paulo Grand Prix,interlagos,GAS,Alpine F1 Team,15,7,7,6.0,Finished,1,0,0,202320
+2023,20,São Paulo Grand Prix,interlagos,HAM,Mercedes,5,8,8,4.0,Finished,1,0,0,202320
+2023,20,São Paulo Grand Prix,interlagos,TSU,AlphaTauri,16,9,9,2.0,Finished,1,0,0,202320
+2023,20,São Paulo Grand Prix,interlagos,OCO,Alpine F1 Team,14,10,10,1.0,Lapped,1,0,0,202320
+2023,20,São Paulo Grand Prix,interlagos,SAR,Williams,19,11,11,0.0,Lapped,1,0,0,202320
+2023,20,São Paulo Grand Prix,interlagos,HUL,Haas F1 Team,11,12,12,0.0,Lapped,1,0,0,202320
+2023,20,São Paulo Grand Prix,interlagos,RIC,AlphaTauri,17,13,13,0.0,Lapped,1,0,0,202320
+2023,20,São Paulo Grand Prix,interlagos,PIA,McLaren,10,14,14,0.0,Lapped,1,0,0,202320
+2023,20,São Paulo Grand Prix,interlagos,RUS,Mercedes,8,15,R,0.0,Retired,0,0,0,202320
+2023,20,São Paulo Grand Prix,interlagos,BOT,Alfa Romeo,18,16,R,0.0,Retired,0,0,0,202320
+2023,20,São Paulo Grand Prix,interlagos,ZHO,Alfa Romeo,20,17,R,0.0,Retired,0,0,0,202320
+2023,20,São Paulo Grand Prix,interlagos,MAG,Haas F1 Team,12,18,R,0.0,Retired,0,0,0,202320
+2023,20,São Paulo Grand Prix,interlagos,ALB,Williams,13,19,R,0.0,Retired,0,0,0,202320
+2023,20,São Paulo Grand Prix,interlagos,LEC,Ferrari,2,20,W,0.0,Did not start,0,0,0,202320
+2023,21,Las Vegas Grand Prix,vegas,VER,Red Bull,2,1,1,25.0,Finished,1,1,0,202321
+2023,21,Las Vegas Grand Prix,vegas,LEC,Ferrari,1,2,2,18.0,Finished,1,0,1,202321
+2023,21,Las Vegas Grand Prix,vegas,PER,Red Bull,11,3,3,15.0,Finished,1,0,0,202321
+2023,21,Las Vegas Grand Prix,vegas,OCO,Alpine F1 Team,16,4,4,12.0,Finished,1,0,0,202321
+2023,21,Las Vegas Grand Prix,vegas,STR,Aston Martin,19,5,5,10.0,Finished,1,0,0,202321
+2023,21,Las Vegas Grand Prix,vegas,SAI,Ferrari,12,6,6,8.0,Finished,1,0,0,202321
+2023,21,Las Vegas Grand Prix,vegas,HAM,Mercedes,10,7,7,6.0,Finished,1,0,0,202321
+2023,21,Las Vegas Grand Prix,vegas,RUS,Mercedes,3,8,8,4.0,Finished,1,0,0,202321
+2023,21,Las Vegas Grand Prix,vegas,ALO,Aston Martin,9,9,9,2.0,Finished,1,0,0,202321
+2023,21,Las Vegas Grand Prix,vegas,PIA,McLaren,18,10,10,2.0,Finished,1,0,0,202321
+2023,21,Las Vegas Grand Prix,vegas,GAS,Alpine F1 Team,4,11,11,0.0,Finished,1,0,0,202321
+2023,21,Las Vegas Grand Prix,vegas,ALB,Williams,5,12,12,0.0,Finished,1,0,0,202321
+2023,21,Las Vegas Grand Prix,vegas,MAG,Haas F1 Team,8,13,13,0.0,Finished,1,0,0,202321
+2023,21,Las Vegas Grand Prix,vegas,RIC,AlphaTauri,14,14,14,0.0,Finished,1,0,0,202321
+2023,21,Las Vegas Grand Prix,vegas,ZHO,Alfa Romeo,17,15,15,0.0,Finished,1,0,0,202321
+2023,21,Las Vegas Grand Prix,vegas,SAR,Williams,6,16,16,0.0,Finished,1,0,0,202321
+2023,21,Las Vegas Grand Prix,vegas,BOT,Alfa Romeo,7,17,17,0.0,Finished,1,0,0,202321
+2023,21,Las Vegas Grand Prix,vegas,TSU,AlphaTauri,20,18,18,0.0,Retired,1,0,0,202321
+2023,21,Las Vegas Grand Prix,vegas,HUL,Haas F1 Team,13,19,19,0.0,Retired,1,0,0,202321
+2023,21,Las Vegas Grand Prix,vegas,NOR,McLaren,15,20,R,0.0,Retired,0,0,0,202321
+2023,22,Abu Dhabi Grand Prix,yas_marina,VER,Red Bull,1,1,1,26.0,Finished,1,1,1,202322
+2023,22,Abu Dhabi Grand Prix,yas_marina,LEC,Ferrari,2,2,2,18.0,Finished,1,0,0,202322
+2023,22,Abu Dhabi Grand Prix,yas_marina,RUS,Mercedes,4,3,3,15.0,Finished,1,0,0,202322
+2023,22,Abu Dhabi Grand Prix,yas_marina,PER,Red Bull,9,4,4,12.0,Finished,1,0,0,202322
+2023,22,Abu Dhabi Grand Prix,yas_marina,NOR,McLaren,5,5,5,10.0,Finished,1,0,0,202322
+2023,22,Abu Dhabi Grand Prix,yas_marina,PIA,McLaren,3,6,6,8.0,Finished,1,0,0,202322
+2023,22,Abu Dhabi Grand Prix,yas_marina,ALO,Aston Martin,7,7,7,6.0,Finished,1,0,0,202322
+2023,22,Abu Dhabi Grand Prix,yas_marina,TSU,AlphaTauri,6,8,8,4.0,Finished,1,0,0,202322
+2023,22,Abu Dhabi Grand Prix,yas_marina,HAM,Mercedes,11,9,9,2.0,Finished,1,0,0,202322
+2023,22,Abu Dhabi Grand Prix,yas_marina,STR,Aston Martin,13,10,10,1.0,Finished,1,0,0,202322
+2023,22,Abu Dhabi Grand Prix,yas_marina,RIC,AlphaTauri,15,11,11,0.0,Finished,1,0,0,202322
+2023,22,Abu Dhabi Grand Prix,yas_marina,OCO,Alpine F1 Team,12,12,12,0.0,Finished,1,0,0,202322
+2023,22,Abu Dhabi Grand Prix,yas_marina,GAS,Alpine F1 Team,10,13,13,0.0,Finished,1,0,0,202322
+2023,22,Abu Dhabi Grand Prix,yas_marina,ALB,Williams,14,14,14,0.0,Finished,1,0,0,202322
+2023,22,Abu Dhabi Grand Prix,yas_marina,HUL,Haas F1 Team,8,15,15,0.0,Finished,1,0,0,202322
+2023,22,Abu Dhabi Grand Prix,yas_marina,SAR,Williams,20,16,16,0.0,Finished,1,0,0,202322
+2023,22,Abu Dhabi Grand Prix,yas_marina,ZHO,Alfa Romeo,19,17,17,0.0,Finished,1,0,0,202322
+2023,22,Abu Dhabi Grand Prix,yas_marina,SAI,Ferrari,16,18,18,0.0,Retired,1,0,0,202322
+2023,22,Abu Dhabi Grand Prix,yas_marina,BOT,Alfa Romeo,18,19,19,0.0,Lapped,1,0,0,202322
+2023,22,Abu Dhabi Grand Prix,yas_marina,MAG,Haas F1 Team,17,20,20,0.0,Lapped,1,0,0,202322
+2024,1,Bahrain Grand Prix,bahrain,VER,Red Bull,1,1,1,26.0,Finished,1,1,1,202401
+2024,1,Bahrain Grand Prix,bahrain,PER,Red Bull,5,2,2,18.0,Finished,1,0,0,202401
+2024,1,Bahrain Grand Prix,bahrain,SAI,Ferrari,4,3,3,15.0,Finished,1,0,0,202401
+2024,1,Bahrain Grand Prix,bahrain,LEC,Ferrari,2,4,4,12.0,Finished,1,0,0,202401
+2024,1,Bahrain Grand Prix,bahrain,RUS,Mercedes,3,5,5,10.0,Finished,1,0,0,202401
+2024,1,Bahrain Grand Prix,bahrain,NOR,McLaren,7,6,6,8.0,Finished,1,0,0,202401
+2024,1,Bahrain Grand Prix,bahrain,HAM,Mercedes,9,7,7,6.0,Finished,1,0,0,202401
+2024,1,Bahrain Grand Prix,bahrain,PIA,McLaren,8,8,8,4.0,Finished,1,0,0,202401
+2024,1,Bahrain Grand Prix,bahrain,ALO,Aston Martin,6,9,9,2.0,Finished,1,0,0,202401
+2024,1,Bahrain Grand Prix,bahrain,STR,Aston Martin,12,10,10,1.0,Finished,1,0,0,202401
+2024,1,Bahrain Grand Prix,bahrain,ZHO,Sauber,17,11,11,0.0,Lapped,1,0,0,202401
+2024,1,Bahrain Grand Prix,bahrain,MAG,Haas F1 Team,15,12,12,0.0,Lapped,1,0,0,202401
+2024,1,Bahrain Grand Prix,bahrain,RIC,RB F1 Team,14,13,13,0.0,Lapped,1,0,0,202401
+2024,1,Bahrain Grand Prix,bahrain,TSU,RB F1 Team,11,14,14,0.0,Lapped,1,0,0,202401
+2024,1,Bahrain Grand Prix,bahrain,ALB,Williams,13,15,15,0.0,Lapped,1,0,0,202401
+2024,1,Bahrain Grand Prix,bahrain,HUL,Haas F1 Team,10,16,16,0.0,Lapped,1,0,0,202401
+2024,1,Bahrain Grand Prix,bahrain,OCO,Alpine F1 Team,19,17,17,0.0,Lapped,1,0,0,202401
+2024,1,Bahrain Grand Prix,bahrain,GAS,Alpine F1 Team,20,18,18,0.0,Lapped,1,0,0,202401
+2024,1,Bahrain Grand Prix,bahrain,BOT,Sauber,16,19,19,0.0,Lapped,1,0,0,202401
+2024,1,Bahrain Grand Prix,bahrain,SAR,Williams,18,20,20,0.0,Lapped,1,0,0,202401
+2024,2,Saudi Arabian Grand Prix,jeddah,VER,Red Bull,1,1,1,25.0,Finished,1,1,1,202402
+2024,2,Saudi Arabian Grand Prix,jeddah,PER,Red Bull,3,2,2,18.0,Finished,1,0,0,202402
+2024,2,Saudi Arabian Grand Prix,jeddah,LEC,Ferrari,2,3,3,16.0,Finished,1,0,0,202402
+2024,2,Saudi Arabian Grand Prix,jeddah,PIA,McLaren,5,4,4,12.0,Finished,1,0,0,202402
+2024,2,Saudi Arabian Grand Prix,jeddah,ALO,Aston Martin,4,5,5,10.0,Finished,1,0,0,202402
+2024,2,Saudi Arabian Grand Prix,jeddah,RUS,Mercedes,7,6,6,8.0,Finished,1,0,0,202402
+2024,2,Saudi Arabian Grand Prix,jeddah,BEA,Ferrari,11,7,7,6.0,Finished,1,0,0,202402
+2024,2,Saudi Arabian Grand Prix,jeddah,NOR,McLaren,6,8,8,4.0,Finished,1,0,0,202402
+2024,2,Saudi Arabian Grand Prix,jeddah,HAM,Mercedes,8,9,9,2.0,Finished,1,0,0,202402
+2024,2,Saudi Arabian Grand Prix,jeddah,HUL,Haas F1 Team,15,10,10,1.0,Finished,1,0,0,202402
+2024,2,Saudi Arabian Grand Prix,jeddah,ALB,Williams,12,11,11,0.0,Finished,1,0,0,202402
+2024,2,Saudi Arabian Grand Prix,jeddah,MAG,Haas F1 Team,13,12,12,0.0,Finished,1,0,0,202402
+2024,2,Saudi Arabian Grand Prix,jeddah,OCO,Alpine F1 Team,17,13,13,0.0,Lapped,1,0,0,202402
+2024,2,Saudi Arabian Grand Prix,jeddah,SAR,Williams,19,14,14,0.0,Lapped,1,0,0,202402
+2024,2,Saudi Arabian Grand Prix,jeddah,TSU,RB F1 Team,9,15,15,0.0,Lapped,1,0,0,202402
+2024,2,Saudi Arabian Grand Prix,jeddah,RIC,RB F1 Team,14,16,16,0.0,Lapped,1,0,0,202402
+2024,2,Saudi Arabian Grand Prix,jeddah,BOT,Sauber,16,17,17,0.0,Lapped,1,0,0,202402
+2024,2,Saudi Arabian Grand Prix,jeddah,ZHO,Sauber,20,18,18,0.0,Lapped,1,0,0,202402
+2024,2,Saudi Arabian Grand Prix,jeddah,STR,Aston Martin,10,19,R,0.0,Retired,0,0,0,202402
+2024,2,Saudi Arabian Grand Prix,jeddah,GAS,Alpine F1 Team,18,20,R,0.0,Retired,0,0,0,202402
+2024,3,Australian Grand Prix,albert_park,SAI,Ferrari,2,1,1,25.0,Finished,1,1,0,202403
+2024,3,Australian Grand Prix,albert_park,LEC,Ferrari,4,2,2,19.0,Finished,1,0,0,202403
+2024,3,Australian Grand Prix,albert_park,NOR,McLaren,3,3,3,15.0,Finished,1,0,0,202403
+2024,3,Australian Grand Prix,albert_park,PIA,McLaren,5,4,4,12.0,Finished,1,0,0,202403
+2024,3,Australian Grand Prix,albert_park,PER,Red Bull,6,5,5,10.0,Finished,1,0,0,202403
+2024,3,Australian Grand Prix,albert_park,STR,Aston Martin,9,6,6,8.0,Finished,1,0,0,202403
+2024,3,Australian Grand Prix,albert_park,TSU,RB F1 Team,8,7,7,6.0,Finished,1,0,0,202403
+2024,3,Australian Grand Prix,albert_park,ALO,Aston Martin,10,8,8,4.0,Finished,1,0,0,202403
+2024,3,Australian Grand Prix,albert_park,HUL,Haas F1 Team,16,9,9,2.0,Finished,1,0,0,202403
+2024,3,Australian Grand Prix,albert_park,MAG,Haas F1 Team,14,10,10,1.0,Lapped,1,0,0,202403
+2024,3,Australian Grand Prix,albert_park,ALB,Williams,12,11,11,0.0,Lapped,1,0,0,202403
+2024,3,Australian Grand Prix,albert_park,RIC,RB F1 Team,18,12,12,0.0,Lapped,1,0,0,202403
+2024,3,Australian Grand Prix,albert_park,GAS,Alpine F1 Team,17,13,13,0.0,Lapped,1,0,0,202403
+2024,3,Australian Grand Prix,albert_park,BOT,Sauber,13,14,14,0.0,Lapped,1,0,0,202403
+2024,3,Australian Grand Prix,albert_park,ZHO,Sauber,19,15,15,0.0,Lapped,1,0,0,202403
+2024,3,Australian Grand Prix,albert_park,OCO,Alpine F1 Team,15,16,16,0.0,Lapped,1,0,0,202403
+2024,3,Australian Grand Prix,albert_park,RUS,Mercedes,7,17,17,0.0,Retired,1,0,0,202403
+2024,3,Australian Grand Prix,albert_park,HAM,Mercedes,11,18,R,0.0,Retired,0,0,0,202403
+2024,3,Australian Grand Prix,albert_park,VER,Red Bull,1,19,R,0.0,Retired,0,0,1,202403
+2024,4,Japanese Grand Prix,suzuka,VER,Red Bull,1,1,1,26.0,Finished,1,1,1,202404
+2024,4,Japanese Grand Prix,suzuka,PER,Red Bull,2,2,2,18.0,Finished,1,0,0,202404
+2024,4,Japanese Grand Prix,suzuka,SAI,Ferrari,4,3,3,15.0,Finished,1,0,0,202404
+2024,4,Japanese Grand Prix,suzuka,LEC,Ferrari,8,4,4,12.0,Finished,1,0,0,202404
+2024,4,Japanese Grand Prix,suzuka,NOR,McLaren,3,5,5,10.0,Finished,1,0,0,202404
+2024,4,Japanese Grand Prix,suzuka,ALO,Aston Martin,5,6,6,8.0,Finished,1,0,0,202404
+2024,4,Japanese Grand Prix,suzuka,RUS,Mercedes,9,7,7,6.0,Finished,1,0,0,202404
+2024,4,Japanese Grand Prix,suzuka,PIA,McLaren,6,8,8,4.0,Finished,1,0,0,202404
+2024,4,Japanese Grand Prix,suzuka,HAM,Mercedes,7,9,9,2.0,Finished,1,0,0,202404
+2024,4,Japanese Grand Prix,suzuka,TSU,RB F1 Team,10,10,10,1.0,Lapped,1,0,0,202404
+2024,4,Japanese Grand Prix,suzuka,HUL,Haas F1 Team,12,11,11,0.0,Lapped,1,0,0,202404
+2024,4,Japanese Grand Prix,suzuka,STR,Aston Martin,16,12,12,0.0,Lapped,1,0,0,202404
+2024,4,Japanese Grand Prix,suzuka,MAG,Haas F1 Team,18,13,13,0.0,Lapped,1,0,0,202404
+2024,4,Japanese Grand Prix,suzuka,BOT,Sauber,13,14,14,0.0,Lapped,1,0,0,202404
+2024,4,Japanese Grand Prix,suzuka,OCO,Alpine F1 Team,15,15,15,0.0,Lapped,1,0,0,202404
+2024,4,Japanese Grand Prix,suzuka,GAS,Alpine F1 Team,17,16,16,0.0,Lapped,1,0,0,202404
+2024,4,Japanese Grand Prix,suzuka,SAR,Williams,19,17,17,0.0,Lapped,1,0,0,202404
+2024,4,Japanese Grand Prix,suzuka,ZHO,Sauber,20,18,R,0.0,Retired,0,0,0,202404
+2024,4,Japanese Grand Prix,suzuka,RIC,RB F1 Team,11,19,R,0.0,Retired,0,0,0,202404
+2024,4,Japanese Grand Prix,suzuka,ALB,Williams,14,20,R,0.0,Retired,0,0,0,202404
+2024,5,Chinese Grand Prix,shanghai,VER,Red Bull,1,1,1,25.0,Finished,1,1,1,202405
+2024,5,Chinese Grand Prix,shanghai,NOR,McLaren,4,2,2,18.0,Finished,1,0,0,202405
+2024,5,Chinese Grand Prix,shanghai,PER,Red Bull,2,3,3,15.0,Finished,1,0,0,202405
+2024,5,Chinese Grand Prix,shanghai,LEC,Ferrari,6,4,4,12.0,Finished,1,0,0,202405
+2024,5,Chinese Grand Prix,shanghai,SAI,Ferrari,7,5,5,10.0,Finished,1,0,0,202405
+2024,5,Chinese Grand Prix,shanghai,RUS,Mercedes,8,6,6,8.0,Finished,1,0,0,202405
+2024,5,Chinese Grand Prix,shanghai,ALO,Aston Martin,3,7,7,7.0,Finished,1,0,0,202405
+2024,5,Chinese Grand Prix,shanghai,PIA,McLaren,5,8,8,4.0,Finished,1,0,0,202405
+2024,5,Chinese Grand Prix,shanghai,HAM,Mercedes,18,9,9,2.0,Finished,1,0,0,202405
+2024,5,Chinese Grand Prix,shanghai,HUL,Haas F1 Team,9,10,10,1.0,Finished,1,0,0,202405
+2024,5,Chinese Grand Prix,shanghai,OCO,Alpine F1 Team,13,11,11,0.0,Finished,1,0,0,202405
+2024,5,Chinese Grand Prix,shanghai,ALB,Williams,14,12,12,0.0,Finished,1,0,0,202405
+2024,5,Chinese Grand Prix,shanghai,GAS,Alpine F1 Team,15,13,13,0.0,Finished,1,0,0,202405
+2024,5,Chinese Grand Prix,shanghai,ZHO,Sauber,16,14,14,0.0,Finished,1,0,0,202405
+2024,5,Chinese Grand Prix,shanghai,STR,Aston Martin,11,15,15,0.0,Finished,1,0,0,202405
+2024,5,Chinese Grand Prix,shanghai,MAG,Haas F1 Team,17,16,16,0.0,Finished,1,0,0,202405
+2024,5,Chinese Grand Prix,shanghai,SAR,Williams,20,17,17,0.0,Finished,1,0,0,202405
+2024,5,Chinese Grand Prix,shanghai,RIC,RB F1 Team,12,18,R,0.0,Retired,0,0,0,202405
+2024,5,Chinese Grand Prix,shanghai,TSU,RB F1 Team,19,19,R,0.0,Retired,0,0,0,202405
+2024,5,Chinese Grand Prix,shanghai,BOT,Sauber,10,20,R,0.0,Retired,0,0,0,202405
+2024,6,Miami Grand Prix,miami,NOR,McLaren,5,1,1,25.0,Finished,1,1,0,202406
+2024,6,Miami Grand Prix,miami,VER,Red Bull,1,2,2,18.0,Finished,1,0,1,202406
+2024,6,Miami Grand Prix,miami,LEC,Ferrari,2,3,3,15.0,Finished,1,0,0,202406
+2024,6,Miami Grand Prix,miami,PER,Red Bull,4,4,4,12.0,Finished,1,0,0,202406
+2024,6,Miami Grand Prix,miami,SAI,Ferrari,3,5,5,10.0,Finished,1,0,0,202406
+2024,6,Miami Grand Prix,miami,HAM,Mercedes,8,6,6,8.0,Finished,1,0,0,202406
+2024,6,Miami Grand Prix,miami,TSU,RB F1 Team,10,7,7,6.0,Finished,1,0,0,202406
+2024,6,Miami Grand Prix,miami,RUS,Mercedes,7,8,8,4.0,Finished,1,0,0,202406
+2024,6,Miami Grand Prix,miami,ALO,Aston Martin,15,9,9,2.0,Finished,1,0,0,202406
+2024,6,Miami Grand Prix,miami,OCO,Alpine F1 Team,13,10,10,1.0,Finished,1,0,0,202406
+2024,6,Miami Grand Prix,miami,HUL,Haas F1 Team,9,11,11,0.0,Finished,1,0,0,202406
+2024,6,Miami Grand Prix,miami,GAS,Alpine F1 Team,12,12,12,0.0,Finished,1,0,0,202406
+2024,6,Miami Grand Prix,miami,PIA,McLaren,6,13,13,0.0,Finished,1,0,0,202406
+2024,6,Miami Grand Prix,miami,ZHO,Sauber,19,14,14,0.0,Finished,1,0,0,202406
+2024,6,Miami Grand Prix,miami,RIC,RB F1 Team,20,15,15,0.0,Finished,1,0,0,202406
+2024,6,Miami Grand Prix,miami,BOT,Sauber,16,16,16,0.0,Finished,1,0,0,202406
+2024,6,Miami Grand Prix,miami,STR,Aston Martin,11,17,17,0.0,Finished,1,0,0,202406
+2024,6,Miami Grand Prix,miami,ALB,Williams,14,18,18,0.0,Finished,1,0,0,202406
+2024,6,Miami Grand Prix,miami,MAG,Haas F1 Team,18,19,19,0.0,Finished,1,0,0,202406
+2024,6,Miami Grand Prix,miami,SAR,Williams,17,20,R,0.0,Retired,0,0,0,202406
+2024,7,Emilia Romagna Grand Prix,imola,VER,Red Bull,1,1,1,25.0,Finished,1,1,1,202407
+2024,7,Emilia Romagna Grand Prix,imola,NOR,McLaren,2,2,2,18.0,Finished,1,0,0,202407
+2024,7,Emilia Romagna Grand Prix,imola,LEC,Ferrari,3,3,3,15.0,Finished,1,0,0,202407
+2024,7,Emilia Romagna Grand Prix,imola,PIA,McLaren,5,4,4,12.0,Finished,1,0,0,202407
+2024,7,Emilia Romagna Grand Prix,imola,SAI,Ferrari,4,5,5,10.0,Finished,1,0,0,202407
+2024,7,Emilia Romagna Grand Prix,imola,HAM,Mercedes,8,6,6,8.0,Finished,1,0,0,202407
+2024,7,Emilia Romagna Grand Prix,imola,RUS,Mercedes,6,7,7,7.0,Finished,1,0,0,202407
+2024,7,Emilia Romagna Grand Prix,imola,PER,Red Bull,11,8,8,4.0,Finished,1,0,0,202407
+2024,7,Emilia Romagna Grand Prix,imola,STR,Aston Martin,13,9,9,2.0,Finished,1,0,0,202407
+2024,7,Emilia Romagna Grand Prix,imola,TSU,RB F1 Team,7,10,10,1.0,Lapped,1,0,0,202407
+2024,7,Emilia Romagna Grand Prix,imola,HUL,Haas F1 Team,10,11,11,0.0,Lapped,1,0,0,202407
+2024,7,Emilia Romagna Grand Prix,imola,MAG,Haas F1 Team,18,12,12,0.0,Lapped,1,0,0,202407
+2024,7,Emilia Romagna Grand Prix,imola,RIC,RB F1 Team,9,13,13,0.0,Lapped,1,0,0,202407
+2024,7,Emilia Romagna Grand Prix,imola,OCO,Alpine F1 Team,12,14,14,0.0,Lapped,1,0,0,202407
+2024,7,Emilia Romagna Grand Prix,imola,ZHO,Sauber,17,15,15,0.0,Lapped,1,0,0,202407
+2024,7,Emilia Romagna Grand Prix,imola,GAS,Alpine F1 Team,15,16,16,0.0,Lapped,1,0,0,202407
+2024,7,Emilia Romagna Grand Prix,imola,SAR,Williams,19,17,17,0.0,Lapped,1,0,0,202407
+2024,7,Emilia Romagna Grand Prix,imola,BOT,Sauber,16,18,18,0.0,Lapped,1,0,0,202407
+2024,7,Emilia Romagna Grand Prix,imola,ALO,Aston Martin,20,19,19,0.0,Lapped,1,0,0,202407
+2024,7,Emilia Romagna Grand Prix,imola,ALB,Williams,14,20,R,0.0,Retired,0,0,0,202407
+2024,8,Monaco Grand Prix,monaco,LEC,Ferrari,1,1,1,25.0,Finished,1,1,1,202408
+2024,8,Monaco Grand Prix,monaco,PIA,McLaren,2,2,2,18.0,Finished,1,0,0,202408
+2024,8,Monaco Grand Prix,monaco,SAI,Ferrari,3,3,3,15.0,Finished,1,0,0,202408
+2024,8,Monaco Grand Prix,monaco,NOR,McLaren,4,4,4,12.0,Finished,1,0,0,202408
+2024,8,Monaco Grand Prix,monaco,RUS,Mercedes,5,5,5,10.0,Finished,1,0,0,202408
+2024,8,Monaco Grand Prix,monaco,VER,Red Bull,6,6,6,8.0,Finished,1,0,0,202408
+2024,8,Monaco Grand Prix,monaco,HAM,Mercedes,7,7,7,7.0,Finished,1,0,0,202408
+2024,8,Monaco Grand Prix,monaco,TSU,RB F1 Team,8,8,8,4.0,Lapped,1,0,0,202408
+2024,8,Monaco Grand Prix,monaco,ALB,Williams,9,9,9,2.0,Lapped,1,0,0,202408
+2024,8,Monaco Grand Prix,monaco,GAS,Alpine F1 Team,10,10,10,1.0,Lapped,1,0,0,202408
+2024,8,Monaco Grand Prix,monaco,ALO,Aston Martin,14,11,11,0.0,Lapped,1,0,0,202408
+2024,8,Monaco Grand Prix,monaco,RIC,RB F1 Team,12,12,12,0.0,Lapped,1,0,0,202408
+2024,8,Monaco Grand Prix,monaco,BOT,Sauber,17,13,13,0.0,Lapped,1,0,0,202408
+2024,8,Monaco Grand Prix,monaco,STR,Aston Martin,13,14,14,0.0,Lapped,1,0,0,202408
+2024,8,Monaco Grand Prix,monaco,SAR,Williams,15,15,15,0.0,Lapped,1,0,0,202408
+2024,8,Monaco Grand Prix,monaco,ZHO,Sauber,18,16,16,0.0,Lapped,1,0,0,202408
+2024,8,Monaco Grand Prix,monaco,OCO,Alpine F1 Team,11,17,R,0.0,Retired,0,0,0,202408
+2024,8,Monaco Grand Prix,monaco,PER,Red Bull,16,18,R,0.0,Retired,0,0,0,202408
+2024,8,Monaco Grand Prix,monaco,HUL,Haas F1 Team,19,19,R,0.0,Retired,0,0,0,202408
+2024,8,Monaco Grand Prix,monaco,MAG,Haas F1 Team,20,20,R,0.0,Retired,0,0,0,202408
+2024,9,Canadian Grand Prix,villeneuve,VER,Red Bull,2,1,1,25.0,Finished,1,1,0,202409
+2024,9,Canadian Grand Prix,villeneuve,NOR,McLaren,3,2,2,18.0,Finished,1,0,0,202409
+2024,9,Canadian Grand Prix,villeneuve,RUS,Mercedes,1,3,3,15.0,Finished,1,0,1,202409
+2024,9,Canadian Grand Prix,villeneuve,HAM,Mercedes,7,4,4,13.0,Finished,1,0,0,202409
+2024,9,Canadian Grand Prix,villeneuve,PIA,McLaren,4,5,5,10.0,Finished,1,0,0,202409
+2024,9,Canadian Grand Prix,villeneuve,ALO,Aston Martin,6,6,6,8.0,Finished,1,0,0,202409
+2024,9,Canadian Grand Prix,villeneuve,STR,Aston Martin,9,7,7,6.0,Finished,1,0,0,202409
+2024,9,Canadian Grand Prix,villeneuve,RIC,RB F1 Team,5,8,8,4.0,Finished,1,0,0,202409
+2024,9,Canadian Grand Prix,villeneuve,GAS,Alpine F1 Team,15,9,9,2.0,Finished,1,0,0,202409
+2024,9,Canadian Grand Prix,villeneuve,OCO,Alpine F1 Team,18,10,10,1.0,Finished,1,0,0,202409
+2024,9,Canadian Grand Prix,villeneuve,HUL,Haas F1 Team,17,11,11,0.0,Finished,1,0,0,202409
+2024,9,Canadian Grand Prix,villeneuve,MAG,Haas F1 Team,14,12,12,0.0,Finished,1,0,0,202409
+2024,9,Canadian Grand Prix,villeneuve,BOT,Sauber,19,13,13,0.0,Finished,1,0,0,202409
+2024,9,Canadian Grand Prix,villeneuve,TSU,RB F1 Team,8,14,14,0.0,Finished,1,0,0,202409
+2024,9,Canadian Grand Prix,villeneuve,ZHO,Sauber,20,15,15,0.0,Lapped,1,0,0,202409
+2024,9,Canadian Grand Prix,villeneuve,SAI,Ferrari,12,16,R,0.0,Retired,0,0,0,202409
+2024,9,Canadian Grand Prix,villeneuve,ALB,Williams,10,17,R,0.0,Retired,0,0,0,202409
+2024,9,Canadian Grand Prix,villeneuve,PER,Red Bull,16,18,R,0.0,Retired,0,0,0,202409
+2024,9,Canadian Grand Prix,villeneuve,LEC,Ferrari,11,19,R,0.0,Retired,0,0,0,202409
+2024,9,Canadian Grand Prix,villeneuve,SAR,Williams,13,20,R,0.0,Retired,0,0,0,202409
+2024,10,Spanish Grand Prix,catalunya,VER,Red Bull,2,1,1,25.0,Finished,1,1,0,202410
+2024,10,Spanish Grand Prix,catalunya,NOR,McLaren,1,2,2,19.0,Finished,1,0,1,202410
+2024,10,Spanish Grand Prix,catalunya,HAM,Mercedes,3,3,3,15.0,Finished,1,0,0,202410
+2024,10,Spanish Grand Prix,catalunya,RUS,Mercedes,4,4,4,12.0,Finished,1,0,0,202410
+2024,10,Spanish Grand Prix,catalunya,LEC,Ferrari,5,5,5,10.0,Finished,1,0,0,202410
+2024,10,Spanish Grand Prix,catalunya,SAI,Ferrari,6,6,6,8.0,Finished,1,0,0,202410
+2024,10,Spanish Grand Prix,catalunya,PIA,McLaren,9,7,7,6.0,Finished,1,0,0,202410
+2024,10,Spanish Grand Prix,catalunya,PER,Red Bull,11,8,8,4.0,Finished,1,0,0,202410
+2024,10,Spanish Grand Prix,catalunya,GAS,Alpine F1 Team,7,9,9,2.0,Finished,1,0,0,202410
+2024,10,Spanish Grand Prix,catalunya,OCO,Alpine F1 Team,8,10,10,1.0,Finished,1,0,0,202410
+2024,10,Spanish Grand Prix,catalunya,HUL,Haas F1 Team,13,11,11,0.0,Finished,1,0,0,202410
+2024,10,Spanish Grand Prix,catalunya,ALO,Aston Martin,10,12,12,0.0,Lapped,1,0,0,202410
+2024,10,Spanish Grand Prix,catalunya,ZHO,Sauber,15,13,13,0.0,Lapped,1,0,0,202410
+2024,10,Spanish Grand Prix,catalunya,STR,Aston Martin,14,14,14,0.0,Lapped,1,0,0,202410
+2024,10,Spanish Grand Prix,catalunya,RIC,RB F1 Team,18,15,15,0.0,Lapped,1,0,0,202410
+2024,10,Spanish Grand Prix,catalunya,BOT,Sauber,12,16,16,0.0,Lapped,1,0,0,202410
+2024,10,Spanish Grand Prix,catalunya,MAG,Haas F1 Team,16,17,17,0.0,Lapped,1,0,0,202410
+2024,10,Spanish Grand Prix,catalunya,ALB,Williams,20,18,18,0.0,Lapped,1,0,0,202410
+2024,10,Spanish Grand Prix,catalunya,TSU,RB F1 Team,17,19,19,0.0,Lapped,1,0,0,202410
+2024,10,Spanish Grand Prix,catalunya,SAR,Williams,19,20,20,0.0,Lapped,1,0,0,202410
+2024,11,Austrian Grand Prix,red_bull_ring,RUS,Mercedes,3,1,1,25.0,Finished,1,1,0,202411
+2024,11,Austrian Grand Prix,red_bull_ring,PIA,McLaren,7,2,2,18.0,Finished,1,0,0,202411
+2024,11,Austrian Grand Prix,red_bull_ring,SAI,Ferrari,4,3,3,15.0,Finished,1,0,0,202411
+2024,11,Austrian Grand Prix,red_bull_ring,HAM,Mercedes,5,4,4,12.0,Finished,1,0,0,202411
+2024,11,Austrian Grand Prix,red_bull_ring,VER,Red Bull,1,5,5,10.0,Finished,1,0,1,202411
+2024,11,Austrian Grand Prix,red_bull_ring,HUL,Haas F1 Team,9,6,6,8.0,Finished,1,0,0,202411
+2024,11,Austrian Grand Prix,red_bull_ring,PER,Red Bull,8,7,7,6.0,Finished,1,0,0,202411
+2024,11,Austrian Grand Prix,red_bull_ring,MAG,Haas F1 Team,12,8,8,4.0,Finished,1,0,0,202411
+2024,11,Austrian Grand Prix,red_bull_ring,RIC,RB F1 Team,11,9,9,2.0,Finished,1,0,0,202411
+2024,11,Austrian Grand Prix,red_bull_ring,GAS,Alpine F1 Team,13,10,10,1.0,Finished,1,0,0,202411
+2024,11,Austrian Grand Prix,red_bull_ring,LEC,Ferrari,6,11,11,0.0,Finished,1,0,0,202411
+2024,11,Austrian Grand Prix,red_bull_ring,OCO,Alpine F1 Team,10,12,12,0.0,Finished,1,0,0,202411
+2024,11,Austrian Grand Prix,red_bull_ring,STR,Aston Martin,17,13,13,0.0,Lapped,1,0,0,202411
+2024,11,Austrian Grand Prix,red_bull_ring,TSU,RB F1 Team,14,14,14,0.0,Lapped,1,0,0,202411
+2024,11,Austrian Grand Prix,red_bull_ring,ALB,Williams,16,15,15,0.0,Lapped,1,0,0,202411
+2024,11,Austrian Grand Prix,red_bull_ring,BOT,Sauber,18,16,16,0.0,Lapped,1,0,0,202411
+2024,11,Austrian Grand Prix,red_bull_ring,ZHO,Sauber,20,17,17,0.0,Lapped,1,0,0,202411
+2024,11,Austrian Grand Prix,red_bull_ring,ALO,Aston Martin,15,18,18,0.0,Lapped,1,0,0,202411
+2024,11,Austrian Grand Prix,red_bull_ring,SAR,Williams,19,19,19,0.0,Lapped,1,0,0,202411
+2024,11,Austrian Grand Prix,red_bull_ring,NOR,McLaren,2,20,20,0.0,Lapped,1,0,0,202411
+2024,12,British Grand Prix,silverstone,HAM,Mercedes,2,1,1,25.0,Finished,1,1,0,202412
+2024,12,British Grand Prix,silverstone,VER,Red Bull,4,2,2,18.0,Finished,1,0,0,202412
+2024,12,British Grand Prix,silverstone,NOR,McLaren,3,3,3,15.0,Finished,1,0,0,202412
+2024,12,British Grand Prix,silverstone,PIA,McLaren,5,4,4,12.0,Finished,1,0,0,202412
+2024,12,British Grand Prix,silverstone,SAI,Ferrari,7,5,5,11.0,Finished,1,0,0,202412
+2024,12,British Grand Prix,silverstone,HUL,Haas F1 Team,6,6,6,8.0,Finished,1,0,0,202412
+2024,12,British Grand Prix,silverstone,STR,Aston Martin,8,7,7,6.0,Finished,1,0,0,202412
+2024,12,British Grand Prix,silverstone,ALO,Aston Martin,10,8,8,4.0,Finished,1,0,0,202412
+2024,12,British Grand Prix,silverstone,ALB,Williams,9,9,9,2.0,Finished,1,0,0,202412
+2024,12,British Grand Prix,silverstone,TSU,RB F1 Team,13,10,10,1.0,Finished,1,0,0,202412
+2024,12,British Grand Prix,silverstone,SAR,Williams,12,11,11,0.0,Finished,1,0,0,202412
+2024,12,British Grand Prix,silverstone,MAG,Haas F1 Team,17,12,12,0.0,Finished,1,0,0,202412
+2024,12,British Grand Prix,silverstone,RIC,RB F1 Team,15,13,13,0.0,Lapped,1,0,0,202412
+2024,12,British Grand Prix,silverstone,LEC,Ferrari,11,14,14,0.0,Lapped,1,0,0,202412
+2024,12,British Grand Prix,silverstone,BOT,Sauber,16,15,15,0.0,Lapped,1,0,0,202412
+2024,12,British Grand Prix,silverstone,OCO,Alpine F1 Team,18,16,16,0.0,Lapped,1,0,0,202412
+2024,12,British Grand Prix,silverstone,PER,Red Bull,20,17,17,0.0,Lapped,1,0,0,202412
+2024,12,British Grand Prix,silverstone,ZHO,Sauber,14,18,18,0.0,Lapped,1,0,0,202412
+2024,12,British Grand Prix,silverstone,RUS,Mercedes,1,19,R,0.0,Retired,0,0,1,202412
+2024,12,British Grand Prix,silverstone,GAS,Alpine F1 Team,19,20,W,0.0,Did not start,0,0,0,202412
+2024,13,Hungarian Grand Prix,hungaroring,PIA,McLaren,2,1,1,25.0,Finished,1,1,0,202413
+2024,13,Hungarian Grand Prix,hungaroring,NOR,McLaren,1,2,2,18.0,Finished,1,0,1,202413
+2024,13,Hungarian Grand Prix,hungaroring,HAM,Mercedes,5,3,3,15.0,Finished,1,0,0,202413
+2024,13,Hungarian Grand Prix,hungaroring,LEC,Ferrari,6,4,4,12.0,Finished,1,0,0,202413
+2024,13,Hungarian Grand Prix,hungaroring,VER,Red Bull,3,5,5,10.0,Finished,1,0,0,202413
+2024,13,Hungarian Grand Prix,hungaroring,SAI,Ferrari,4,6,6,8.0,Finished,1,0,0,202413
+2024,13,Hungarian Grand Prix,hungaroring,PER,Red Bull,16,7,7,6.0,Finished,1,0,0,202413
+2024,13,Hungarian Grand Prix,hungaroring,RUS,Mercedes,17,8,8,5.0,Finished,1,0,0,202413
+2024,13,Hungarian Grand Prix,hungaroring,TSU,RB F1 Team,10,9,9,2.0,Finished,1,0,0,202413
+2024,13,Hungarian Grand Prix,hungaroring,STR,Aston Martin,8,10,10,1.0,Finished,1,0,0,202413
+2024,13,Hungarian Grand Prix,hungaroring,ALO,Aston Martin,7,11,11,0.0,Finished,1,0,0,202413
+2024,13,Hungarian Grand Prix,hungaroring,RIC,RB F1 Team,9,12,12,0.0,Lapped,1,0,0,202413
+2024,13,Hungarian Grand Prix,hungaroring,HUL,Haas F1 Team,11,13,13,0.0,Lapped,1,0,0,202413
+2024,13,Hungarian Grand Prix,hungaroring,ALB,Williams,13,14,14,0.0,Lapped,1,0,0,202413
+2024,13,Hungarian Grand Prix,hungaroring,MAG,Haas F1 Team,15,15,15,0.0,Lapped,1,0,0,202413
+2024,13,Hungarian Grand Prix,hungaroring,BOT,Sauber,12,16,16,0.0,Lapped,1,0,0,202413
+2024,13,Hungarian Grand Prix,hungaroring,SAR,Williams,14,17,17,0.0,Lapped,1,0,0,202413
+2024,13,Hungarian Grand Prix,hungaroring,OCO,Alpine F1 Team,19,18,18,0.0,Lapped,1,0,0,202413
+2024,13,Hungarian Grand Prix,hungaroring,ZHO,Sauber,18,19,19,0.0,Lapped,1,0,0,202413
+2024,13,Hungarian Grand Prix,hungaroring,GAS,Alpine F1 Team,20,20,R,0.0,Retired,0,0,0,202413
+2024,14,Belgian Grand Prix,spa,HAM,Mercedes,3,1,1,25.0,Finished,1,1,0,202414
+2024,14,Belgian Grand Prix,spa,PIA,McLaren,5,2,2,18.0,Finished,1,0,0,202414
+2024,14,Belgian Grand Prix,spa,LEC,Ferrari,1,3,3,15.0,Finished,1,0,1,202414
+2024,14,Belgian Grand Prix,spa,VER,Red Bull,11,4,4,12.0,Finished,1,0,0,202414
+2024,14,Belgian Grand Prix,spa,NOR,McLaren,4,5,5,10.0,Finished,1,0,0,202414
+2024,14,Belgian Grand Prix,spa,SAI,Ferrari,7,6,6,8.0,Finished,1,0,0,202414
+2024,14,Belgian Grand Prix,spa,PER,Red Bull,2,7,7,7.0,Finished,1,0,0,202414
+2024,14,Belgian Grand Prix,spa,ALO,Aston Martin,8,8,8,4.0,Finished,1,0,0,202414
+2024,14,Belgian Grand Prix,spa,OCO,Alpine F1 Team,9,9,9,2.0,Finished,1,0,0,202414
+2024,14,Belgian Grand Prix,spa,RIC,RB F1 Team,13,10,10,1.0,Finished,1,0,0,202414
+2024,14,Belgian Grand Prix,spa,STR,Aston Martin,15,11,11,0.0,Finished,1,0,0,202414
+2024,14,Belgian Grand Prix,spa,ALB,Williams,10,12,12,0.0,Finished,1,0,0,202414
+2024,14,Belgian Grand Prix,spa,GAS,Alpine F1 Team,12,13,13,0.0,Finished,1,0,0,202414
+2024,14,Belgian Grand Prix,spa,MAG,Haas F1 Team,17,14,14,0.0,Finished,1,0,0,202414
+2024,14,Belgian Grand Prix,spa,BOT,Sauber,14,15,15,0.0,Finished,1,0,0,202414
+2024,14,Belgian Grand Prix,spa,TSU,RB F1 Team,20,16,16,0.0,Finished,1,0,0,202414
+2024,14,Belgian Grand Prix,spa,SAR,Williams,18,17,17,0.0,Finished,1,0,0,202414
+2024,14,Belgian Grand Prix,spa,HUL,Haas F1 Team,16,18,18,0.0,Finished,1,0,0,202414
+2024,14,Belgian Grand Prix,spa,ZHO,Sauber,19,19,R,0.0,Retired,0,0,0,202414
+2024,14,Belgian Grand Prix,spa,RUS,Mercedes,6,20,20,0.0,Disqualified,1,0,0,202414
+2024,15,Dutch Grand Prix,zandvoort,NOR,McLaren,1,1,1,26.0,Finished,1,1,1,202415
+2024,15,Dutch Grand Prix,zandvoort,VER,Red Bull,2,2,2,18.0,Finished,1,0,0,202415
+2024,15,Dutch Grand Prix,zandvoort,LEC,Ferrari,6,3,3,15.0,Finished,1,0,0,202415
+2024,15,Dutch Grand Prix,zandvoort,PIA,McLaren,3,4,4,12.0,Finished,1,0,0,202415
+2024,15,Dutch Grand Prix,zandvoort,SAI,Ferrari,10,5,5,10.0,Finished,1,0,0,202415
+2024,15,Dutch Grand Prix,zandvoort,PER,Red Bull,5,6,6,8.0,Finished,1,0,0,202415
+2024,15,Dutch Grand Prix,zandvoort,RUS,Mercedes,4,7,7,6.0,Finished,1,0,0,202415
+2024,15,Dutch Grand Prix,zandvoort,HAM,Mercedes,14,8,8,4.0,Finished,1,0,0,202415
+2024,15,Dutch Grand Prix,zandvoort,GAS,Alpine F1 Team,9,9,9,2.0,Lapped,1,0,0,202415
+2024,15,Dutch Grand Prix,zandvoort,ALO,Aston Martin,7,10,10,1.0,Lapped,1,0,0,202415
+2024,15,Dutch Grand Prix,zandvoort,HUL,Haas F1 Team,12,11,11,0.0,Lapped,1,0,0,202415
+2024,15,Dutch Grand Prix,zandvoort,RIC,RB F1 Team,13,12,12,0.0,Lapped,1,0,0,202415
+2024,15,Dutch Grand Prix,zandvoort,STR,Aston Martin,8,13,13,0.0,Lapped,1,0,0,202415
+2024,15,Dutch Grand Prix,zandvoort,ALB,Williams,19,14,14,0.0,Lapped,1,0,0,202415
+2024,15,Dutch Grand Prix,zandvoort,OCO,Alpine F1 Team,15,15,15,0.0,Lapped,1,0,0,202415
+2024,15,Dutch Grand Prix,zandvoort,SAR,Williams,18,16,16,0.0,Lapped,1,0,0,202415
+2024,15,Dutch Grand Prix,zandvoort,TSU,RB F1 Team,11,17,17,0.0,Lapped,1,0,0,202415
+2024,15,Dutch Grand Prix,zandvoort,MAG,Haas F1 Team,20,18,18,0.0,Lapped,1,0,0,202415
+2024,15,Dutch Grand Prix,zandvoort,BOT,Sauber,16,19,19,0.0,Lapped,1,0,0,202415
+2024,15,Dutch Grand Prix,zandvoort,ZHO,Sauber,17,20,20,0.0,Lapped,1,0,0,202415
+2024,16,Italian Grand Prix,monza,LEC,Ferrari,4,1,1,25.0,Finished,1,1,0,202416
+2024,16,Italian Grand Prix,monza,PIA,McLaren,2,2,2,18.0,Finished,1,0,0,202416
+2024,16,Italian Grand Prix,monza,NOR,McLaren,1,3,3,16.0,Finished,1,0,1,202416
+2024,16,Italian Grand Prix,monza,SAI,Ferrari,5,4,4,12.0,Finished,1,0,0,202416
+2024,16,Italian Grand Prix,monza,HAM,Mercedes,6,5,5,10.0,Finished,1,0,0,202416
+2024,16,Italian Grand Prix,monza,VER,Red Bull,7,6,6,8.0,Finished,1,0,0,202416
+2024,16,Italian Grand Prix,monza,RUS,Mercedes,3,7,7,6.0,Finished,1,0,0,202416
+2024,16,Italian Grand Prix,monza,PER,Red Bull,8,8,8,4.0,Finished,1,0,0,202416
+2024,16,Italian Grand Prix,monza,ALB,Williams,9,9,9,2.0,Finished,1,0,0,202416
+2024,16,Italian Grand Prix,monza,MAG,Haas F1 Team,13,10,10,1.0,Finished,1,0,0,202416
+2024,16,Italian Grand Prix,monza,ALO,Aston Martin,11,11,11,0.0,Finished,1,0,0,202416
+2024,16,Italian Grand Prix,monza,COL,Williams,18,12,12,0.0,Finished,1,0,0,202416
+2024,16,Italian Grand Prix,monza,RIC,RB F1 Team,12,13,13,0.0,Finished,1,0,0,202416
+2024,16,Italian Grand Prix,monza,OCO,Alpine F1 Team,15,14,14,0.0,Lapped,1,0,0,202416
+2024,16,Italian Grand Prix,monza,GAS,Alpine F1 Team,14,15,15,0.0,Lapped,1,0,0,202416
+2024,16,Italian Grand Prix,monza,BOT,Sauber,19,16,16,0.0,Lapped,1,0,0,202416
+2024,16,Italian Grand Prix,monza,HUL,Haas F1 Team,10,17,17,0.0,Lapped,1,0,0,202416
+2024,16,Italian Grand Prix,monza,ZHO,Sauber,20,18,18,0.0,Lapped,1,0,0,202416
+2024,16,Italian Grand Prix,monza,STR,Aston Martin,17,19,19,0.0,Lapped,1,0,0,202416
+2024,16,Italian Grand Prix,monza,TSU,RB F1 Team,16,20,R,0.0,Retired,0,0,0,202416
+2024,17,Azerbaijan Grand Prix,baku,PIA,McLaren,2,1,1,25.0,Finished,1,1,0,202417
+2024,17,Azerbaijan Grand Prix,baku,LEC,Ferrari,1,2,2,18.0,Finished,1,0,1,202417
+2024,17,Azerbaijan Grand Prix,baku,RUS,Mercedes,5,3,3,15.0,Finished,1,0,0,202417
+2024,17,Azerbaijan Grand Prix,baku,NOR,McLaren,15,4,4,13.0,Finished,1,0,0,202417
+2024,17,Azerbaijan Grand Prix,baku,VER,Red Bull,6,5,5,10.0,Finished,1,0,0,202417
+2024,17,Azerbaijan Grand Prix,baku,ALO,Aston Martin,7,6,6,8.0,Finished,1,0,0,202417
+2024,17,Azerbaijan Grand Prix,baku,ALB,Williams,9,7,7,6.0,Finished,1,0,0,202417
+2024,17,Azerbaijan Grand Prix,baku,COL,Williams,8,8,8,4.0,Finished,1,0,0,202417
+2024,17,Azerbaijan Grand Prix,baku,HAM,Mercedes,19,9,9,2.0,Finished,1,0,0,202417
+2024,17,Azerbaijan Grand Prix,baku,BEA,Haas F1 Team,10,10,10,1.0,Finished,1,0,0,202417
+2024,17,Azerbaijan Grand Prix,baku,HUL,Haas F1 Team,12,11,11,0.0,Finished,1,0,0,202417
+2024,17,Azerbaijan Grand Prix,baku,GAS,Alpine F1 Team,18,12,12,0.0,Finished,1,0,0,202417
+2024,17,Azerbaijan Grand Prix,baku,RIC,RB F1 Team,14,13,13,0.0,Finished,1,0,0,202417
+2024,17,Azerbaijan Grand Prix,baku,ZHO,Sauber,17,14,14,0.0,Finished,1,0,0,202417
+2024,17,Azerbaijan Grand Prix,baku,OCO,Alpine F1 Team,20,15,15,0.0,Lapped,1,0,0,202417
+2024,17,Azerbaijan Grand Prix,baku,BOT,Sauber,16,16,16,0.0,Lapped,1,0,0,202417
+2024,17,Azerbaijan Grand Prix,baku,PER,Red Bull,4,17,17,0.0,Retired,1,0,0,202417
+2024,17,Azerbaijan Grand Prix,baku,SAI,Ferrari,3,18,18,0.0,Retired,1,0,0,202417
+2024,17,Azerbaijan Grand Prix,baku,STR,Aston Martin,13,19,19,0.0,Retired,1,0,0,202417
+2024,17,Azerbaijan Grand Prix,baku,TSU,RB F1 Team,11,20,R,0.0,Retired,0,0,0,202417
+2024,18,Singapore Grand Prix,marina_bay,NOR,McLaren,1,1,1,25.0,Finished,1,1,1,202418
+2024,18,Singapore Grand Prix,marina_bay,VER,Red Bull,2,2,2,18.0,Finished,1,0,0,202418
+2024,18,Singapore Grand Prix,marina_bay,PIA,McLaren,5,3,3,15.0,Finished,1,0,0,202418
+2024,18,Singapore Grand Prix,marina_bay,RUS,Mercedes,4,4,4,12.0,Finished,1,0,0,202418
+2024,18,Singapore Grand Prix,marina_bay,LEC,Ferrari,9,5,5,10.0,Finished,1,0,0,202418
+2024,18,Singapore Grand Prix,marina_bay,HAM,Mercedes,3,6,6,8.0,Finished,1,0,0,202418
+2024,18,Singapore Grand Prix,marina_bay,SAI,Ferrari,10,7,7,6.0,Finished,1,0,0,202418
+2024,18,Singapore Grand Prix,marina_bay,ALO,Aston Martin,7,8,8,4.0,Lapped,1,0,0,202418
+2024,18,Singapore Grand Prix,marina_bay,HUL,Haas F1 Team,6,9,9,2.0,Lapped,1,0,0,202418
+2024,18,Singapore Grand Prix,marina_bay,PER,Red Bull,13,10,10,1.0,Lapped,1,0,0,202418
+2024,18,Singapore Grand Prix,marina_bay,COL,Williams,12,11,11,0.0,Lapped,1,0,0,202418
+2024,18,Singapore Grand Prix,marina_bay,TSU,RB F1 Team,8,12,12,0.0,Lapped,1,0,0,202418
+2024,18,Singapore Grand Prix,marina_bay,OCO,Alpine F1 Team,15,13,13,0.0,Lapped,1,0,0,202418
+2024,18,Singapore Grand Prix,marina_bay,STR,Aston Martin,17,14,14,0.0,Lapped,1,0,0,202418
+2024,18,Singapore Grand Prix,marina_bay,ZHO,Sauber,20,15,15,0.0,Lapped,1,0,0,202418
+2024,18,Singapore Grand Prix,marina_bay,BOT,Sauber,19,16,16,0.0,Lapped,1,0,0,202418
+2024,18,Singapore Grand Prix,marina_bay,GAS,Alpine F1 Team,18,17,17,0.0,Lapped,1,0,0,202418
+2024,18,Singapore Grand Prix,marina_bay,RIC,RB F1 Team,16,18,18,0.0,Lapped,1,0,0,202418
+2024,18,Singapore Grand Prix,marina_bay,MAG,Haas F1 Team,14,19,19,0.0,Retired,1,0,0,202418
+2024,18,Singapore Grand Prix,marina_bay,ALB,Williams,11,20,R,0.0,Retired,0,0,0,202418
+2024,19,United States Grand Prix,americas,LEC,Ferrari,4,1,1,25.0,Finished,1,1,0,202419
+2024,19,United States Grand Prix,americas,SAI,Ferrari,3,2,2,18.0,Finished,1,0,0,202419
+2024,19,United States Grand Prix,americas,VER,Red Bull,2,3,3,15.0,Finished,1,0,0,202419
+2024,19,United States Grand Prix,americas,NOR,McLaren,1,4,4,12.0,Finished,1,0,1,202419
+2024,19,United States Grand Prix,americas,PIA,McLaren,5,5,5,10.0,Finished,1,0,0,202419
+2024,19,United States Grand Prix,americas,RUS,Mercedes,20,6,6,8.0,Finished,1,0,0,202419
+2024,19,United States Grand Prix,americas,PER,Red Bull,9,7,7,6.0,Finished,1,0,0,202419
+2024,19,United States Grand Prix,americas,HUL,Haas F1 Team,11,8,8,4.0,Finished,1,0,0,202419
+2024,19,United States Grand Prix,americas,LAW,RB F1 Team,19,9,9,2.0,Finished,1,0,0,202419
+2024,19,United States Grand Prix,americas,COL,Williams,15,10,10,1.0,Finished,1,0,0,202419
+2024,19,United States Grand Prix,americas,MAG,Haas F1 Team,8,11,11,0.0,Finished,1,0,0,202419
+2024,19,United States Grand Prix,americas,GAS,Alpine F1 Team,6,12,12,0.0,Finished,1,0,0,202419
+2024,19,United States Grand Prix,americas,ALO,Aston Martin,7,13,13,0.0,Lapped,1,0,0,202419
+2024,19,United States Grand Prix,americas,TSU,RB F1 Team,10,14,14,0.0,Lapped,1,0,0,202419
+2024,19,United States Grand Prix,americas,STR,Aston Martin,13,15,15,0.0,Lapped,1,0,0,202419
+2024,19,United States Grand Prix,americas,ALB,Williams,14,16,16,0.0,Lapped,1,0,0,202419
+2024,19,United States Grand Prix,americas,BOT,Sauber,16,17,17,0.0,Lapped,1,0,0,202419
+2024,19,United States Grand Prix,americas,OCO,Alpine F1 Team,12,18,18,0.0,Lapped,1,0,0,202419
+2024,19,United States Grand Prix,americas,ZHO,Sauber,18,19,19,0.0,Lapped,1,0,0,202419
+2024,19,United States Grand Prix,americas,HAM,Mercedes,17,20,R,0.0,Retired,0,0,0,202419
+2024,20,Mexico City Grand Prix,rodriguez,SAI,Ferrari,1,1,1,25.0,Finished,1,1,1,202420
+2024,20,Mexico City Grand Prix,rodriguez,NOR,McLaren,3,2,2,18.0,Finished,1,0,0,202420
+2024,20,Mexico City Grand Prix,rodriguez,LEC,Ferrari,4,3,3,16.0,Finished,1,0,0,202420
+2024,20,Mexico City Grand Prix,rodriguez,HAM,Mercedes,6,4,4,12.0,Finished,1,0,0,202420
+2024,20,Mexico City Grand Prix,rodriguez,RUS,Mercedes,5,5,5,10.0,Finished,1,0,0,202420
+2024,20,Mexico City Grand Prix,rodriguez,VER,Red Bull,2,6,6,8.0,Finished,1,0,0,202420
+2024,20,Mexico City Grand Prix,rodriguez,MAG,Haas F1 Team,7,7,7,6.0,Finished,1,0,0,202420
+2024,20,Mexico City Grand Prix,rodriguez,PIA,McLaren,17,8,8,4.0,Finished,1,0,0,202420
+2024,20,Mexico City Grand Prix,rodriguez,HUL,Haas F1 Team,10,9,9,2.0,Lapped,1,0,0,202420
+2024,20,Mexico City Grand Prix,rodriguez,GAS,Alpine F1 Team,8,10,10,1.0,Lapped,1,0,0,202420
+2024,20,Mexico City Grand Prix,rodriguez,STR,Aston Martin,14,11,11,0.0,Lapped,1,0,0,202420
+2024,20,Mexico City Grand Prix,rodriguez,COL,Williams,16,12,12,0.0,Lapped,1,0,0,202420
+2024,20,Mexico City Grand Prix,rodriguez,OCO,Alpine F1 Team,20,13,13,0.0,Lapped,1,0,0,202420
+2024,20,Mexico City Grand Prix,rodriguez,BOT,Sauber,15,14,14,0.0,Lapped,1,0,0,202420
+2024,20,Mexico City Grand Prix,rodriguez,ZHO,Sauber,19,15,15,0.0,Lapped,1,0,0,202420
+2024,20,Mexico City Grand Prix,rodriguez,LAW,RB F1 Team,12,16,16,0.0,Lapped,1,0,0,202420
+2024,20,Mexico City Grand Prix,rodriguez,PER,Red Bull,18,17,17,0.0,Lapped,1,0,0,202420
+2024,20,Mexico City Grand Prix,rodriguez,ALO,Aston Martin,13,18,R,0.0,Retired,0,0,0,202420
+2024,20,Mexico City Grand Prix,rodriguez,ALB,Williams,9,19,R,0.0,Retired,0,0,0,202420
+2024,20,Mexico City Grand Prix,rodriguez,TSU,RB F1 Team,11,20,R,0.0,Retired,0,0,0,202420
+2024,21,São Paulo Grand Prix,interlagos,VER,Red Bull,17,1,1,26.0,Finished,1,1,0,202421
+2024,21,São Paulo Grand Prix,interlagos,OCO,Alpine F1 Team,4,2,2,18.0,Finished,1,0,0,202421
+2024,21,São Paulo Grand Prix,interlagos,GAS,Alpine F1 Team,13,3,3,15.0,Finished,1,0,0,202421
+2024,21,São Paulo Grand Prix,interlagos,RUS,Mercedes,2,4,4,12.0,Finished,1,0,0,202421
+2024,21,São Paulo Grand Prix,interlagos,LEC,Ferrari,6,5,5,10.0,Finished,1,0,0,202421
+2024,21,São Paulo Grand Prix,interlagos,NOR,McLaren,1,6,6,8.0,Finished,1,0,1,202421
+2024,21,São Paulo Grand Prix,interlagos,TSU,RB F1 Team,3,7,7,6.0,Finished,1,0,0,202421
+2024,21,São Paulo Grand Prix,interlagos,PIA,McLaren,8,8,8,4.0,Finished,1,0,0,202421
+2024,21,São Paulo Grand Prix,interlagos,LAW,RB F1 Team,5,9,9,2.0,Finished,1,0,0,202421
+2024,21,São Paulo Grand Prix,interlagos,HAM,Mercedes,14,10,10,1.0,Finished,1,0,0,202421
+2024,21,São Paulo Grand Prix,interlagos,PER,Red Bull,12,11,11,0.0,Finished,1,0,0,202421
+2024,21,São Paulo Grand Prix,interlagos,BEA,Haas F1 Team,15,12,12,0.0,Finished,1,0,0,202421
+2024,21,São Paulo Grand Prix,interlagos,BOT,Sauber,11,13,13,0.0,Finished,1,0,0,202421
+2024,21,São Paulo Grand Prix,interlagos,ALO,Aston Martin,9,14,14,0.0,Finished,1,0,0,202421
+2024,21,São Paulo Grand Prix,interlagos,ZHO,Sauber,19,15,15,0.0,Finished,1,0,0,202421
+2024,21,São Paulo Grand Prix,interlagos,SAI,Ferrari,20,16,R,0.0,Retired,0,0,0,202421
+2024,21,São Paulo Grand Prix,interlagos,COL,Williams,16,17,R,0.0,Retired,0,0,0,202421
+2024,21,São Paulo Grand Prix,interlagos,ALB,Williams,7,18,W,0.0,Did not start,0,0,0,202421
+2024,21,São Paulo Grand Prix,interlagos,STR,Aston Martin,10,19,W,0.0,Did not start,0,0,0,202421
+2024,21,São Paulo Grand Prix,interlagos,HUL,Haas F1 Team,18,20,D,0.0,Disqualified,0,0,0,202421
+2024,22,Las Vegas Grand Prix,vegas,RUS,Mercedes,1,1,1,25.0,Finished,1,1,1,202422
+2024,22,Las Vegas Grand Prix,vegas,HAM,Mercedes,10,2,2,18.0,Finished,1,0,0,202422
+2024,22,Las Vegas Grand Prix,vegas,SAI,Ferrari,2,3,3,15.0,Finished,1,0,0,202422
+2024,22,Las Vegas Grand Prix,vegas,LEC,Ferrari,4,4,4,12.0,Finished,1,0,0,202422
+2024,22,Las Vegas Grand Prix,vegas,VER,Red Bull,5,5,5,10.0,Finished,1,0,0,202422
+2024,22,Las Vegas Grand Prix,vegas,NOR,McLaren,6,6,6,9.0,Finished,1,0,0,202422
+2024,22,Las Vegas Grand Prix,vegas,PIA,McLaren,8,7,7,6.0,Finished,1,0,0,202422
+2024,22,Las Vegas Grand Prix,vegas,HUL,Haas F1 Team,9,8,8,4.0,Finished,1,0,0,202422
+2024,22,Las Vegas Grand Prix,vegas,TSU,RB F1 Team,7,9,9,2.0,Finished,1,0,0,202422
+2024,22,Las Vegas Grand Prix,vegas,PER,Red Bull,15,10,10,1.0,Finished,1,0,0,202422
+2024,22,Las Vegas Grand Prix,vegas,ALO,Aston Martin,16,11,11,0.0,Finished,1,0,0,202422
+2024,22,Las Vegas Grand Prix,vegas,MAG,Haas F1 Team,12,12,12,0.0,Finished,1,0,0,202422
+2024,22,Las Vegas Grand Prix,vegas,ZHO,Sauber,13,13,13,0.0,Finished,1,0,0,202422
+2024,22,Las Vegas Grand Prix,vegas,COL,Williams,20,14,14,0.0,Finished,1,0,0,202422
+2024,22,Las Vegas Grand Prix,vegas,STR,Aston Martin,18,15,15,0.0,Finished,1,0,0,202422
+2024,22,Las Vegas Grand Prix,vegas,LAW,RB F1 Team,14,16,16,0.0,Finished,1,0,0,202422
+2024,22,Las Vegas Grand Prix,vegas,OCO,Alpine F1 Team,11,17,17,0.0,Lapped,1,0,0,202422
+2024,22,Las Vegas Grand Prix,vegas,BOT,Sauber,19,18,18,0.0,Lapped,1,0,0,202422
+2024,22,Las Vegas Grand Prix,vegas,ALB,Williams,17,19,R,0.0,Retired,0,0,0,202422
+2024,22,Las Vegas Grand Prix,vegas,GAS,Alpine F1 Team,3,20,R,0.0,Retired,0,0,0,202422
+2024,23,Qatar Grand Prix,losail,VER,Red Bull,2,1,1,25.0,Finished,1,1,0,202423
+2024,23,Qatar Grand Prix,losail,LEC,Ferrari,5,2,2,18.0,Finished,1,0,0,202423
+2024,23,Qatar Grand Prix,losail,PIA,McLaren,4,3,3,15.0,Finished,1,0,0,202423
+2024,23,Qatar Grand Prix,losail,RUS,Mercedes,1,4,4,12.0,Finished,1,0,1,202423
+2024,23,Qatar Grand Prix,losail,GAS,Alpine F1 Team,11,5,5,10.0,Finished,1,0,0,202423
+2024,23,Qatar Grand Prix,losail,SAI,Ferrari,7,6,6,8.0,Finished,1,0,0,202423
+2024,23,Qatar Grand Prix,losail,ALO,Aston Martin,8,7,7,6.0,Finished,1,0,0,202423
+2024,23,Qatar Grand Prix,losail,ZHO,Sauber,12,8,8,4.0,Finished,1,0,0,202423
+2024,23,Qatar Grand Prix,losail,MAG,Haas F1 Team,10,9,9,2.0,Finished,1,0,0,202423
+2024,23,Qatar Grand Prix,losail,NOR,McLaren,3,10,10,2.0,Finished,1,0,0,202423
+2024,23,Qatar Grand Prix,losail,BOT,Sauber,13,11,11,0.0,Finished,1,0,0,202423
+2024,23,Qatar Grand Prix,losail,HAM,Mercedes,6,12,12,0.0,Finished,1,0,0,202423
+2024,23,Qatar Grand Prix,losail,TSU,RB F1 Team,14,13,13,0.0,Finished,1,0,0,202423
+2024,23,Qatar Grand Prix,losail,LAW,RB F1 Team,17,14,14,0.0,Finished,1,0,0,202423
+2024,23,Qatar Grand Prix,losail,ALB,Williams,16,15,15,0.0,Lapped,1,0,0,202423
+2024,23,Qatar Grand Prix,losail,HUL,Haas F1 Team,18,16,R,0.0,Retired,0,0,0,202423
+2024,23,Qatar Grand Prix,losail,PER,Red Bull,9,17,R,0.0,Retired,0,0,0,202423
+2024,23,Qatar Grand Prix,losail,STR,Aston Martin,15,18,R,0.0,Retired,0,0,0,202423
+2024,23,Qatar Grand Prix,losail,COL,Williams,19,19,R,0.0,Retired,0,0,0,202423
+2024,23,Qatar Grand Prix,losail,OCO,Alpine F1 Team,20,20,R,0.0,Retired,0,0,0,202423
+2024,24,Abu Dhabi Grand Prix,yas_marina,NOR,McLaren,1,1,1,25.0,Finished,1,1,1,202424
+2024,24,Abu Dhabi Grand Prix,yas_marina,SAI,Ferrari,3,2,2,18.0,Finished,1,0,0,202424
+2024,24,Abu Dhabi Grand Prix,yas_marina,LEC,Ferrari,19,3,3,15.0,Finished,1,0,0,202424
+2024,24,Abu Dhabi Grand Prix,yas_marina,HAM,Mercedes,16,4,4,12.0,Finished,1,0,0,202424
+2024,24,Abu Dhabi Grand Prix,yas_marina,RUS,Mercedes,6,5,5,10.0,Finished,1,0,0,202424
+2024,24,Abu Dhabi Grand Prix,yas_marina,VER,Red Bull,4,6,6,8.0,Finished,1,0,0,202424
+2024,24,Abu Dhabi Grand Prix,yas_marina,GAS,Alpine F1 Team,5,7,7,6.0,Finished,1,0,0,202424
+2024,24,Abu Dhabi Grand Prix,yas_marina,HUL,Haas F1 Team,7,8,8,4.0,Finished,1,0,0,202424
+2024,24,Abu Dhabi Grand Prix,yas_marina,ALO,Aston Martin,8,9,9,2.0,Finished,1,0,0,202424
+2024,24,Abu Dhabi Grand Prix,yas_marina,PIA,McLaren,2,10,10,1.0,Finished,1,0,0,202424
+2024,24,Abu Dhabi Grand Prix,yas_marina,ALB,Williams,18,11,11,0.0,Lapped,1,0,0,202424
+2024,24,Abu Dhabi Grand Prix,yas_marina,TSU,RB F1 Team,11,12,12,0.0,Lapped,1,0,0,202424
+2024,24,Abu Dhabi Grand Prix,yas_marina,ZHO,Sauber,15,13,13,0.0,Lapped,1,0,0,202424
+2024,24,Abu Dhabi Grand Prix,yas_marina,STR,Aston Martin,13,14,14,0.0,Lapped,1,0,0,202424
+2024,24,Abu Dhabi Grand Prix,yas_marina,DOO,Alpine F1 Team,17,15,15,0.0,Lapped,1,0,0,202424
+2024,24,Abu Dhabi Grand Prix,yas_marina,MAG,Haas F1 Team,14,16,16,0.0,Lapped,1,0,0,202424
+2024,24,Abu Dhabi Grand Prix,yas_marina,LAW,RB F1 Team,12,17,17,0.0,Retired,1,0,0,202424
+2024,24,Abu Dhabi Grand Prix,yas_marina,BOT,Sauber,9,18,R,0.0,Retired,0,0,0,202424
+2024,24,Abu Dhabi Grand Prix,yas_marina,COL,Williams,20,19,R,0.0,Retired,0,0,0,202424
+2024,24,Abu Dhabi Grand Prix,yas_marina,PER,Red Bull,10,20,R,0.0,Retired,0,0,0,202424
+2025,1,Australian Grand Prix,albert_park,NOR,McLaren,1,1,1,25.0,Finished,1,1,1,202501
+2025,1,Australian Grand Prix,albert_park,VER,Red Bull,3,2,2,18.0,Finished,1,0,0,202501
+2025,1,Australian Grand Prix,albert_park,RUS,Mercedes,4,3,3,15.0,Finished,1,0,0,202501
+2025,1,Australian Grand Prix,albert_park,ANT,Mercedes,16,4,4,12.0,Finished,1,0,0,202501
+2025,1,Australian Grand Prix,albert_park,ALB,Williams,6,5,5,10.0,Finished,1,0,0,202501
+2025,1,Australian Grand Prix,albert_park,STR,Aston Martin,13,6,6,8.0,Finished,1,0,0,202501
+2025,1,Australian Grand Prix,albert_park,HUL,Sauber,17,7,7,6.0,Finished,1,0,0,202501
+2025,1,Australian Grand Prix,albert_park,LEC,Ferrari,7,8,8,4.0,Finished,1,0,0,202501
+2025,1,Australian Grand Prix,albert_park,PIA,McLaren,2,9,9,2.0,Finished,1,0,0,202501
+2025,1,Australian Grand Prix,albert_park,HAM,Ferrari,8,10,10,1.0,Finished,1,0,0,202501
+2025,1,Australian Grand Prix,albert_park,GAS,Alpine F1 Team,9,11,11,0.0,Finished,1,0,0,202501
+2025,1,Australian Grand Prix,albert_park,TSU,RB F1 Team,5,12,12,0.0,Finished,1,0,0,202501
+2025,1,Australian Grand Prix,albert_park,OCO,Haas F1 Team,19,13,13,0.0,Finished,1,0,0,202501
+2025,1,Australian Grand Prix,albert_park,BEA,Haas F1 Team,20,14,14,0.0,Finished,1,0,0,202501
+2025,1,Australian Grand Prix,albert_park,LAW,Red Bull,18,15,R,0.0,Retired,0,0,0,202501
+2025,1,Australian Grand Prix,albert_park,BOR,Sauber,15,16,R,0.0,Retired,0,0,0,202501
+2025,1,Australian Grand Prix,albert_park,ALO,Aston Martin,12,17,R,0.0,Retired,0,0,0,202501
+2025,1,Australian Grand Prix,albert_park,SAI,Williams,10,18,R,0.0,Retired,0,0,0,202501
+2025,1,Australian Grand Prix,albert_park,DOO,Alpine F1 Team,14,19,R,0.0,Retired,0,0,0,202501
+2025,1,Australian Grand Prix,albert_park,HAD,RB F1 Team,11,20,R,0.0,Retired,0,0,0,202501
+2025,2,Chinese Grand Prix,shanghai,PIA,McLaren,1,1,1,25.0,Finished,1,1,1,202502
+2025,2,Chinese Grand Prix,shanghai,NOR,McLaren,3,2,2,18.0,Finished,1,0,0,202502
+2025,2,Chinese Grand Prix,shanghai,RUS,Mercedes,2,3,3,15.0,Finished,1,0,0,202502
+2025,2,Chinese Grand Prix,shanghai,VER,Red Bull,4,4,4,12.0,Finished,1,0,0,202502
+2025,2,Chinese Grand Prix,shanghai,OCO,Haas F1 Team,11,5,5,10.0,Finished,1,0,0,202502
+2025,2,Chinese Grand Prix,shanghai,ANT,Mercedes,8,6,6,8.0,Finished,1,0,0,202502
+2025,2,Chinese Grand Prix,shanghai,ALB,Williams,10,7,7,6.0,Finished,1,0,0,202502
+2025,2,Chinese Grand Prix,shanghai,BEA,Haas F1 Team,17,8,8,4.0,Finished,1,0,0,202502
+2025,2,Chinese Grand Prix,shanghai,STR,Aston Martin,14,9,9,2.0,Finished,1,0,0,202502
+2025,2,Chinese Grand Prix,shanghai,SAI,Williams,15,10,10,1.0,Finished,1,0,0,202502
+2025,2,Chinese Grand Prix,shanghai,HAD,RB F1 Team,7,11,11,0.0,Finished,1,0,0,202502
+2025,2,Chinese Grand Prix,shanghai,LAW,Red Bull,20,12,12,0.0,Finished,1,0,0,202502
+2025,2,Chinese Grand Prix,shanghai,DOO,Alpine F1 Team,18,13,13,0.0,Finished,1,0,0,202502
+2025,2,Chinese Grand Prix,shanghai,BOR,Sauber,19,14,14,0.0,Lapped,1,0,0,202502
+2025,2,Chinese Grand Prix,shanghai,HUL,Sauber,12,15,15,0.0,Lapped,1,0,0,202502
+2025,2,Chinese Grand Prix,shanghai,TSU,RB F1 Team,9,16,16,0.0,Lapped,1,0,0,202502
+2025,2,Chinese Grand Prix,shanghai,ALO,Aston Martin,13,17,R,0.0,Retired,0,0,0,202502
+2025,2,Chinese Grand Prix,shanghai,LEC,Ferrari,6,18,D,0.0,Disqualified,0,0,0,202502
+2025,2,Chinese Grand Prix,shanghai,HAM,Ferrari,5,19,D,0.0,Disqualified,0,0,0,202502
+2025,2,Chinese Grand Prix,shanghai,GAS,Alpine F1 Team,16,20,D,0.0,Disqualified,0,0,0,202502
+2025,3,Japanese Grand Prix,suzuka,VER,Red Bull,1,1,1,25.0,Finished,1,1,1,202503
+2025,3,Japanese Grand Prix,suzuka,NOR,McLaren,2,2,2,18.0,Finished,1,0,0,202503
+2025,3,Japanese Grand Prix,suzuka,PIA,McLaren,3,3,3,15.0,Finished,1,0,0,202503
+2025,3,Japanese Grand Prix,suzuka,LEC,Ferrari,4,4,4,12.0,Finished,1,0,0,202503
+2025,3,Japanese Grand Prix,suzuka,RUS,Mercedes,5,5,5,10.0,Finished,1,0,0,202503
+2025,3,Japanese Grand Prix,suzuka,ANT,Mercedes,6,6,6,8.0,Finished,1,0,0,202503
+2025,3,Japanese Grand Prix,suzuka,HAM,Ferrari,8,7,7,6.0,Finished,1,0,0,202503
+2025,3,Japanese Grand Prix,suzuka,HAD,RB F1 Team,7,8,8,4.0,Finished,1,0,0,202503
+2025,3,Japanese Grand Prix,suzuka,ALB,Williams,9,9,9,2.0,Finished,1,0,0,202503
+2025,3,Japanese Grand Prix,suzuka,BEA,Haas F1 Team,10,10,10,1.0,Finished,1,0,0,202503
+2025,3,Japanese Grand Prix,suzuka,ALO,Aston Martin,12,11,11,0.0,Finished,1,0,0,202503
+2025,3,Japanese Grand Prix,suzuka,TSU,Red Bull,14,12,12,0.0,Finished,1,0,0,202503
+2025,3,Japanese Grand Prix,suzuka,GAS,Alpine F1 Team,11,13,13,0.0,Finished,1,0,0,202503
+2025,3,Japanese Grand Prix,suzuka,SAI,Williams,15,14,14,0.0,Finished,1,0,0,202503
+2025,3,Japanese Grand Prix,suzuka,DOO,Alpine F1 Team,19,15,15,0.0,Finished,1,0,0,202503
+2025,3,Japanese Grand Prix,suzuka,HUL,Sauber,16,16,16,0.0,Finished,1,0,0,202503
+2025,3,Japanese Grand Prix,suzuka,LAW,RB F1 Team,13,17,17,0.0,Finished,1,0,0,202503
+2025,3,Japanese Grand Prix,suzuka,OCO,Haas F1 Team,18,18,18,0.0,Finished,1,0,0,202503
+2025,3,Japanese Grand Prix,suzuka,BOR,Sauber,17,19,19,0.0,Finished,1,0,0,202503
+2025,3,Japanese Grand Prix,suzuka,STR,Aston Martin,20,20,20,0.0,Lapped,1,0,0,202503
+2025,4,Bahrain Grand Prix,bahrain,PIA,McLaren,1,1,1,25.0,Finished,1,1,1,202504
+2025,4,Bahrain Grand Prix,bahrain,RUS,Mercedes,3,2,2,18.0,Finished,1,0,0,202504
+2025,4,Bahrain Grand Prix,bahrain,NOR,McLaren,6,3,3,15.0,Finished,1,0,0,202504
+2025,4,Bahrain Grand Prix,bahrain,LEC,Ferrari,2,4,4,12.0,Finished,1,0,0,202504
+2025,4,Bahrain Grand Prix,bahrain,HAM,Ferrari,9,5,5,10.0,Finished,1,0,0,202504
+2025,4,Bahrain Grand Prix,bahrain,VER,Red Bull,7,6,6,8.0,Finished,1,0,0,202504
+2025,4,Bahrain Grand Prix,bahrain,GAS,Alpine F1 Team,4,7,7,6.0,Finished,1,0,0,202504
+2025,4,Bahrain Grand Prix,bahrain,OCO,Haas F1 Team,14,8,8,4.0,Finished,1,0,0,202504
+2025,4,Bahrain Grand Prix,bahrain,TSU,Red Bull,10,9,9,2.0,Finished,1,0,0,202504
+2025,4,Bahrain Grand Prix,bahrain,BEA,Haas F1 Team,20,10,10,1.0,Finished,1,0,0,202504
+2025,4,Bahrain Grand Prix,bahrain,ANT,Mercedes,5,11,11,0.0,Finished,1,0,0,202504
+2025,4,Bahrain Grand Prix,bahrain,ALB,Williams,15,12,12,0.0,Finished,1,0,0,202504
+2025,4,Bahrain Grand Prix,bahrain,HAD,RB F1 Team,12,13,13,0.0,Finished,1,0,0,202504
+2025,4,Bahrain Grand Prix,bahrain,DOO,Alpine F1 Team,11,14,14,0.0,Finished,1,0,0,202504
+2025,4,Bahrain Grand Prix,bahrain,ALO,Aston Martin,13,15,15,0.0,Finished,1,0,0,202504
+2025,4,Bahrain Grand Prix,bahrain,LAW,RB F1 Team,17,16,16,0.0,Finished,1,0,0,202504
+2025,4,Bahrain Grand Prix,bahrain,STR,Aston Martin,19,17,17,0.0,Finished,1,0,0,202504
+2025,4,Bahrain Grand Prix,bahrain,BOR,Sauber,18,18,18,0.0,Finished,1,0,0,202504
+2025,4,Bahrain Grand Prix,bahrain,SAI,Williams,8,19,R,0.0,Retired,0,0,0,202504
+2025,4,Bahrain Grand Prix,bahrain,HUL,Sauber,16,20,D,0.0,Disqualified,0,0,0,202504
+2025,5,Saudi Arabian Grand Prix,jeddah,PIA,McLaren,2,1,1,25.0,Finished,1,1,0,202505
+2025,5,Saudi Arabian Grand Prix,jeddah,VER,Red Bull,1,2,2,18.0,Finished,1,0,1,202505
+2025,5,Saudi Arabian Grand Prix,jeddah,LEC,Ferrari,4,3,3,15.0,Finished,1,0,0,202505
+2025,5,Saudi Arabian Grand Prix,jeddah,NOR,McLaren,10,4,4,12.0,Finished,1,0,0,202505
+2025,5,Saudi Arabian Grand Prix,jeddah,RUS,Mercedes,3,5,5,10.0,Finished,1,0,0,202505
+2025,5,Saudi Arabian Grand Prix,jeddah,ANT,Mercedes,5,6,6,8.0,Finished,1,0,0,202505
+2025,5,Saudi Arabian Grand Prix,jeddah,HAM,Ferrari,7,7,7,6.0,Finished,1,0,0,202505
+2025,5,Saudi Arabian Grand Prix,jeddah,SAI,Williams,6,8,8,4.0,Finished,1,0,0,202505
+2025,5,Saudi Arabian Grand Prix,jeddah,ALB,Williams,11,9,9,2.0,Finished,1,0,0,202505
+2025,5,Saudi Arabian Grand Prix,jeddah,HAD,RB F1 Team,14,10,10,1.0,Finished,1,0,0,202505
+2025,5,Saudi Arabian Grand Prix,jeddah,ALO,Aston Martin,13,11,11,0.0,Finished,1,0,0,202505
+2025,5,Saudi Arabian Grand Prix,jeddah,LAW,RB F1 Team,12,12,12,0.0,Finished,1,0,0,202505
+2025,5,Saudi Arabian Grand Prix,jeddah,BEA,Haas F1 Team,15,13,13,0.0,Finished,1,0,0,202505
+2025,5,Saudi Arabian Grand Prix,jeddah,OCO,Haas F1 Team,19,14,14,0.0,Finished,1,0,0,202505
+2025,5,Saudi Arabian Grand Prix,jeddah,HUL,Sauber,18,15,15,0.0,Lapped,1,0,0,202505
+2025,5,Saudi Arabian Grand Prix,jeddah,STR,Aston Martin,16,16,16,0.0,Lapped,1,0,0,202505
+2025,5,Saudi Arabian Grand Prix,jeddah,DOO,Alpine F1 Team,17,17,17,0.0,Lapped,1,0,0,202505
+2025,5,Saudi Arabian Grand Prix,jeddah,BOR,Sauber,20,18,18,0.0,Lapped,1,0,0,202505
+2025,5,Saudi Arabian Grand Prix,jeddah,TSU,Red Bull,8,19,R,0.0,Retired,0,0,0,202505
+2025,5,Saudi Arabian Grand Prix,jeddah,GAS,Alpine F1 Team,9,20,R,0.0,Retired,0,0,0,202505
+2025,6,Miami Grand Prix,miami,PIA,McLaren,4,1,1,25.0,Finished,1,1,0,202506
+2025,6,Miami Grand Prix,miami,NOR,McLaren,2,2,2,18.0,Finished,1,0,0,202506
+2025,6,Miami Grand Prix,miami,RUS,Mercedes,5,3,3,15.0,Finished,1,0,0,202506
+2025,6,Miami Grand Prix,miami,VER,Red Bull,1,4,4,12.0,Finished,1,0,1,202506
+2025,6,Miami Grand Prix,miami,ALB,Williams,7,5,5,10.0,Finished,1,0,0,202506
+2025,6,Miami Grand Prix,miami,ANT,Mercedes,3,6,6,8.0,Finished,1,0,0,202506
+2025,6,Miami Grand Prix,miami,LEC,Ferrari,8,7,7,6.0,Finished,1,0,0,202506
+2025,6,Miami Grand Prix,miami,HAM,Ferrari,12,8,8,4.0,Finished,1,0,0,202506
+2025,6,Miami Grand Prix,miami,SAI,Williams,6,9,9,2.0,Finished,1,0,0,202506
+2025,6,Miami Grand Prix,miami,TSU,Red Bull,10,10,10,1.0,Finished,1,0,0,202506
+2025,6,Miami Grand Prix,miami,HAD,RB F1 Team,11,11,11,0.0,Finished,1,0,0,202506
+2025,6,Miami Grand Prix,miami,OCO,Haas F1 Team,9,12,12,0.0,Finished,1,0,0,202506
+2025,6,Miami Grand Prix,miami,GAS,Alpine F1 Team,20,13,13,0.0,Finished,1,0,0,202506
+2025,6,Miami Grand Prix,miami,HUL,Sauber,16,14,14,0.0,Lapped,1,0,0,202506
+2025,6,Miami Grand Prix,miami,ALO,Aston Martin,17,15,15,0.0,Lapped,1,0,0,202506
+2025,6,Miami Grand Prix,miami,STR,Aston Martin,18,16,16,0.0,Lapped,1,0,0,202506
+2025,6,Miami Grand Prix,miami,LAW,RB F1 Team,15,17,R,0.0,Retired,0,0,0,202506
+2025,6,Miami Grand Prix,miami,BOR,Sauber,13,18,R,0.0,Retired,0,0,0,202506
+2025,6,Miami Grand Prix,miami,BEA,Haas F1 Team,19,19,R,0.0,Retired,0,0,0,202506
+2025,6,Miami Grand Prix,miami,DOO,Alpine F1 Team,14,20,R,0.0,Retired,0,0,0,202506
+2025,7,Emilia Romagna Grand Prix,imola,VER,Red Bull,2,1,1,25.0,Finished,1,1,0,202507
+2025,7,Emilia Romagna Grand Prix,imola,NOR,McLaren,4,2,2,18.0,Finished,1,0,0,202507
+2025,7,Emilia Romagna Grand Prix,imola,PIA,McLaren,1,3,3,15.0,Finished,1,0,1,202507
+2025,7,Emilia Romagna Grand Prix,imola,HAM,Ferrari,12,4,4,12.0,Finished,1,0,0,202507
+2025,7,Emilia Romagna Grand Prix,imola,ALB,Williams,7,5,5,10.0,Finished,1,0,0,202507
+2025,7,Emilia Romagna Grand Prix,imola,LEC,Ferrari,11,6,6,8.0,Finished,1,0,0,202507
+2025,7,Emilia Romagna Grand Prix,imola,RUS,Mercedes,3,7,7,6.0,Finished,1,0,0,202507
+2025,7,Emilia Romagna Grand Prix,imola,SAI,Williams,6,8,8,4.0,Finished,1,0,0,202507
+2025,7,Emilia Romagna Grand Prix,imola,HAD,RB F1 Team,9,9,9,2.0,Finished,1,0,0,202507
+2025,7,Emilia Romagna Grand Prix,imola,TSU,Red Bull,20,10,10,1.0,Finished,1,0,0,202507
+2025,7,Emilia Romagna Grand Prix,imola,ALO,Aston Martin,5,11,11,0.0,Finished,1,0,0,202507
+2025,7,Emilia Romagna Grand Prix,imola,HUL,Sauber,17,12,12,0.0,Finished,1,0,0,202507
+2025,7,Emilia Romagna Grand Prix,imola,GAS,Alpine F1 Team,10,13,13,0.0,Finished,1,0,0,202507
+2025,7,Emilia Romagna Grand Prix,imola,LAW,RB F1 Team,15,14,14,0.0,Finished,1,0,0,202507
+2025,7,Emilia Romagna Grand Prix,imola,STR,Aston Martin,8,15,15,0.0,Finished,1,0,0,202507
+2025,7,Emilia Romagna Grand Prix,imola,COL,Alpine F1 Team,16,16,16,0.0,Finished,1,0,0,202507
+2025,7,Emilia Romagna Grand Prix,imola,BEA,Haas F1 Team,19,17,17,0.0,Finished,1,0,0,202507
+2025,7,Emilia Romagna Grand Prix,imola,BOR,Sauber,14,18,18,0.0,Finished,1,0,0,202507
+2025,7,Emilia Romagna Grand Prix,imola,ANT,Mercedes,13,19,R,0.0,Retired,0,0,0,202507
+2025,7,Emilia Romagna Grand Prix,imola,OCO,Haas F1 Team,18,20,R,0.0,Retired,0,0,0,202507
+2025,8,Monaco Grand Prix,monaco,NOR,McLaren,1,1,1,25.0,Finished,1,1,1,202508
+2025,8,Monaco Grand Prix,monaco,LEC,Ferrari,2,2,2,18.0,Finished,1,0,0,202508
+2025,8,Monaco Grand Prix,monaco,PIA,McLaren,3,3,3,15.0,Finished,1,0,0,202508
+2025,8,Monaco Grand Prix,monaco,VER,Red Bull,4,4,4,12.0,Finished,1,0,0,202508
+2025,8,Monaco Grand Prix,monaco,HAM,Ferrari,7,5,5,10.0,Finished,1,0,0,202508
+2025,8,Monaco Grand Prix,monaco,HAD,RB F1 Team,5,6,6,8.0,Lapped,1,0,0,202508
+2025,8,Monaco Grand Prix,monaco,OCO,Haas F1 Team,8,7,7,6.0,Lapped,1,0,0,202508
+2025,8,Monaco Grand Prix,monaco,LAW,RB F1 Team,9,8,8,4.0,Lapped,1,0,0,202508
+2025,8,Monaco Grand Prix,monaco,ALB,Williams,10,9,9,2.0,Lapped,1,0,0,202508
+2025,8,Monaco Grand Prix,monaco,SAI,Williams,11,10,10,1.0,Lapped,1,0,0,202508
+2025,8,Monaco Grand Prix,monaco,RUS,Mercedes,14,11,11,0.0,Lapped,1,0,0,202508
+2025,8,Monaco Grand Prix,monaco,BEA,Haas F1 Team,20,12,12,0.0,Lapped,1,0,0,202508
+2025,8,Monaco Grand Prix,monaco,COL,Alpine F1 Team,18,13,13,0.0,Lapped,1,0,0,202508
+2025,8,Monaco Grand Prix,monaco,BOR,Sauber,16,14,14,0.0,Lapped,1,0,0,202508
+2025,8,Monaco Grand Prix,monaco,STR,Aston Martin,19,15,15,0.0,Lapped,1,0,0,202508
+2025,8,Monaco Grand Prix,monaco,HUL,Sauber,13,16,16,0.0,Lapped,1,0,0,202508
+2025,8,Monaco Grand Prix,monaco,TSU,Red Bull,12,17,17,0.0,Lapped,1,0,0,202508
+2025,8,Monaco Grand Prix,monaco,ANT,Mercedes,15,18,18,0.0,Lapped,1,0,0,202508
+2025,8,Monaco Grand Prix,monaco,ALO,Aston Martin,6,19,R,0.0,Retired,0,0,0,202508
+2025,8,Monaco Grand Prix,monaco,GAS,Alpine F1 Team,17,20,R,0.0,Retired,0,0,0,202508
+2025,9,Spanish Grand Prix,catalunya,PIA,McLaren,1,1,1,25.0,Finished,1,1,1,202509
+2025,9,Spanish Grand Prix,catalunya,NOR,McLaren,2,2,2,18.0,Finished,1,0,0,202509
+2025,9,Spanish Grand Prix,catalunya,LEC,Ferrari,7,3,3,15.0,Finished,1,0,0,202509
+2025,9,Spanish Grand Prix,catalunya,RUS,Mercedes,4,4,4,12.0,Finished,1,0,0,202509
+2025,9,Spanish Grand Prix,catalunya,HUL,Sauber,15,5,5,10.0,Finished,1,0,0,202509
+2025,9,Spanish Grand Prix,catalunya,HAM,Ferrari,5,6,6,8.0,Finished,1,0,0,202509
+2025,9,Spanish Grand Prix,catalunya,HAD,RB F1 Team,9,7,7,6.0,Finished,1,0,0,202509
+2025,9,Spanish Grand Prix,catalunya,GAS,Alpine F1 Team,8,8,8,4.0,Finished,1,0,0,202509
+2025,9,Spanish Grand Prix,catalunya,ALO,Aston Martin,10,9,9,2.0,Finished,1,0,0,202509
+2025,9,Spanish Grand Prix,catalunya,VER,Red Bull,3,10,10,1.0,Finished,1,0,0,202509
+2025,9,Spanish Grand Prix,catalunya,LAW,RB F1 Team,13,11,11,0.0,Finished,1,0,0,202509
+2025,9,Spanish Grand Prix,catalunya,BOR,Sauber,12,12,12,0.0,Finished,1,0,0,202509
+2025,9,Spanish Grand Prix,catalunya,TSU,Red Bull,19,13,13,0.0,Finished,1,0,0,202509
+2025,9,Spanish Grand Prix,catalunya,SAI,Williams,17,14,14,0.0,Finished,1,0,0,202509
+2025,9,Spanish Grand Prix,catalunya,COL,Alpine F1 Team,18,15,15,0.0,Finished,1,0,0,202509
+2025,9,Spanish Grand Prix,catalunya,OCO,Haas F1 Team,16,16,16,0.0,Finished,1,0,0,202509
+2025,9,Spanish Grand Prix,catalunya,BEA,Haas F1 Team,14,17,17,0.0,Finished,1,0,0,202509
+2025,9,Spanish Grand Prix,catalunya,ANT,Mercedes,6,18,R,0.0,Retired,0,0,0,202509
+2025,9,Spanish Grand Prix,catalunya,ALB,Williams,11,19,R,0.0,Retired,0,0,0,202509
+2025,10,Canadian Grand Prix,villeneuve,RUS,Mercedes,1,1,1,25.0,Finished,1,1,1,202510
+2025,10,Canadian Grand Prix,villeneuve,VER,Red Bull,2,2,2,18.0,Finished,1,0,0,202510
+2025,10,Canadian Grand Prix,villeneuve,ANT,Mercedes,4,3,3,15.0,Finished,1,0,0,202510
+2025,10,Canadian Grand Prix,villeneuve,PIA,McLaren,3,4,4,12.0,Finished,1,0,0,202510
+2025,10,Canadian Grand Prix,villeneuve,LEC,Ferrari,8,5,5,10.0,Finished,1,0,0,202510
+2025,10,Canadian Grand Prix,villeneuve,HAM,Ferrari,5,6,6,8.0,Finished,1,0,0,202510
+2025,10,Canadian Grand Prix,villeneuve,ALO,Aston Martin,6,7,7,6.0,Finished,1,0,0,202510
+2025,10,Canadian Grand Prix,villeneuve,HUL,Sauber,11,8,8,4.0,Finished,1,0,0,202510
+2025,10,Canadian Grand Prix,villeneuve,OCO,Haas F1 Team,14,9,9,2.0,Lapped,1,0,0,202510
+2025,10,Canadian Grand Prix,villeneuve,SAI,Williams,16,10,10,1.0,Lapped,1,0,0,202510
+2025,10,Canadian Grand Prix,villeneuve,BEA,Haas F1 Team,13,11,11,0.0,Lapped,1,0,0,202510
+2025,10,Canadian Grand Prix,villeneuve,TSU,Red Bull,18,12,12,0.0,Lapped,1,0,0,202510
+2025,10,Canadian Grand Prix,villeneuve,COL,Alpine F1 Team,10,13,13,0.0,Lapped,1,0,0,202510
+2025,10,Canadian Grand Prix,villeneuve,BOR,Sauber,15,14,14,0.0,Lapped,1,0,0,202510
+2025,10,Canadian Grand Prix,villeneuve,GAS,Alpine F1 Team,20,15,15,0.0,Lapped,1,0,0,202510
+2025,10,Canadian Grand Prix,villeneuve,HAD,RB F1 Team,12,16,16,0.0,Lapped,1,0,0,202510
+2025,10,Canadian Grand Prix,villeneuve,STR,Aston Martin,17,17,17,0.0,Lapped,1,0,0,202510
+2025,10,Canadian Grand Prix,villeneuve,NOR,McLaren,7,18,18,0.0,Retired,1,0,0,202510
+2025,10,Canadian Grand Prix,villeneuve,LAW,RB F1 Team,19,19,R,0.0,Retired,0,0,0,202510
+2025,10,Canadian Grand Prix,villeneuve,ALB,Williams,9,20,R,0.0,Retired,0,0,0,202510
+2025,11,Austrian Grand Prix,red_bull_ring,NOR,McLaren,1,1,1,25.0,Finished,1,1,1,202511
+2025,11,Austrian Grand Prix,red_bull_ring,PIA,McLaren,3,2,2,18.0,Finished,1,0,0,202511
+2025,11,Austrian Grand Prix,red_bull_ring,LEC,Ferrari,2,3,3,15.0,Finished,1,0,0,202511
+2025,11,Austrian Grand Prix,red_bull_ring,HAM,Ferrari,4,4,4,12.0,Finished,1,0,0,202511
+2025,11,Austrian Grand Prix,red_bull_ring,RUS,Mercedes,5,5,5,10.0,Finished,1,0,0,202511
+2025,11,Austrian Grand Prix,red_bull_ring,LAW,RB F1 Team,6,6,6,8.0,Finished,1,0,0,202511
+2025,11,Austrian Grand Prix,red_bull_ring,ALO,Aston Martin,11,7,7,6.0,Lapped,1,0,0,202511
+2025,11,Austrian Grand Prix,red_bull_ring,BOR,Sauber,8,8,8,4.0,Lapped,1,0,0,202511
+2025,11,Austrian Grand Prix,red_bull_ring,HUL,Sauber,20,9,9,2.0,Lapped,1,0,0,202511
+2025,11,Austrian Grand Prix,red_bull_ring,OCO,Haas F1 Team,17,10,10,1.0,Lapped,1,0,0,202511
+2025,11,Austrian Grand Prix,red_bull_ring,BEA,Haas F1 Team,15,11,11,0.0,Lapped,1,0,0,202511
+2025,11,Austrian Grand Prix,red_bull_ring,HAD,RB F1 Team,13,12,12,0.0,Lapped,1,0,0,202511
+2025,11,Austrian Grand Prix,red_bull_ring,GAS,Alpine F1 Team,10,13,13,0.0,Lapped,1,0,0,202511
+2025,11,Austrian Grand Prix,red_bull_ring,STR,Aston Martin,16,14,14,0.0,Lapped,1,0,0,202511
+2025,11,Austrian Grand Prix,red_bull_ring,COL,Alpine F1 Team,14,15,15,0.0,Lapped,1,0,0,202511
+2025,11,Austrian Grand Prix,red_bull_ring,TSU,Red Bull,18,16,16,0.0,Lapped,1,0,0,202511
+2025,11,Austrian Grand Prix,red_bull_ring,ALB,Williams,12,17,R,0.0,Retired,0,0,0,202511
+2025,11,Austrian Grand Prix,red_bull_ring,VER,Red Bull,7,18,R,0.0,Retired,0,0,0,202511
+2025,11,Austrian Grand Prix,red_bull_ring,ANT,Mercedes,9,19,R,0.0,Retired,0,0,0,202511
+2025,11,Austrian Grand Prix,red_bull_ring,SAI,Williams,19,20,W,0.0,Did not start,0,0,0,202511
+2025,12,British Grand Prix,silverstone,NOR,McLaren,3,1,1,25.0,Finished,1,1,0,202512
+2025,12,British Grand Prix,silverstone,PIA,McLaren,2,2,2,18.0,Finished,1,0,0,202512
+2025,12,British Grand Prix,silverstone,HUL,Sauber,19,3,3,15.0,Finished,1,0,0,202512
+2025,12,British Grand Prix,silverstone,HAM,Ferrari,5,4,4,12.0,Finished,1,0,0,202512
+2025,12,British Grand Prix,silverstone,VER,Red Bull,1,5,5,10.0,Finished,1,0,1,202512
+2025,12,British Grand Prix,silverstone,GAS,Alpine F1 Team,8,6,6,8.0,Finished,1,0,0,202512
+2025,12,British Grand Prix,silverstone,STR,Aston Martin,17,7,7,6.0,Finished,1,0,0,202512
+2025,12,British Grand Prix,silverstone,ALB,Williams,13,8,8,4.0,Finished,1,0,0,202512
+2025,12,British Grand Prix,silverstone,ALO,Aston Martin,7,9,9,2.0,Finished,1,0,0,202512
+2025,12,British Grand Prix,silverstone,RUS,Mercedes,4,10,10,1.0,Finished,1,0,0,202512
+2025,12,British Grand Prix,silverstone,BEA,Haas F1 Team,18,11,11,0.0,Finished,1,0,0,202512
+2025,12,British Grand Prix,silverstone,SAI,Williams,9,12,12,0.0,Finished,1,0,0,202512
+2025,12,British Grand Prix,silverstone,OCO,Haas F1 Team,14,13,13,0.0,Finished,1,0,0,202512
+2025,12,British Grand Prix,silverstone,LEC,Ferrari,6,14,14,0.0,Finished,1,0,0,202512
+2025,12,British Grand Prix,silverstone,TSU,Red Bull,11,15,15,0.0,Lapped,1,0,0,202512
+2025,12,British Grand Prix,silverstone,ANT,Mercedes,10,16,R,0.0,Retired,0,0,0,202512
+2025,12,British Grand Prix,silverstone,HAD,RB F1 Team,12,17,R,0.0,Retired,0,0,0,202512
+2025,12,British Grand Prix,silverstone,BOR,Sauber,16,18,R,0.0,Retired,0,0,0,202512
+2025,12,British Grand Prix,silverstone,LAW,RB F1 Team,15,19,R,0.0,Retired,0,0,0,202512
+2025,12,British Grand Prix,silverstone,COL,Alpine F1 Team,20,20,W,0.0,Did not start,0,0,0,202512
+2025,13,Belgian Grand Prix,spa,PIA,McLaren,2,1,1,25.0,Finished,1,1,0,202513
+2025,13,Belgian Grand Prix,spa,NOR,McLaren,1,2,2,18.0,Finished,1,0,1,202513
+2025,13,Belgian Grand Prix,spa,LEC,Ferrari,3,3,3,15.0,Finished,1,0,0,202513
+2025,13,Belgian Grand Prix,spa,VER,Red Bull,4,4,4,12.0,Finished,1,0,0,202513
+2025,13,Belgian Grand Prix,spa,RUS,Mercedes,6,5,5,10.0,Finished,1,0,0,202513
+2025,13,Belgian Grand Prix,spa,ALB,Williams,5,6,6,8.0,Finished,1,0,0,202513
+2025,13,Belgian Grand Prix,spa,HAM,Ferrari,18,7,7,6.0,Finished,1,0,0,202513
+2025,13,Belgian Grand Prix,spa,LAW,RB F1 Team,9,8,8,4.0,Finished,1,0,0,202513
+2025,13,Belgian Grand Prix,spa,BOR,Sauber,10,9,9,2.0,Finished,1,0,0,202513
+2025,13,Belgian Grand Prix,spa,GAS,Alpine F1 Team,13,10,10,1.0,Finished,1,0,0,202513
+2025,13,Belgian Grand Prix,spa,BEA,Haas F1 Team,12,11,11,0.0,Finished,1,0,0,202513
+2025,13,Belgian Grand Prix,spa,HUL,Sauber,14,12,12,0.0,Finished,1,0,0,202513
+2025,13,Belgian Grand Prix,spa,TSU,Red Bull,7,13,13,0.0,Finished,1,0,0,202513
+2025,13,Belgian Grand Prix,spa,STR,Aston Martin,16,14,14,0.0,Finished,1,0,0,202513
+2025,13,Belgian Grand Prix,spa,OCO,Haas F1 Team,11,15,15,0.0,Finished,1,0,0,202513
+2025,13,Belgian Grand Prix,spa,ANT,Mercedes,19,16,16,0.0,Finished,1,0,0,202513
+2025,13,Belgian Grand Prix,spa,ALO,Aston Martin,20,17,17,0.0,Finished,1,0,0,202513
+2025,13,Belgian Grand Prix,spa,SAI,Williams,17,18,18,0.0,Finished,1,0,0,202513
+2025,13,Belgian Grand Prix,spa,COL,Alpine F1 Team,15,19,19,0.0,Finished,1,0,0,202513
+2025,13,Belgian Grand Prix,spa,HAD,RB F1 Team,8,20,20,0.0,Lapped,1,0,0,202513
+2025,14,Hungarian Grand Prix,hungaroring,NOR,McLaren,3,1,1,25.0,Finished,1,1,0,202514
+2025,14,Hungarian Grand Prix,hungaroring,PIA,McLaren,2,2,2,18.0,Finished,1,0,0,202514
+2025,14,Hungarian Grand Prix,hungaroring,RUS,Mercedes,4,3,3,15.0,Finished,1,0,0,202514
+2025,14,Hungarian Grand Prix,hungaroring,LEC,Ferrari,1,4,4,12.0,Finished,1,0,1,202514
+2025,14,Hungarian Grand Prix,hungaroring,ALO,Aston Martin,5,5,5,10.0,Finished,1,0,0,202514
+2025,14,Hungarian Grand Prix,hungaroring,BOR,Sauber,7,6,6,8.0,Finished,1,0,0,202514
+2025,14,Hungarian Grand Prix,hungaroring,STR,Aston Martin,6,7,7,6.0,Finished,1,0,0,202514
+2025,14,Hungarian Grand Prix,hungaroring,LAW,RB F1 Team,9,8,8,4.0,Finished,1,0,0,202514
+2025,14,Hungarian Grand Prix,hungaroring,VER,Red Bull,8,9,9,2.0,Finished,1,0,0,202514
+2025,14,Hungarian Grand Prix,hungaroring,ANT,Mercedes,15,10,10,1.0,Lapped,1,0,0,202514
+2025,14,Hungarian Grand Prix,hungaroring,HAD,RB F1 Team,10,11,11,0.0,Lapped,1,0,0,202514
+2025,14,Hungarian Grand Prix,hungaroring,HAM,Ferrari,12,12,12,0.0,Lapped,1,0,0,202514
+2025,14,Hungarian Grand Prix,hungaroring,HUL,Sauber,18,13,13,0.0,Lapped,1,0,0,202514
+2025,14,Hungarian Grand Prix,hungaroring,SAI,Williams,13,14,14,0.0,Lapped,1,0,0,202514
+2025,14,Hungarian Grand Prix,hungaroring,ALB,Williams,19,15,15,0.0,Lapped,1,0,0,202514
+2025,14,Hungarian Grand Prix,hungaroring,OCO,Haas F1 Team,17,16,16,0.0,Lapped,1,0,0,202514
+2025,14,Hungarian Grand Prix,hungaroring,TSU,Red Bull,20,17,17,0.0,Lapped,1,0,0,202514
+2025,14,Hungarian Grand Prix,hungaroring,COL,Alpine F1 Team,14,18,18,0.0,Lapped,1,0,0,202514
+2025,14,Hungarian Grand Prix,hungaroring,GAS,Alpine F1 Team,16,19,19,0.0,Lapped,1,0,0,202514
+2025,14,Hungarian Grand Prix,hungaroring,BEA,Haas F1 Team,11,20,R,0.0,Retired,0,0,0,202514
+2025,15,Dutch Grand Prix,zandvoort,PIA,McLaren,1,1,1,25.0,Finished,1,1,1,202515
+2025,15,Dutch Grand Prix,zandvoort,VER,Red Bull,3,2,2,18.0,Finished,1,0,0,202515
+2025,15,Dutch Grand Prix,zandvoort,HAD,RB F1 Team,4,3,3,15.0,Finished,1,0,0,202515
+2025,15,Dutch Grand Prix,zandvoort,RUS,Mercedes,5,4,4,12.0,Finished,1,0,0,202515
+2025,15,Dutch Grand Prix,zandvoort,ALB,Williams,15,5,5,10.0,Finished,1,0,0,202515
+2025,15,Dutch Grand Prix,zandvoort,BEA,Haas F1 Team,20,6,6,8.0,Finished,1,0,0,202515
+2025,15,Dutch Grand Prix,zandvoort,STR,Aston Martin,19,7,7,6.0,Finished,1,0,0,202515
+2025,15,Dutch Grand Prix,zandvoort,ALO,Aston Martin,10,8,8,4.0,Finished,1,0,0,202515
+2025,15,Dutch Grand Prix,zandvoort,TSU,Red Bull,12,9,9,2.0,Finished,1,0,0,202515
+2025,15,Dutch Grand Prix,zandvoort,OCO,Haas F1 Team,18,10,10,1.0,Finished,1,0,0,202515
+2025,15,Dutch Grand Prix,zandvoort,COL,Alpine F1 Team,16,11,11,0.0,Finished,1,0,0,202515
+2025,15,Dutch Grand Prix,zandvoort,LAW,RB F1 Team,8,12,12,0.0,Finished,1,0,0,202515
+2025,15,Dutch Grand Prix,zandvoort,SAI,Williams,9,13,13,0.0,Finished,1,0,0,202515
+2025,15,Dutch Grand Prix,zandvoort,HUL,Sauber,17,14,14,0.0,Finished,1,0,0,202515
+2025,15,Dutch Grand Prix,zandvoort,BOR,Sauber,13,15,15,0.0,Finished,1,0,0,202515
+2025,15,Dutch Grand Prix,zandvoort,ANT,Mercedes,11,16,16,0.0,Finished,1,0,0,202515
+2025,15,Dutch Grand Prix,zandvoort,GAS,Alpine F1 Team,14,17,17,0.0,Finished,1,0,0,202515
+2025,15,Dutch Grand Prix,zandvoort,NOR,McLaren,2,18,18,0.0,Retired,1,0,0,202515
+2025,15,Dutch Grand Prix,zandvoort,LEC,Ferrari,6,19,R,0.0,Retired,0,0,0,202515
+2025,15,Dutch Grand Prix,zandvoort,HAM,Ferrari,7,20,R,0.0,Retired,0,0,0,202515
+2025,16,Italian Grand Prix,monza,VER,Red Bull,1,1,1,25.0,Finished,1,1,1,202516
+2025,16,Italian Grand Prix,monza,NOR,McLaren,2,2,2,18.0,Finished,1,0,0,202516
+2025,16,Italian Grand Prix,monza,PIA,McLaren,3,3,3,15.0,Finished,1,0,0,202516
+2025,16,Italian Grand Prix,monza,LEC,Ferrari,4,4,4,12.0,Finished,1,0,0,202516
+2025,16,Italian Grand Prix,monza,RUS,Mercedes,5,5,5,10.0,Finished,1,0,0,202516
+2025,16,Italian Grand Prix,monza,HAM,Ferrari,10,6,6,8.0,Finished,1,0,0,202516
+2025,16,Italian Grand Prix,monza,ALB,Williams,14,7,7,6.0,Finished,1,0,0,202516
+2025,16,Italian Grand Prix,monza,BOR,Sauber,7,8,8,4.0,Finished,1,0,0,202516
+2025,16,Italian Grand Prix,monza,ANT,Mercedes,6,9,9,2.0,Finished,1,0,0,202516
+2025,16,Italian Grand Prix,monza,HAD,RB F1 Team,19,10,10,1.0,Finished,1,0,0,202516
+2025,16,Italian Grand Prix,monza,SAI,Williams,13,11,11,0.0,Finished,1,0,0,202516
+2025,16,Italian Grand Prix,monza,BEA,Haas F1 Team,11,12,12,0.0,Finished,1,0,0,202516
+2025,16,Italian Grand Prix,monza,TSU,Red Bull,9,13,13,0.0,Finished,1,0,0,202516
+2025,16,Italian Grand Prix,monza,LAW,RB F1 Team,18,14,14,0.0,Finished,1,0,0,202516
+2025,16,Italian Grand Prix,monza,OCO,Haas F1 Team,15,15,15,0.0,Lapped,1,0,0,202516
+2025,16,Italian Grand Prix,monza,GAS,Alpine F1 Team,20,16,16,0.0,Lapped,1,0,0,202516
+2025,16,Italian Grand Prix,monza,COL,Alpine F1 Team,17,17,17,0.0,Lapped,1,0,0,202516
+2025,16,Italian Grand Prix,monza,STR,Aston Martin,16,18,18,0.0,Lapped,1,0,0,202516
+2025,16,Italian Grand Prix,monza,ALO,Aston Martin,8,19,R,0.0,Retired,0,0,0,202516
+2025,16,Italian Grand Prix,monza,HUL,Sauber,12,20,W,0.0,Did not start,0,0,0,202516
+2025,17,Azerbaijan Grand Prix,baku,VER,Red Bull,1,1,1,25.0,Finished,1,1,1,202517
+2025,17,Azerbaijan Grand Prix,baku,RUS,Mercedes,5,2,2,18.0,Finished,1,0,0,202517
+2025,17,Azerbaijan Grand Prix,baku,SAI,Williams,2,3,3,15.0,Finished,1,0,0,202517
+2025,17,Azerbaijan Grand Prix,baku,ANT,Mercedes,4,4,4,12.0,Finished,1,0,0,202517
+2025,17,Azerbaijan Grand Prix,baku,LAW,RB F1 Team,3,5,5,10.0,Finished,1,0,0,202517
+2025,17,Azerbaijan Grand Prix,baku,TSU,Red Bull,6,6,6,8.0,Finished,1,0,0,202517
+2025,17,Azerbaijan Grand Prix,baku,NOR,McLaren,7,7,7,6.0,Finished,1,0,0,202517
+2025,17,Azerbaijan Grand Prix,baku,HAM,Ferrari,12,8,8,4.0,Finished,1,0,0,202517
+2025,17,Azerbaijan Grand Prix,baku,LEC,Ferrari,10,9,9,2.0,Finished,1,0,0,202517
+2025,17,Azerbaijan Grand Prix,baku,HAD,RB F1 Team,8,10,10,1.0,Finished,1,0,0,202517
+2025,17,Azerbaijan Grand Prix,baku,BOR,Sauber,13,11,11,0.0,Finished,1,0,0,202517
+2025,17,Azerbaijan Grand Prix,baku,BEA,Haas F1 Team,15,12,12,0.0,Finished,1,0,0,202517
+2025,17,Azerbaijan Grand Prix,baku,ALB,Williams,19,13,13,0.0,Finished,1,0,0,202517
+2025,17,Azerbaijan Grand Prix,baku,OCO,Haas F1 Team,20,14,14,0.0,Finished,1,0,0,202517
+2025,17,Azerbaijan Grand Prix,baku,ALO,Aston Martin,11,15,15,0.0,Finished,1,0,0,202517
+2025,17,Azerbaijan Grand Prix,baku,HUL,Sauber,17,16,16,0.0,Finished,1,0,0,202517
+2025,17,Azerbaijan Grand Prix,baku,STR,Aston Martin,14,17,17,0.0,Finished,1,0,0,202517
+2025,17,Azerbaijan Grand Prix,baku,GAS,Alpine F1 Team,18,18,18,0.0,Lapped,1,0,0,202517
+2025,17,Azerbaijan Grand Prix,baku,COL,Alpine F1 Team,16,19,19,0.0,Lapped,1,0,0,202517
+2025,17,Azerbaijan Grand Prix,baku,PIA,McLaren,9,20,R,0.0,Retired,0,0,0,202517
+2025,18,Singapore Grand Prix,marina_bay,RUS,Mercedes,1,1,1,25.0,Finished,1,1,1,202518
+2025,18,Singapore Grand Prix,marina_bay,VER,Red Bull,2,2,2,18.0,Finished,1,0,0,202518
+2025,18,Singapore Grand Prix,marina_bay,NOR,McLaren,5,3,3,15.0,Finished,1,0,0,202518
+2025,18,Singapore Grand Prix,marina_bay,PIA,McLaren,3,4,4,12.0,Finished,1,0,0,202518
+2025,18,Singapore Grand Prix,marina_bay,ANT,Mercedes,4,5,5,10.0,Finished,1,0,0,202518
+2025,18,Singapore Grand Prix,marina_bay,LEC,Ferrari,7,6,6,8.0,Finished,1,0,0,202518
+2025,18,Singapore Grand Prix,marina_bay,ALO,Aston Martin,10,7,7,6.0,Finished,1,0,0,202518
+2025,18,Singapore Grand Prix,marina_bay,HAM,Ferrari,6,8,8,4.0,Finished,1,0,0,202518
+2025,18,Singapore Grand Prix,marina_bay,BEA,Haas F1 Team,9,9,9,2.0,Finished,1,0,0,202518
+2025,18,Singapore Grand Prix,marina_bay,SAI,Williams,18,10,10,1.0,Lapped,1,0,0,202518
+2025,18,Singapore Grand Prix,marina_bay,HAD,RB F1 Team,8,11,11,0.0,Lapped,1,0,0,202518
+2025,18,Singapore Grand Prix,marina_bay,TSU,Red Bull,13,12,12,0.0,Lapped,1,0,0,202518
+2025,18,Singapore Grand Prix,marina_bay,STR,Aston Martin,15,13,13,0.0,Lapped,1,0,0,202518
+2025,18,Singapore Grand Prix,marina_bay,ALB,Williams,20,14,14,0.0,Lapped,1,0,0,202518
+2025,18,Singapore Grand Prix,marina_bay,LAW,RB F1 Team,12,15,15,0.0,Lapped,1,0,0,202518
+2025,18,Singapore Grand Prix,marina_bay,COL,Alpine F1 Team,16,16,16,0.0,Lapped,1,0,0,202518
+2025,18,Singapore Grand Prix,marina_bay,BOR,Sauber,14,17,17,0.0,Lapped,1,0,0,202518
+2025,18,Singapore Grand Prix,marina_bay,OCO,Haas F1 Team,17,18,18,0.0,Lapped,1,0,0,202518
+2025,18,Singapore Grand Prix,marina_bay,GAS,Alpine F1 Team,19,19,19,0.0,Lapped,1,0,0,202518
+2025,18,Singapore Grand Prix,marina_bay,HUL,Sauber,11,20,20,0.0,Lapped,1,0,0,202518
+2025,19,United States Grand Prix,americas,VER,Red Bull,1,1,1,25.0,Finished,1,1,1,202519
+2025,19,United States Grand Prix,americas,NOR,McLaren,2,2,2,18.0,Finished,1,0,0,202519
+2025,19,United States Grand Prix,americas,LEC,Ferrari,3,3,3,15.0,Finished,1,0,0,202519
+2025,19,United States Grand Prix,americas,HAM,Ferrari,5,4,4,12.0,Finished,1,0,0,202519
+2025,19,United States Grand Prix,americas,PIA,McLaren,6,5,5,10.0,Finished,1,0,0,202519
+2025,19,United States Grand Prix,americas,RUS,Mercedes,4,6,6,8.0,Finished,1,0,0,202519
+2025,19,United States Grand Prix,americas,TSU,Red Bull,13,7,7,6.0,Finished,1,0,0,202519
+2025,19,United States Grand Prix,americas,HUL,Sauber,11,8,8,4.0,Finished,1,0,0,202519
+2025,19,United States Grand Prix,americas,BEA,Haas F1 Team,8,9,9,2.0,Finished,1,0,0,202519
+2025,19,United States Grand Prix,americas,ALO,Aston Martin,10,10,10,1.0,Finished,1,0,0,202519
+2025,19,United States Grand Prix,americas,LAW,RB F1 Team,12,11,11,0.0,Finished,1,0,0,202519
+2025,19,United States Grand Prix,americas,STR,Aston Martin,19,12,12,0.0,Finished,1,0,0,202519
+2025,19,United States Grand Prix,americas,ANT,Mercedes,7,13,13,0.0,Finished,1,0,0,202519
+2025,19,United States Grand Prix,americas,ALB,Williams,18,14,14,0.0,Finished,1,0,0,202519
+2025,19,United States Grand Prix,americas,OCO,Haas F1 Team,17,15,15,0.0,Finished,1,0,0,202519
+2025,19,United States Grand Prix,americas,HAD,RB F1 Team,20,16,16,0.0,Finished,1,0,0,202519
+2025,19,United States Grand Prix,americas,COL,Alpine F1 Team,15,17,17,0.0,Lapped,1,0,0,202519
+2025,19,United States Grand Prix,americas,BOR,Sauber,16,18,18,0.0,Lapped,1,0,0,202519
+2025,19,United States Grand Prix,americas,GAS,Alpine F1 Team,14,19,19,0.0,Lapped,1,0,0,202519
+2025,19,United States Grand Prix,americas,SAI,Williams,9,20,R,0.0,Retired,0,0,0,202519
+2025,20,Mexico City Grand Prix,rodriguez,NOR,McLaren,1,1,1,25.0,Finished,1,1,1,202520
+2025,20,Mexico City Grand Prix,rodriguez,LEC,Ferrari,2,2,2,18.0,Finished,1,0,0,202520
+2025,20,Mexico City Grand Prix,rodriguez,VER,Red Bull,5,3,3,15.0,Finished,1,0,0,202520
+2025,20,Mexico City Grand Prix,rodriguez,BEA,Haas F1 Team,9,4,4,12.0,Finished,1,0,0,202520
+2025,20,Mexico City Grand Prix,rodriguez,PIA,McLaren,7,5,5,10.0,Finished,1,0,0,202520
+2025,20,Mexico City Grand Prix,rodriguez,ANT,Mercedes,6,6,6,8.0,Finished,1,0,0,202520
+2025,20,Mexico City Grand Prix,rodriguez,RUS,Mercedes,4,7,7,6.0,Finished,1,0,0,202520
+2025,20,Mexico City Grand Prix,rodriguez,HAM,Ferrari,3,8,8,4.0,Finished,1,0,0,202520
+2025,20,Mexico City Grand Prix,rodriguez,OCO,Haas F1 Team,11,9,9,2.0,Finished,1,0,0,202520
+2025,20,Mexico City Grand Prix,rodriguez,BOR,Sauber,16,10,10,1.0,Finished,1,0,0,202520
+2025,20,Mexico City Grand Prix,rodriguez,TSU,Red Bull,10,11,11,0.0,Finished,1,0,0,202520
+2025,20,Mexico City Grand Prix,rodriguez,ALB,Williams,17,12,12,0.0,Lapped,1,0,0,202520
+2025,20,Mexico City Grand Prix,rodriguez,HAD,RB F1 Team,8,13,13,0.0,Lapped,1,0,0,202520
+2025,20,Mexico City Grand Prix,rodriguez,STR,Aston Martin,19,14,14,0.0,Lapped,1,0,0,202520
+2025,20,Mexico City Grand Prix,rodriguez,GAS,Alpine F1 Team,18,15,15,0.0,Lapped,1,0,0,202520
+2025,20,Mexico City Grand Prix,rodriguez,COL,Alpine F1 Team,20,16,16,0.0,Lapped,1,0,0,202520
+2025,20,Mexico City Grand Prix,rodriguez,SAI,Williams,12,17,17,0.0,Retired,1,0,0,202520
+2025,20,Mexico City Grand Prix,rodriguez,ALO,Aston Martin,14,18,R,0.0,Retired,0,0,0,202520
+2025,20,Mexico City Grand Prix,rodriguez,HUL,Sauber,13,19,R,0.0,Retired,0,0,0,202520
+2025,20,Mexico City Grand Prix,rodriguez,LAW,RB F1 Team,15,20,R,0.0,Retired,0,0,0,202520
+2025,21,São Paulo Grand Prix,interlagos,NOR,McLaren,1,1,1,25.0,Finished,1,1,1,202521
+2025,21,São Paulo Grand Prix,interlagos,ANT,Mercedes,2,2,2,18.0,Finished,1,0,0,202521
+2025,21,São Paulo Grand Prix,interlagos,VER,Red Bull,19,3,3,15.0,Finished,1,0,0,202521
+2025,21,São Paulo Grand Prix,interlagos,RUS,Mercedes,6,4,4,12.0,Finished,1,0,0,202521
+2025,21,São Paulo Grand Prix,interlagos,PIA,McLaren,4,5,5,10.0,Finished,1,0,0,202521
+2025,21,São Paulo Grand Prix,interlagos,BEA,Haas F1 Team,8,6,6,8.0,Finished,1,0,0,202521
+2025,21,São Paulo Grand Prix,interlagos,LAW,RB F1 Team,7,7,7,6.0,Finished,1,0,0,202521
+2025,21,São Paulo Grand Prix,interlagos,HAD,RB F1 Team,5,8,8,4.0,Finished,1,0,0,202521
+2025,21,São Paulo Grand Prix,interlagos,HUL,Sauber,10,9,9,2.0,Finished,1,0,0,202521
+2025,21,São Paulo Grand Prix,interlagos,GAS,Alpine F1 Team,9,10,10,1.0,Finished,1,0,0,202521
+2025,21,São Paulo Grand Prix,interlagos,ALB,Williams,12,11,11,0.0,Finished,1,0,0,202521
+2025,21,São Paulo Grand Prix,interlagos,OCO,Haas F1 Team,20,12,12,0.0,Finished,1,0,0,202521
+2025,21,São Paulo Grand Prix,interlagos,SAI,Williams,15,13,13,0.0,Finished,1,0,0,202521
+2025,21,São Paulo Grand Prix,interlagos,ALO,Aston Martin,11,14,14,0.0,Finished,1,0,0,202521
+2025,21,São Paulo Grand Prix,interlagos,COL,Alpine F1 Team,16,15,15,0.0,Finished,1,0,0,202521
+2025,21,São Paulo Grand Prix,interlagos,STR,Aston Martin,14,16,16,0.0,Finished,1,0,0,202521
+2025,21,São Paulo Grand Prix,interlagos,TSU,Red Bull,17,17,17,0.0,Finished,1,0,0,202521
+2025,21,São Paulo Grand Prix,interlagos,HAM,Ferrari,13,18,R,0.0,Retired,0,0,0,202521
+2025,21,São Paulo Grand Prix,interlagos,LEC,Ferrari,3,19,R,0.0,Retired,0,0,0,202521
+2025,21,São Paulo Grand Prix,interlagos,BOR,Sauber,18,20,R,0.0,Retired,0,0,0,202521
+2025,22,Las Vegas Grand Prix,vegas,VER,Red Bull,2,1,1,25.0,Finished,1,1,0,202522
+2025,22,Las Vegas Grand Prix,vegas,RUS,Mercedes,4,2,2,18.0,Finished,1,0,0,202522
+2025,22,Las Vegas Grand Prix,vegas,ANT,Mercedes,17,3,3,15.0,Finished,1,0,0,202522
+2025,22,Las Vegas Grand Prix,vegas,LEC,Ferrari,9,4,4,12.0,Finished,1,0,0,202522
+2025,22,Las Vegas Grand Prix,vegas,SAI,Williams,3,5,5,10.0,Finished,1,0,0,202522
+2025,22,Las Vegas Grand Prix,vegas,HAD,RB F1 Team,8,6,6,8.0,Finished,1,0,0,202522
+2025,22,Las Vegas Grand Prix,vegas,HUL,Sauber,11,7,7,6.0,Finished,1,0,0,202522
+2025,22,Las Vegas Grand Prix,vegas,HAM,Ferrari,19,8,8,4.0,Finished,1,0,0,202522
+2025,22,Las Vegas Grand Prix,vegas,OCO,Haas F1 Team,13,9,9,2.0,Finished,1,0,0,202522
+2025,22,Las Vegas Grand Prix,vegas,BEA,Haas F1 Team,14,10,10,1.0,Finished,1,0,0,202522
+2025,22,Las Vegas Grand Prix,vegas,ALO,Aston Martin,7,11,11,0.0,Finished,1,0,0,202522
+2025,22,Las Vegas Grand Prix,vegas,TSU,Red Bull,20,12,12,0.0,Finished,1,0,0,202522
+2025,22,Las Vegas Grand Prix,vegas,GAS,Alpine F1 Team,10,13,13,0.0,Finished,1,0,0,202522
+2025,22,Las Vegas Grand Prix,vegas,LAW,RB F1 Team,6,14,14,0.0,Lapped,1,0,0,202522
+2025,22,Las Vegas Grand Prix,vegas,COL,Alpine F1 Team,15,15,15,0.0,Lapped,1,0,0,202522
+2025,22,Las Vegas Grand Prix,vegas,ALB,Williams,16,16,R,0.0,Retired,0,0,0,202522
+2025,22,Las Vegas Grand Prix,vegas,BOR,Sauber,18,17,R,0.0,Retired,0,0,0,202522
+2025,22,Las Vegas Grand Prix,vegas,STR,Aston Martin,12,18,R,0.0,Retired,0,0,0,202522
+2025,22,Las Vegas Grand Prix,vegas,NOR,McLaren,1,19,D,0.0,Disqualified,0,0,1,202522
+2025,22,Las Vegas Grand Prix,vegas,PIA,McLaren,5,20,D,0.0,Disqualified,0,0,0,202522
+2025,23,Qatar Grand Prix,losail,VER,Red Bull,3,1,1,25.0,Finished,1,1,0,202523
+2025,23,Qatar Grand Prix,losail,PIA,McLaren,1,2,2,18.0,Finished,1,0,1,202523
+2025,23,Qatar Grand Prix,losail,SAI,Williams,7,3,3,15.0,Finished,1,0,0,202523
+2025,23,Qatar Grand Prix,losail,NOR,McLaren,2,4,4,12.0,Finished,1,0,0,202523
+2025,23,Qatar Grand Prix,losail,ANT,Mercedes,5,5,5,10.0,Finished,1,0,0,202523
+2025,23,Qatar Grand Prix,losail,RUS,Mercedes,4,6,6,8.0,Finished,1,0,0,202523
+2025,23,Qatar Grand Prix,losail,ALO,Aston Martin,8,7,7,6.0,Finished,1,0,0,202523
+2025,23,Qatar Grand Prix,losail,LEC,Ferrari,10,8,8,4.0,Finished,1,0,0,202523
+2025,23,Qatar Grand Prix,losail,LAW,RB F1 Team,12,9,9,2.0,Finished,1,0,0,202523
+2025,23,Qatar Grand Prix,losail,TSU,Red Bull,15,10,10,1.0,Finished,1,0,0,202523
+2025,23,Qatar Grand Prix,losail,ALB,Williams,14,11,11,0.0,Finished,1,0,0,202523
+2025,23,Qatar Grand Prix,losail,HAM,Ferrari,17,12,12,0.0,Finished,1,0,0,202523
+2025,23,Qatar Grand Prix,losail,BOR,Sauber,19,13,13,0.0,Finished,1,0,0,202523
+2025,23,Qatar Grand Prix,losail,COL,Alpine F1 Team,20,14,14,0.0,Lapped,1,0,0,202523
+2025,23,Qatar Grand Prix,losail,OCO,Haas F1 Team,16,15,15,0.0,Lapped,1,0,0,202523
+2025,23,Qatar Grand Prix,losail,GAS,Alpine F1 Team,9,16,16,0.0,Lapped,1,0,0,202523
+2025,23,Qatar Grand Prix,losail,STR,Aston Martin,18,17,17,0.0,Retired,1,0,0,202523
+2025,23,Qatar Grand Prix,losail,HAD,RB F1 Team,6,18,18,0.0,Retired,1,0,0,202523
+2025,23,Qatar Grand Prix,losail,BEA,Haas F1 Team,13,19,R,0.0,Retired,0,0,0,202523
+2025,23,Qatar Grand Prix,losail,HUL,Sauber,11,20,R,0.0,Retired,0,0,0,202523
+2025,24,Abu Dhabi Grand Prix,yas_marina,VER,Red Bull,1,1,1,25.0,Finished,1,1,1,202524
+2025,24,Abu Dhabi Grand Prix,yas_marina,PIA,McLaren,3,2,2,18.0,Finished,1,0,0,202524
+2025,24,Abu Dhabi Grand Prix,yas_marina,NOR,McLaren,2,3,3,15.0,Finished,1,0,0,202524
+2025,24,Abu Dhabi Grand Prix,yas_marina,LEC,Ferrari,5,4,4,12.0,Finished,1,0,0,202524
+2025,24,Abu Dhabi Grand Prix,yas_marina,RUS,Mercedes,4,5,5,10.0,Finished,1,0,0,202524
+2025,24,Abu Dhabi Grand Prix,yas_marina,ALO,Aston Martin,6,6,6,8.0,Finished,1,0,0,202524
+2025,24,Abu Dhabi Grand Prix,yas_marina,OCO,Haas F1 Team,8,7,7,6.0,Finished,1,0,0,202524
+2025,24,Abu Dhabi Grand Prix,yas_marina,HAM,Ferrari,16,8,8,4.0,Finished,1,0,0,202524
+2025,24,Abu Dhabi Grand Prix,yas_marina,HUL,Sauber,18,9,9,2.0,Finished,1,0,0,202524
+2025,24,Abu Dhabi Grand Prix,yas_marina,STR,Aston Martin,15,10,10,1.0,Finished,1,0,0,202524
+2025,24,Abu Dhabi Grand Prix,yas_marina,BOR,Sauber,7,11,11,0.0,Finished,1,0,0,202524
+2025,24,Abu Dhabi Grand Prix,yas_marina,BEA,Haas F1 Team,11,12,12,0.0,Finished,1,0,0,202524
+2025,24,Abu Dhabi Grand Prix,yas_marina,SAI,Williams,12,13,13,0.0,Finished,1,0,0,202524
+2025,24,Abu Dhabi Grand Prix,yas_marina,TSU,Red Bull,10,14,14,0.0,Finished,1,0,0,202524
+2025,24,Abu Dhabi Grand Prix,yas_marina,ANT,Mercedes,14,15,15,0.0,Finished,1,0,0,202524
+2025,24,Abu Dhabi Grand Prix,yas_marina,ALB,Williams,17,16,16,0.0,Finished,1,0,0,202524
+2025,24,Abu Dhabi Grand Prix,yas_marina,HAD,RB F1 Team,9,17,17,0.0,Lapped,1,0,0,202524
+2025,24,Abu Dhabi Grand Prix,yas_marina,LAW,RB F1 Team,13,18,18,0.0,Lapped,1,0,0,202524
+2025,24,Abu Dhabi Grand Prix,yas_marina,GAS,Alpine F1 Team,19,19,19,0.0,Lapped,1,0,0,202524
+2025,24,Abu Dhabi Grand Prix,yas_marina,COL,Alpine F1 Team,20,20,20,0.0,Lapped,1,0,0,202524
+2026,1,Australian Grand Prix,albert_park,RUS,Mercedes,1,1,1,25.0,Finished,1,1,1,202601
+2026,1,Australian Grand Prix,albert_park,ANT,Mercedes,2,2,2,18.0,Finished,1,0,0,202601
+2026,1,Australian Grand Prix,albert_park,LEC,Ferrari,4,3,3,15.0,Finished,1,0,0,202601
+2026,1,Australian Grand Prix,albert_park,HAM,Ferrari,7,4,4,12.0,Finished,1,0,0,202601
+2026,1,Australian Grand Prix,albert_park,NOR,McLaren,6,5,5,10.0,Finished,1,0,0,202601
+2026,1,Australian Grand Prix,albert_park,VER,Red Bull,20,6,6,8.0,Finished,1,0,0,202601
+2026,1,Australian Grand Prix,albert_park,BEA,Haas F1 Team,12,7,7,6.0,Lapped,1,0,0,202601
+2026,1,Australian Grand Prix,albert_park,LIN,RB F1 Team,9,8,8,4.0,Lapped,1,0,0,202601
+2026,1,Australian Grand Prix,albert_park,BOR,Audi,10,9,9,2.0,Lapped,1,0,0,202601
+2026,1,Australian Grand Prix,albert_park,GAS,Alpine F1 Team,14,10,10,1.0,Lapped,1,0,0,202601
+2026,1,Australian Grand Prix,albert_park,OCO,Haas F1 Team,13,11,11,0.0,Lapped,1,0,0,202601
+2026,1,Australian Grand Prix,albert_park,ALB,Williams,15,12,12,0.0,Lapped,1,0,0,202601
+2026,1,Australian Grand Prix,albert_park,LAW,RB F1 Team,8,13,13,0.0,Lapped,1,0,0,202601
+2026,1,Australian Grand Prix,albert_park,COL,Alpine F1 Team,16,14,14,0.0,Lapped,1,0,0,202601
+2026,1,Australian Grand Prix,albert_park,SAI,Williams,21,15,15,0.0,Lapped,1,0,0,202601
+2026,1,Australian Grand Prix,albert_park,PER,Cadillac F1 Team,18,16,16,0.0,Lapped,1,0,0,202601
+2026,1,Australian Grand Prix,albert_park,STR,Aston Martin,22,17,R,0.0,Lapped,0,0,0,202601
+2026,1,Australian Grand Prix,albert_park,ALO,Aston Martin,17,18,R,0.0,Retired,0,0,0,202601
+2026,1,Australian Grand Prix,albert_park,BOT,Cadillac F1 Team,19,19,R,0.0,Retired,0,0,0,202601
+2026,1,Australian Grand Prix,albert_park,HAD,Red Bull,3,20,R,0.0,Retired,0,0,0,202601
+2026,1,Australian Grand Prix,albert_park,PIA,McLaren,5,21,W,0.0,Did not start,0,0,0,202601
+2026,1,Australian Grand Prix,albert_park,HUL,Audi,11,22,W,0.0,Did not start,0,0,0,202601
+2026,2,Chinese Grand Prix,shanghai,ANT,Mercedes,1,1,1,25.0,Finished,1,1,1,202602
+2026,2,Chinese Grand Prix,shanghai,RUS,Mercedes,2,2,2,18.0,Finished,1,0,0,202602
+2026,2,Chinese Grand Prix,shanghai,HAM,Ferrari,3,3,3,15.0,Finished,1,0,0,202602
+2026,2,Chinese Grand Prix,shanghai,LEC,Ferrari,4,4,4,12.0,Finished,1,0,0,202602
+2026,2,Chinese Grand Prix,shanghai,BEA,Haas F1 Team,10,5,5,10.0,Finished,1,0,0,202602
+2026,2,Chinese Grand Prix,shanghai,GAS,Alpine F1 Team,7,6,6,8.0,Finished,1,0,0,202602
+2026,2,Chinese Grand Prix,shanghai,LAW,RB F1 Team,14,7,7,6.0,Finished,1,0,0,202602
+2026,2,Chinese Grand Prix,shanghai,HAD,Red Bull,9,8,8,4.0,Finished,1,0,0,202602
+2026,2,Chinese Grand Prix,shanghai,SAI,Williams,17,9,9,2.0,Lapped,1,0,0,202602
+2026,2,Chinese Grand Prix,shanghai,COL,Alpine F1 Team,12,10,10,1.0,Lapped,1,0,0,202602
+2026,2,Chinese Grand Prix,shanghai,HUL,Audi,11,11,11,0.0,Lapped,1,0,0,202602
+2026,2,Chinese Grand Prix,shanghai,LIN,RB F1 Team,15,12,12,0.0,Lapped,1,0,0,202602
+2026,2,Chinese Grand Prix,shanghai,BOT,Cadillac F1 Team,19,13,13,0.0,Lapped,1,0,0,202602
+2026,2,Chinese Grand Prix,shanghai,OCO,Haas F1 Team,13,14,14,0.0,Lapped,1,0,0,202602
+2026,2,Chinese Grand Prix,shanghai,PER,Cadillac F1 Team,21,15,15,0.0,Lapped,1,0,0,202602
+2026,2,Chinese Grand Prix,shanghai,VER,Red Bull,8,16,R,0.0,Retired,0,0,0,202602
+2026,2,Chinese Grand Prix,shanghai,ALO,Aston Martin,18,17,R,0.0,Retired,0,0,0,202602
+2026,2,Chinese Grand Prix,shanghai,STR,Aston Martin,20,18,R,0.0,Retired,0,0,0,202602
+2026,2,Chinese Grand Prix,shanghai,PIA,McLaren,5,19,W,0.0,Did not start,0,0,0,202602
+2026,2,Chinese Grand Prix,shanghai,NOR,McLaren,6,20,W,0.0,Did not start,0,0,0,202602
+2026,2,Chinese Grand Prix,shanghai,BOR,Audi,16,21,W,0.0,Did not start,0,0,0,202602
+2026,2,Chinese Grand Prix,shanghai,ALB,Williams,22,22,W,0.0,Did not start,0,0,0,202602
+2026,3,Japanese Grand Prix,suzuka,ANT,Mercedes,1,1,1,25.0,Finished,1,1,1,202603
+2026,3,Japanese Grand Prix,suzuka,PIA,McLaren,3,2,2,18.0,Finished,1,0,0,202603
+2026,3,Japanese Grand Prix,suzuka,LEC,Ferrari,4,3,3,15.0,Finished,1,0,0,202603
+2026,3,Japanese Grand Prix,suzuka,RUS,Mercedes,2,4,4,12.0,Finished,1,0,0,202603
+2026,3,Japanese Grand Prix,suzuka,NOR,McLaren,5,5,5,10.0,Finished,1,0,0,202603
+2026,3,Japanese Grand Prix,suzuka,HAM,Ferrari,6,6,6,8.0,Finished,1,0,0,202603
+2026,3,Japanese Grand Prix,suzuka,GAS,Alpine F1 Team,7,7,7,6.0,Finished,1,0,0,202603
+2026,3,Japanese Grand Prix,suzuka,VER,Red Bull,11,8,8,4.0,Finished,1,0,0,202603
+2026,3,Japanese Grand Prix,suzuka,LAW,RB F1 Team,14,9,9,2.0,Finished,1,0,0,202603
+2026,3,Japanese Grand Prix,suzuka,OCO,Haas F1 Team,12,10,10,1.0,Finished,1,0,0,202603
+2026,3,Japanese Grand Prix,suzuka,HUL,Audi,13,11,11,0.0,Finished,1,0,0,202603
+2026,3,Japanese Grand Prix,suzuka,HAD,Red Bull,8,12,12,0.0,Finished,1,0,0,202603
+2026,3,Japanese Grand Prix,suzuka,BOR,Audi,9,13,13,0.0,Finished,1,0,0,202603
+2026,3,Japanese Grand Prix,suzuka,LIN,RB F1 Team,10,14,14,0.0,Finished,1,0,0,202603
+2026,3,Japanese Grand Prix,suzuka,SAI,Williams,16,15,15,0.0,Finished,1,0,0,202603
+2026,3,Japanese Grand Prix,suzuka,COL,Alpine F1 Team,15,16,16,0.0,Finished,1,0,0,202603
+2026,3,Japanese Grand Prix,suzuka,PER,Cadillac F1 Team,19,17,17,0.0,Finished,1,0,0,202603
+2026,3,Japanese Grand Prix,suzuka,ALO,Aston Martin,21,18,18,0.0,Lapped,1,0,0,202603
+2026,3,Japanese Grand Prix,suzuka,BOT,Cadillac F1 Team,20,19,19,0.0,Lapped,1,0,0,202603
+2026,3,Japanese Grand Prix,suzuka,ALB,Williams,17,20,20,0.0,Lapped,1,0,0,202603
+2026,3,Japanese Grand Prix,suzuka,STR,Aston Martin,22,21,R,0.0,Retired,0,0,0,202603
+2026,3,Japanese Grand Prix,suzuka,BEA,Haas F1 Team,18,22,R,0.0,Retired,0,0,0,202603
+2026,4,Miami Grand Prix,miami,ANT,Mercedes,1,1,1,25.0,Finished,1,1,1,202604
+2026,4,Miami Grand Prix,miami,NOR,McLaren,4,2,2,18.0,Finished,1,0,0,202604
+2026,4,Miami Grand Prix,miami,PIA,McLaren,7,3,3,15.0,Finished,1,0,0,202604
+2026,4,Miami Grand Prix,miami,RUS,Mercedes,5,4,4,12.0,Finished,1,0,0,202604
+2026,4,Miami Grand Prix,miami,VER,Red Bull,2,5,5,10.0,Finished,1,0,0,202604
+2026,4,Miami Grand Prix,miami,HAM,Ferrari,6,6,6,8.0,Finished,1,0,0,202604
+2026,4,Miami Grand Prix,miami,COL,Alpine F1 Team,8,7,7,6.0,Finished,1,0,0,202604
+2026,4,Miami Grand Prix,miami,LEC,Ferrari,3,8,8,4.0,Finished,1,0,0,202604
+2026,4,Miami Grand Prix,miami,SAI,Williams,13,9,9,2.0,Finished,1,0,0,202604
+2026,4,Miami Grand Prix,miami,ALB,Williams,15,10,10,1.0,Finished,1,0,0,202604
+2026,4,Miami Grand Prix,miami,BEA,Haas F1 Team,12,11,11,0.0,Lapped,1,0,0,202604
+2026,4,Miami Grand Prix,miami,BOR,Audi,21,12,12,0.0,Lapped,1,0,0,202604
+2026,4,Miami Grand Prix,miami,OCO,Haas F1 Team,14,13,13,0.0,Lapped,1,0,0,202604
+2026,4,Miami Grand Prix,miami,LIN,RB F1 Team,16,14,14,0.0,Lapped,1,0,0,202604
+2026,4,Miami Grand Prix,miami,ALO,Aston Martin,17,15,15,0.0,Lapped,1,0,0,202604
+2026,4,Miami Grand Prix,miami,PER,Cadillac F1 Team,20,16,16,0.0,Lapped,1,0,0,202604
+2026,4,Miami Grand Prix,miami,STR,Aston Martin,18,17,17,0.0,Lapped,1,0,0,202604
+2026,4,Miami Grand Prix,miami,BOT,Cadillac F1 Team,19,18,18,0.0,Lapped,1,0,0,202604
+2026,4,Miami Grand Prix,miami,HUL,Audi,10,19,R,0.0,Retired,0,0,0,202604
+2026,4,Miami Grand Prix,miami,LAW,RB F1 Team,11,20,R,0.0,Retired,0,0,0,202604
+2026,4,Miami Grand Prix,miami,GAS,Alpine F1 Team,9,21,R,0.0,Retired,0,0,0,202604
+2026,4,Miami Grand Prix,miami,HAD,Red Bull,22,22,R,0.0,Retired,0,0,0,202604
+2026,5,Canadian Grand Prix,villeneuve,ANT,Mercedes,2,1,1,25.0,Finished,1,1,0,202605
+2026,5,Canadian Grand Prix,villeneuve,HAM,Ferrari,5,2,2,18.0,Finished,1,0,0,202605
+2026,5,Canadian Grand Prix,villeneuve,VER,Red Bull,6,3,3,15.0,Finished,1,0,0,202605
+2026,5,Canadian Grand Prix,villeneuve,LEC,Ferrari,8,4,4,12.0,Finished,1,0,0,202605
+2026,5,Canadian Grand Prix,villeneuve,HAD,Red Bull,7,5,5,10.0,Lapped,1,0,0,202605
+2026,5,Canadian Grand Prix,villeneuve,COL,Alpine F1 Team,10,6,6,8.0,Lapped,1,0,0,202605
+2026,5,Canadian Grand Prix,villeneuve,LAW,RB F1 Team,12,7,7,6.0,Lapped,1,0,0,202605
+2026,5,Canadian Grand Prix,villeneuve,GAS,Alpine F1 Team,14,8,8,4.0,Lapped,1,0,0,202605
+2026,5,Canadian Grand Prix,villeneuve,SAI,Williams,15,9,9,2.0,Lapped,1,0,0,202605
+2026,5,Canadian Grand Prix,villeneuve,BEA,Haas F1 Team,16,10,10,1.0,Lapped,1,0,0,202605
+2026,5,Canadian Grand Prix,villeneuve,PIA,McLaren,4,11,11,0.0,Lapped,1,0,0,202605
+2026,5,Canadian Grand Prix,villeneuve,HUL,Audi,11,12,12,0.0,Lapped,1,0,0,202605
+2026,5,Canadian Grand Prix,villeneuve,BOR,Audi,13,13,13,0.0,Lapped,1,0,0,202605
+2026,5,Canadian Grand Prix,villeneuve,OCO,Haas F1 Team,17,14,14,0.0,Lapped,1,0,0,202605
+2026,5,Canadian Grand Prix,villeneuve,STR,Aston Martin,22,15,15,0.0,Lapped,1,0,0,202605
+2026,5,Canadian Grand Prix,villeneuve,BOT,Cadillac F1 Team,21,16,16,0.0,Lapped,1,0,0,202605
+2026,5,Canadian Grand Prix,villeneuve,PER,Cadillac F1 Team,20,17,R,0.0,Retired,0,0,0,202605
+2026,5,Canadian Grand Prix,villeneuve,NOR,McLaren,3,18,R,0.0,Retired,0,0,0,202605
+2026,5,Canadian Grand Prix,villeneuve,RUS,Mercedes,1,19,R,0.0,Retired,0,0,1,202605
+2026,5,Canadian Grand Prix,villeneuve,ALO,Aston Martin,19,20,R,0.0,Retired,0,0,0,202605
+2026,5,Canadian Grand Prix,villeneuve,ALB,Williams,18,21,R,0.0,Retired,0,0,0,202605
+2026,5,Canadian Grand Prix,villeneuve,LIN,RB F1 Team,9,22,W,0.0,Did not start,0,0,0,202605
+2026,6,Monaco Grand Prix,monaco,ANT,Mercedes,1,1,1,25.0,Finished,1,1,1,202606
+2026,6,Monaco Grand Prix,monaco,HAM,Ferrari,3,2,2,18.0,Finished,1,0,0,202606
+2026,6,Monaco Grand Prix,monaco,HAD,Red Bull,5,3,3,15.0,Finished,1,0,0,202606
+2026,6,Monaco Grand Prix,monaco,PIA,McLaren,7,4,4,12.0,Finished,1,0,0,202606
+2026,6,Monaco Grand Prix,monaco,LAW,RB F1 Team,10,5,5,10.0,Finished,1,0,0,202606
+2026,6,Monaco Grand Prix,monaco,LIN,RB F1 Team,15,6,6,8.0,Finished,1,0,0,202606
+2026,6,Monaco Grand Prix,monaco,GAS,Alpine F1 Team,9,7,7,6.0,Finished,1,0,0,202606
+2026,6,Monaco Grand Prix,monaco,ALB,Williams,11,8,8,4.0,Finished,1,0,0,202606
+2026,6,Monaco Grand Prix,monaco,OCO,Haas F1 Team,17,9,9,2.0,Finished,1,0,0,202606
+2026,6,Monaco Grand Prix,monaco,ALO,Aston Martin,21,10,10,1.0,Finished,1,0,0,202606
+2026,6,Monaco Grand Prix,monaco,BOR,Audi,16,11,11,0.0,Finished,1,0,0,202606
+2026,6,Monaco Grand Prix,monaco,RUS,Mercedes,6,12,12,0.0,Finished,1,0,0,202606
+2026,6,Monaco Grand Prix,monaco,HUL,Audi,13,13,13,0.0,Finished,1,0,0,202606
+2026,6,Monaco Grand Prix,monaco,COL,Alpine F1 Team,14,14,14,0.0,Finished,1,0,0,202606
+2026,6,Monaco Grand Prix,monaco,PER,Cadillac F1 Team,18,15,15,0.0,Finished,1,0,0,202606
+2026,6,Monaco Grand Prix,monaco,SAI,Williams,12,16,16,0.0,Retired,1,0,0,202606
+2026,6,Monaco Grand Prix,monaco,LEC,Ferrari,4,17,R,0.0,Retired,0,0,0,202606
+2026,6,Monaco Grand Prix,monaco,STR,Aston Martin,22,18,R,0.0,Retired,0,0,0,202606
+2026,6,Monaco Grand Prix,monaco,NOR,McLaren,8,19,R,0.0,Retired,0,0,0,202606
+2026,6,Monaco Grand Prix,monaco,BEA,Haas F1 Team,19,20,R,0.0,Retired,0,0,0,202606
+2026,6,Monaco Grand Prix,monaco,BOT,Cadillac F1 Team,20,21,R,0.0,Retired,0,0,0,202606
+2026,6,Monaco Grand Prix,monaco,VER,Red Bull,2,22,R,0.0,Retired,0,0,0,202606
+2026,7,Barcelona Grand Prix,catalunya,HAM,Ferrari,2,1,1,25.0,Finished,1,1,0,202607
+2026,7,Barcelona Grand Prix,catalunya,RUS,Mercedes,1,2,2,18.0,Finished,1,0,1,202607
+2026,7,Barcelona Grand Prix,catalunya,NOR,McLaren,4,3,3,15.0,Finished,1,0,0,202607
+2026,7,Barcelona Grand Prix,catalunya,VER,Red Bull,5,4,4,12.0,Finished,1,0,0,202607
+2026,7,Barcelona Grand Prix,catalunya,PIA,McLaren,7,5,5,10.0,Finished,1,0,0,202607
+2026,7,Barcelona Grand Prix,catalunya,HAD,Red Bull,6,6,6,8.0,Lapped,1,0,0,202607
+2026,7,Barcelona Grand Prix,catalunya,GAS,Alpine F1 Team,14,7,7,6.0,Lapped,1,0,0,202607
+2026,7,Barcelona Grand Prix,catalunya,LAW,RB F1 Team,8,8,8,4.0,Lapped,1,0,0,202607
+2026,7,Barcelona Grand Prix,catalunya,LIN,RB F1 Team,11,9,9,2.0,Lapped,1,0,0,202607
+2026,7,Barcelona Grand Prix,catalunya,COL,Alpine F1 Team,13,10,10,1.0,Lapped,1,0,0,202607
+2026,7,Barcelona Grand Prix,catalunya,BOR,Audi,12,11,11,0.0,Lapped,1,0,0,202607
+2026,7,Barcelona Grand Prix,catalunya,SAI,Williams,16,12,12,0.0,Lapped,1,0,0,202607
+2026,7,Barcelona Grand Prix,catalunya,OCO,Haas F1 Team,17,13,13,0.0,Lapped,1,0,0,202607
+2026,7,Barcelona Grand Prix,catalunya,PER,Cadillac F1 Team,19,14,14,0.0,Lapped,1,0,0,202607
+2026,7,Barcelona Grand Prix,catalunya,LEC,Ferrari,10,15,15,0.0,Retired,1,0,0,202607
+2026,7,Barcelona Grand Prix,catalunya,ANT,Mercedes,3,16,16,0.0,Retired,1,0,0,202607
+2026,7,Barcelona Grand Prix,catalunya,BEA,Haas F1 Team,15,17,17,0.0,Retired,1,0,0,202607
+2026,7,Barcelona Grand Prix,catalunya,ALB,Williams,18,18,R,0.0,Lapped,0,0,0,202607
+2026,7,Barcelona Grand Prix,catalunya,ALO,Aston Martin,22,19,R,0.0,Retired,0,0,0,202607
+2026,7,Barcelona Grand Prix,catalunya,HUL,Audi,9,20,R,0.0,Retired,0,0,0,202607
+2026,7,Barcelona Grand Prix,catalunya,BOT,Cadillac F1 Team,20,21,R,0.0,Retired,0,0,0,202607
+2026,7,Barcelona Grand Prix,catalunya,STR,Aston Martin,21,22,R,0.0,Retired,0,0,0,202607
+2026,8,Austrian Grand Prix,red_bull_ring,RUS,Mercedes,1,1,1,25.0,Finished,1,1,1,202608
+2026,8,Austrian Grand Prix,red_bull_ring,VER,Red Bull,5,2,2,18.0,Finished,1,0,0,202608
+2026,8,Austrian Grand Prix,red_bull_ring,ANT,Mercedes,4,3,3,15.0,Finished,1,0,0,202608
+2026,8,Austrian Grand Prix,red_bull_ring,PIA,McLaren,7,4,4,12.0,Finished,1,0,0,202608
+2026,8,Austrian Grand Prix,red_bull_ring,HAM,Ferrari,3,5,5,10.0,Finished,1,0,0,202608
+2026,8,Austrian Grand Prix,red_bull_ring,HAD,Red Bull,8,6,6,8.0,Finished,1,0,0,202608
+2026,8,Austrian Grand Prix,red_bull_ring,NOR,McLaren,6,7,7,6.0,Finished,1,0,0,202608
+2026,8,Austrian Grand Prix,red_bull_ring,LEC,Ferrari,2,8,8,4.0,Finished,1,0,0,202608
+2026,8,Austrian Grand Prix,red_bull_ring,LAW,RB F1 Team,9,9,9,2.0,Lapped,1,0,0,202608
+2026,8,Austrian Grand Prix,red_bull_ring,LIN,RB F1 Team,10,10,10,1.0,Lapped,1,0,0,202608
+2026,8,Austrian Grand Prix,red_bull_ring,BOR,Audi,12,11,11,0.0,Lapped,1,0,0,202608
+2026,8,Austrian Grand Prix,red_bull_ring,HUL,Audi,14,12,12,0.0,Lapped,1,0,0,202608
+2026,8,Austrian Grand Prix,red_bull_ring,GAS,Alpine F1 Team,11,13,13,0.0,Lapped,1,0,0,202608
+2026,8,Austrian Grand Prix,red_bull_ring,BEA,Haas F1 Team,13,14,14,0.0,Lapped,1,0,0,202608
+2026,8,Austrian Grand Prix,red_bull_ring,COL,Alpine F1 Team,16,15,15,0.0,Lapped,1,0,0,202608
+2026,8,Austrian Grand Prix,red_bull_ring,OCO,Haas F1 Team,15,16,16,0.0,Lapped,1,0,0,202608
+2026,8,Austrian Grand Prix,red_bull_ring,ALB,Williams,18,17,17,0.0,Lapped,1,0,0,202608
+2026,8,Austrian Grand Prix,red_bull_ring,ALO,Aston Martin,21,18,18,0.0,Lapped,1,0,0,202608
+2026,8,Austrian Grand Prix,red_bull_ring,STR,Aston Martin,22,19,R,0.0,Retired,0,0,0,202608
+2026,8,Austrian Grand Prix,red_bull_ring,SAI,Williams,17,20,R,0.0,Retired,0,0,0,202608
+2026,8,Austrian Grand Prix,red_bull_ring,PER,Cadillac F1 Team,19,21,R,0.0,Retired,0,0,0,202608
+2026,8,Austrian Grand Prix,red_bull_ring,BOT,Cadillac F1 Team,20,22,R,0.0,Retired,0,0,0,202608
+2026,9,British Grand Prix,silverstone,LEC,Ferrari,2,1,1,25.0,Finished,1,1,0,202609
+2026,9,British Grand Prix,silverstone,RUS,Mercedes,4,2,2,18.0,Finished,1,0,0,202609
+2026,9,British Grand Prix,silverstone,HAM,Ferrari,3,3,3,15.0,Finished,1,0,0,202609
+2026,9,British Grand Prix,silverstone,NOR,McLaren,6,4,4,12.0,Finished,1,0,0,202609
+2026,9,British Grand Prix,silverstone,HAD,Red Bull,5,5,5,10.0,Finished,1,0,0,202609
+2026,9,British Grand Prix,silverstone,LAW,RB F1 Team,10,6,6,8.0,Finished,1,0,0,202609
+2026,9,British Grand Prix,silverstone,LIN,RB F1 Team,9,7,7,6.0,Finished,1,0,0,202609
+2026,9,British Grand Prix,silverstone,BOR,Audi,11,8,8,4.0,Finished,1,0,0,202609
+2026,9,British Grand Prix,silverstone,COL,Alpine F1 Team,19,9,9,2.0,Finished,1,0,0,202609
+2026,9,British Grand Prix,silverstone,GAS,Alpine F1 Team,15,10,10,1.0,Finished,1,0,0,202609
+2026,9,British Grand Prix,silverstone,PIA,McLaren,8,11,11,0.0,Finished,1,0,0,202609
+2026,9,British Grand Prix,silverstone,BEA,Haas F1 Team,13,12,12,0.0,Finished,1,0,0,202609
+2026,9,British Grand Prix,silverstone,OCO,Haas F1 Team,17,13,13,0.0,Finished,1,0,0,202609
+2026,9,British Grand Prix,silverstone,PER,Cadillac F1 Team,20,14,14,0.0,Finished,1,0,0,202609
+2026,9,British Grand Prix,silverstone,ANT,Mercedes,1,15,15,0.0,Finished,1,0,1,202609
+2026,9,British Grand Prix,silverstone,BOT,Cadillac F1 Team,18,16,16,0.0,Finished,1,0,0,202609
+2026,9,British Grand Prix,silverstone,SAI,Williams,14,17,17,0.0,Lapped,1,0,0,202609
+2026,9,British Grand Prix,silverstone,ALO,Aston Martin,21,18,18,0.0,Lapped,1,0,0,202609
+2026,9,British Grand Prix,silverstone,STR,Aston Martin,22,19,19,0.0,Lapped,1,0,0,202609
+2026,9,British Grand Prix,silverstone,VER,Red Bull,7,20,20,0.0,Retired,1,0,0,202609
+2026,9,British Grand Prix,silverstone,ALB,Williams,16,21,R,0.0,Retired,0,0,0,202609
+2026,9,British Grand Prix,silverstone,HUL,Audi,12,22,R,0.0,Retired,0,0,0,202609
+2026,10,Belgian Grand Prix,spa,ANT,Mercedes,1,1,1,25.0,Finished,1,1,1,202610
+2026,10,Belgian Grand Prix,spa,LEC,Ferrari,4,2,2,18.0,Finished,1,0,0,202610
+2026,10,Belgian Grand Prix,spa,VER,Red Bull,2,3,3,15.0,Finished,1,0,0,202610
+2026,10,Belgian Grand Prix,spa,HAM,Ferrari,5,4,4,12.0,Finished,1,0,0,202610
+2026,10,Belgian Grand Prix,spa,PIA,McLaren,6,5,5,10.0,Finished,1,0,0,202610
+2026,10,Belgian Grand Prix,spa,HAD,Red Bull,21,6,6,8.0,Finished,1,0,0,202610
+2026,10,Belgian Grand Prix,spa,NOR,McLaren,13,7,7,6.0,Finished,1,0,0,202610
+2026,10,Belgian Grand Prix,spa,BOR,Audi,8,8,8,4.0,Finished,1,0,0,202610
+2026,10,Belgian Grand Prix,spa,LIN,RB F1 Team,7,9,9,2.0,Finished,1,0,0,202610
+2026,10,Belgian Grand Prix,spa,COL,Alpine F1 Team,11,10,10,1.0,Finished,1,0,0,202610
+2026,10,Belgian Grand Prix,spa,GAS,Alpine F1 Team,10,11,11,0.0,Finished,1,0,0,202610
+2026,10,Belgian Grand Prix,spa,LAW,RB F1 Team,9,12,12,0.0,Finished,1,0,0,202610
+2026,10,Belgian Grand Prix,spa,HUL,Audi,12,13,13,0.0,Finished,1,0,0,202610
+2026,10,Belgian Grand Prix,spa,BEA,Haas F1 Team,14,14,14,0.0,Finished,1,0,0,202610
+2026,10,Belgian Grand Prix,spa,ALB,Williams,15,15,15,0.0,Finished,1,0,0,202610
+2026,10,Belgian Grand Prix,spa,SAI,Williams,19,16,16,0.0,Finished,1,0,0,202610
+2026,10,Belgian Grand Prix,spa,OCO,Haas F1 Team,16,17,17,0.0,Finished,1,0,0,202610
+2026,10,Belgian Grand Prix,spa,BOT,Cadillac F1 Team,17,18,18,0.0,Lapped,1,0,0,202610
+2026,10,Belgian Grand Prix,spa,ALO,Aston Martin,22,19,19,0.0,Lapped,1,0,0,202610
+2026,10,Belgian Grand Prix,spa,STR,Aston Martin,20,20,R,0.0,Retired,0,0,0,202610
+2026,10,Belgian Grand Prix,spa,PER,Cadillac F1 Team,18,21,R,0.0,Retired,0,0,0,202610
+2026,10,Belgian Grand Prix,spa,RUS,Mercedes,3,22,R,0.0,Retired,0,0,0,202610
+2026,11,Hungarian Grand Prix,hungaroring,NOR,McLaren,1,1,1,25.0,Finished,1,1,1,202611
+2026,11,Hungarian Grand Prix,hungaroring,VER,Red Bull,4,2,2,18.0,Finished,1,0,0,202611
+2026,11,Hungarian Grand Prix,hungaroring,ANT,Mercedes,7,3,3,15.0,Finished,1,0,0,202611
+2026,11,Hungarian Grand Prix,hungaroring,LEC,Ferrari,2,4,4,12.0,Finished,1,0,0,202611
+2026,11,Hungarian Grand Prix,hungaroring,HAM,Ferrari,5,5,5,10.0,Finished,1,0,0,202611
+2026,11,Hungarian Grand Prix,hungaroring,HAD,Red Bull,8,6,6,8.0,Finished,1,0,0,202611
+2026,11,Hungarian Grand Prix,hungaroring,RUS,Mercedes,6,7,7,6.0,Finished,1,0,0,202611
+2026,11,Hungarian Grand Prix,hungaroring,LAW,RB F1 Team,11,8,8,4.0,Lapped,1,0,0,202611
+2026,11,Hungarian Grand Prix,hungaroring,HUL,Audi,10,9,9,2.0,Lapped,1,0,0,202611
+2026,11,Hungarian Grand Prix,hungaroring,LIN,RB F1 Team,9,10,10,1.0,Lapped,1,0,0,202611
+2026,11,Hungarian Grand Prix,hungaroring,BOR,Audi,14,11,11,0.0,Lapped,1,0,0,202611
+2026,11,Hungarian Grand Prix,hungaroring,GAS,Alpine F1 Team,12,12,12,0.0,Lapped,1,0,0,202611
+2026,11,Hungarian Grand Prix,hungaroring,STR,Aston Martin,20,13,13,0.0,Lapped,1,0,0,202611
+2026,11,Hungarian Grand Prix,hungaroring,ALO,Aston Martin,16,14,14,0.0,Lapped,1,0,0,202611
+2026,11,Hungarian Grand Prix,hungaroring,COL,Alpine F1 Team,13,15,15,0.0,Lapped,1,0,0,202611
+2026,11,Hungarian Grand Prix,hungaroring,OCO,Haas F1 Team,15,16,16,0.0,Lapped,1,0,0,202611
+2026,11,Hungarian Grand Prix,hungaroring,ALB,Williams,19,17,17,0.0,Lapped,1,0,0,202611
+2026,11,Hungarian Grand Prix,hungaroring,SAI,Williams,18,18,18,0.0,Lapped,1,0,0,202611
+2026,11,Hungarian Grand Prix,hungaroring,BEA,Haas F1 Team,17,19,19,0.0,Lapped,1,0,0,202611
+2026,11,Hungarian Grand Prix,hungaroring,PIA,McLaren,3,20,R,0.0,Retired,0,0,0,202611
+2026,11,Hungarian Grand Prix,hungaroring,PER,Cadillac F1 Team,22,21,R,0.0,Retired,0,0,0,202611
+2026,11,Hungarian Grand Prix,hungaroring,BOT,Cadillac F1 Team,21,22,R,0.0,Retired,0,0,0,202611
+2026,12,Dutch Grand Prix,zandvoort,NOR,McLaren,1,1,1,25.0,Finished,1,1,1,202612
+2026,12,Dutch Grand Prix,zandvoort,ANT,Mercedes,3,2,2,18.0,Finished,1,0,0,202612
+2026,12,Dutch Grand Prix,zandvoort,RUS,Mercedes,2,3,3,15.0,Finished,1,0,0,202612
+2026,12,Dutch Grand Prix,zandvoort,HAM,Ferrari,5,4,4,12.0,Finished,1,0,0,202612
+2026,12,Dutch Grand Prix,zandvoort,LEC,Ferrari,6,5,5,10.0,Finished,1,0,0,202612
+2026,12,Dutch Grand Prix,zandvoort,PIA,McLaren,4,6,6,8.0,Finished,1,0,0,202612
+2026,12,Dutch Grand Prix,zandvoort,LAW,Red Bull,8,7,7,6.0,Finished,1,0,0,202612
+2026,12,Dutch Grand Prix,zandvoort,HUL,Audi,13,8,8,4.0,Lapped,1,0,0,202612
+2026,12,Dutch Grand Prix,zandvoort,ALO,Aston Martin,18,9,9,2.0,Lapped,1,0,0,202612
+2026,12,Dutch Grand Prix,zandvoort,GAS,Alpine F1 Team,11,10,10,1.0,Lapped,1,0,0,202612
+2026,12,Dutch Grand Prix,zandvoort,TSU,RB F1 Team,12,11,11,0.0,Lapped,1,0,0,202612
+2026,12,Dutch Grand Prix,zandvoort,LIN,RB F1 Team,10,12,12,0.0,Lapped,1,0,0,202612
+2026,12,Dutch Grand Prix,zandvoort,BOR,Audi,9,13,13,0.0,Lapped,1,0,0,202612
+2026,12,Dutch Grand Prix,zandvoort,COL,Alpine F1 Team,14,14,14,0.0,Lapped,1,0,0,202612
+2026,12,Dutch Grand Prix,zandvoort,PER,Cadillac F1 Team,22,15,15,0.0,Lapped,1,0,0,202612
+2026,12,Dutch Grand Prix,zandvoort,SAI,Williams,17,16,16,0.0,Lapped,1,0,0,202612
+2026,12,Dutch Grand Prix,zandvoort,ALB,Williams,16,17,17,0.0,Retired,1,0,0,202612
+2026,12,Dutch Grand Prix,zandvoort,BOT,Cadillac F1 Team,21,18,R,0.0,Retired,0,0,0,202612
+2026,12,Dutch Grand Prix,zandvoort,OCO,Haas F1 Team,15,19,R,0.0,Retired,0,0,0,202612
+2026,12,Dutch Grand Prix,zandvoort,STR,Aston Martin,19,20,R,0.0,Retired,0,0,0,202612
+2026,12,Dutch Grand Prix,zandvoort,BEA,Haas F1 Team,20,21,R,0.0,Retired,0,0,0,202612
+2026,12,Dutch Grand Prix,zandvoort,VER,Red Bull,7,22,R,0.0,Retired,0,0,0,202612
+2026,13,Italian Grand Prix,monza,ANT,Mercedes,19,1,1,25.0,Finished,1,1,0,202613
+2026,13,Italian Grand Prix,monza,RUS,Mercedes,2,2,2,18.0,Finished,1,0,0,202613
+2026,13,Italian Grand Prix,monza,VER,Red Bull,5,3,3,15.0,Finished,1,0,0,202613
+2026,13,Italian Grand Prix,monza,NOR,McLaren,8,4,4,12.0,Finished,1,0,0,202613
+2026,13,Italian Grand Prix,monza,PIA,McLaren,6,5,5,10.0,Finished,1,0,0,202613
+2026,13,Italian Grand Prix,monza,HAM,Ferrari,4,6,6,8.0,Finished,1,0,0,202613
+2026,13,Italian Grand Prix,monza,GAS,Alpine F1 Team,1,7,7,6.0,Finished,1,0,1,202613
+2026,13,Italian Grand Prix,monza,LIN,RB F1 Team,9,8,8,4.0,Finished,1,0,0,202613
+2026,13,Italian Grand Prix,monza,COL,Alpine F1 Team,7,9,9,2.0,Finished,1,0,0,202613
+2026,13,Italian Grand Prix,monza,TSU,RB F1 Team,15,10,10,1.0,Finished,1,0,0,202613
+2026,13,Italian Grand Prix,monza,BOR,Audi,10,11,11,0.0,Finished,1,0,0,202613
+2026,13,Italian Grand Prix,monza,HUL,Audi,12,12,12,0.0,Finished,1,0,0,202613
+2026,13,Italian Grand Prix,monza,SAI,Williams,13,13,13,0.0,Finished,1,0,0,202613
+2026,13,Italian Grand Prix,monza,LAW,Red Bull,22,14,14,0.0,Finished,1,0,0,202613
+2026,13,Italian Grand Prix,monza,BEA,Haas F1 Team,11,15,15,0.0,Finished,1,0,0,202613
+2026,13,Italian Grand Prix,monza,OCO,Haas F1 Team,14,16,16,0.0,Lapped,1,0,0,202613
+2026,13,Italian Grand Prix,monza,ALB,Williams,20,17,17,0.0,Lapped,1,0,0,202613
+2026,13,Italian Grand Prix,monza,PER,Cadillac F1 Team,17,18,18,0.0,Lapped,1,0,0,202613
+2026,13,Italian Grand Prix,monza,BOT,Cadillac F1 Team,16,19,19,0.0,Lapped,1,0,0,202613
+2026,13,Italian Grand Prix,monza,STR,Aston Martin,18,20,R,0.0,Retired,0,0,0,202613
+2026,13,Italian Grand Prix,monza,ALO,Aston Martin,21,21,R,0.0,Retired,0,0,0,202613
+2026,13,Italian Grand Prix,monza,LEC,Ferrari,3,22,R,0.0,Retired,0,0,0,202613
+2026,14,Spanish Grand Prix,madring,ANT,Mercedes,2,1,1,25.0,Finished,1,1,0,202614
+2026,14,Spanish Grand Prix,madring,VER,Red Bull,3,2,2,18.0,Finished,1,0,0,202614
+2026,14,Spanish Grand Prix,madring,NOR,McLaren,1,3,3,15.0,Finished,1,0,1,202614
+2026,14,Spanish Grand Prix,madring,LEC,Ferrari,5,4,4,12.0,Finished,1,0,0,202614
+2026,14,Spanish Grand Prix,madring,RUS,Mercedes,6,5,5,10.0,Finished,1,0,0,202614
+2026,14,Spanish Grand Prix,madring,LAW,Red Bull,8,6,6,8.0,Finished,1,0,0,202614
+2026,14,Spanish Grand Prix,madring,COL,Alpine F1 Team,9,7,7,6.0,Finished,1,0,0,202614
+2026,14,Spanish Grand Prix,madring,PIA,McLaren,7,8,8,4.0,Finished,1,0,0,202614
+2026,14,Spanish Grand Prix,madring,LIN,RB F1 Team,10,9,9,2.0,Lapped,1,0,0,202614
+2026,14,Spanish Grand Prix,madring,HUL,Audi,11,10,10,1.0,Lapped,1,0,0,202614
+2026,14,Spanish Grand Prix,madring,OCO,Haas F1 Team,13,11,11,0.0,Lapped,1,0,0,202614
+2026,14,Spanish Grand Prix,madring,GAS,Alpine F1 Team,14,12,12,0.0,Lapped,1,0,0,202614
+2026,14,Spanish Grand Prix,madring,BOR,Audi,12,13,13,0.0,Lapped,1,0,0,202614
+2026,14,Spanish Grand Prix,madring,TSU,RB F1 Team,15,14,14,0.0,Lapped,1,0,0,202614
+2026,14,Spanish Grand Prix,madring,ALB,Williams,16,15,15,0.0,Lapped,1,0,0,202614
+2026,14,Spanish Grand Prix,madring,BEA,Haas F1 Team,22,16,16,0.0,Lapped,1,0,0,202614
+2026,14,Spanish Grand Prix,madring,ALO,Aston Martin,17,17,17,0.0,Lapped,1,0,0,202614
+2026,14,Spanish Grand Prix,madring,BOT,Cadillac F1 Team,19,18,18,0.0,Lapped,1,0,0,202614
+2026,14,Spanish Grand Prix,madring,SAI,Williams,20,19,R,0.0,Retired,0,0,0,202614
+2026,14,Spanish Grand Prix,madring,PER,Cadillac F1 Team,18,20,R,0.0,Retired,0,0,0,202614
+2026,14,Spanish Grand Prix,madring,STR,Aston Martin,21,21,R,0.0,Retired,0,0,0,202614
+2026,14,Spanish Grand Prix,madring,HAM,Ferrari,4,22,R,0.0,Retired,0,0,0,202614
+2026,15,Azerbaijan Grand Prix,baku,RUS,Mercedes,1,1,1,25.0,Finished,1,1,1,202615
+2026,15,Azerbaijan Grand Prix,baku,VER,Red Bull,8,2,2,18.0,Finished,1,0,0,202615
+2026,15,Azerbaijan Grand Prix,baku,HAD,Red Bull,4,3,3,15.0,Finished,1,0,0,202615
+2026,15,Azerbaijan Grand Prix,baku,LEC,Ferrari,2,4,4,12.0,Finished,1,0,0,202615
+2026,15,Azerbaijan Grand Prix,baku,ANT,Mercedes,16,5,5,10.0,Finished,1,0,0,202615
+2026,15,Azerbaijan Grand Prix,baku,HAM,Ferrari,6,6,6,8.0,Finished,1,0,0,202615
+2026,15,Azerbaijan Grand Prix,baku,LIN,RB F1 Team,15,7,7,6.0,Finished,1,0,0,202615
+2026,15,Azerbaijan Grand Prix,baku,OCO,Haas F1 Team,13,8,8,4.0,Finished,1,0,0,202615
+2026,15,Azerbaijan Grand Prix,baku,BEA,Haas F1 Team,10,9,9,2.0,Finished,1,0,0,202615
+2026,15,Azerbaijan Grand Prix,baku,SAI,Williams,14,10,10,1.0,Finished,1,0,0,202615
+2026,15,Azerbaijan Grand Prix,baku,HUL,Audi,18,11,11,0.0,Finished,1,0,0,202615
+2026,15,Azerbaijan Grand Prix,baku,LAW,RB F1 Team,11,12,12,0.0,Finished,1,0,0,202615
+2026,15,Azerbaijan Grand Prix,baku,PIA,McLaren,3,13,13,0.0,Finished,1,0,0,202615
+2026,15,Azerbaijan Grand Prix,baku,PER,Cadillac F1 Team,20,14,14,0.0,Finished,1,0,0,202615
+2026,15,Azerbaijan Grand Prix,baku,BOR,Audi,17,15,15,0.0,Finished,1,0,0,202615
+2026,15,Azerbaijan Grand Prix,baku,BOT,Cadillac F1 Team,19,16,16,0.0,Retired,1,0,0,202615
+2026,15,Azerbaijan Grand Prix,baku,COL,Alpine F1 Team,9,17,R,0.0,Retired,0,0,0,202615
+2026,15,Azerbaijan Grand Prix,baku,GAS,Alpine F1 Team,7,18,R,0.0,Retired,0,0,0,202615
+2026,15,Azerbaijan Grand Prix,baku,NOR,McLaren,5,19,R,0.0,Retired,0,0,0,202615
+2026,15,Azerbaijan Grand Prix,baku,ALB,Williams,12,20,R,0.0,Retired,0,0,0,202615
+2026,15,Azerbaijan Grand Prix,baku,ALO,Aston Martin,21,21,R,0.0,Retired,0,0,0,202615
+2026,15,Azerbaijan Grand Prix,baku,STR,Aston Martin,22,22,R,0.0,Retired,0,0,0,202615
+2026,16,Bahrain Grand Prix in Malaysia,sepang,VER,Red Bull,1,1,1,25.0,Finished,1,1,1,202616
+2026,16,Bahrain Grand Prix in Malaysia,sepang,ANT,Mercedes,3,2,2,18.0,Finished,1,0,0,202616
+2026,16,Bahrain Grand Prix in Malaysia,sepang,HAM,Ferrari,2,3,3,15.0,Finished,1,0,0,202616
+2026,16,Bahrain Grand Prix in Malaysia,sepang,LEC,Ferrari,4,4,4,12.0,Finished,1,0,0,202616
+2026,16,Bahrain Grand Prix in Malaysia,sepang,HAD,Red Bull,8,5,5,10.0,Finished,1,0,0,202616
+2026,16,Bahrain Grand Prix in Malaysia,sepang,PIA,McLaren,6,6,6,8.0,Finished,1,0,0,202616
+2026,16,Bahrain Grand Prix in Malaysia,sepang,LAW,RB F1 Team,11,7,7,6.0,Finished,1,0,0,202616
+2026,16,Bahrain Grand Prix in Malaysia,sepang,ALO,Aston Martin,12,8,8,4.0,Finished,1,0,0,202616
+2026,16,Bahrain Grand Prix in Malaysia,sepang,NOR,McLaren,5,9,9,2.0,Finished,1,0,0,202616
+2026,16,Bahrain Grand Prix in Malaysia,sepang,LIN,RB F1 Team,22,10,10,1.0,Finished,1,0,0,202616
+2026,16,Bahrain Grand Prix in Malaysia,sepang,HUL,Audi,15,11,11,0.0,Finished,1,0,0,202616
+2026,16,Bahrain Grand Prix in Malaysia,sepang,STR,Aston Martin,14,12,12,0.0,Finished,1,0,0,202616
+2026,16,Bahrain Grand Prix in Malaysia,sepang,COL,Alpine F1 Team,21,13,13,0.0,Finished,1,0,0,202616
+2026,16,Bahrain Grand Prix in Malaysia,sepang,BEA,Haas F1 Team,16,14,14,0.0,Finished,1,0,0,202616
+2026,16,Bahrain Grand Prix in Malaysia,sepang,OCO,Haas F1 Team,17,15,15,0.0,Finished,1,0,0,202616
+2026,16,Bahrain Grand Prix in Malaysia,sepang,GAS,Alpine F1 Team,9,16,16,0.0,Finished,1,0,0,202616
+2026,16,Bahrain Grand Prix in Malaysia,sepang,SAI,Williams,13,17,17,0.0,Finished,1,0,0,202616
+2026,16,Bahrain Grand Prix in Malaysia,sepang,BOR,Audi,10,18,18,0.0,Finished,1,0,0,202616
+2026,16,Bahrain Grand Prix in Malaysia,sepang,PER,Cadillac F1 Team,20,19,19,0.0,Finished,1,0,0,202616
+2026,16,Bahrain Grand Prix in Malaysia,sepang,RUS,Mercedes,7,20,20,0.0,Retired,1,0,0,202616
+2026,16,Bahrain Grand Prix in Malaysia,sepang,ALB,Williams,18,21,R,0.0,Retired,0,0,0,202616
+2026,16,Bahrain Grand Prix in Malaysia,sepang,BOT,Cadillac F1 Team,19,22,R,0.0,Retired,0,0,0,202616
+2026,17,Singapore Grand Prix,marina_bay,VER,Red Bull,1,1,1,25.0,Finished,1,1,1,202617
+2026,17,Singapore Grand Prix,marina_bay,LEC,Ferrari,2,2,2,18.0,Finished,1,0,0,202617
+2026,17,Singapore Grand Prix,marina_bay,ANT,Mercedes,4,3,3,15.0,Finished,1,0,0,202617
+2026,17,Singapore Grand Prix,marina_bay,NOR,McLaren,5,4,4,12.0,Finished,1,0,0,202617
+2026,17,Singapore Grand Prix,marina_bay,PIA,McLaren,6,5,5,10.0,Finished,1,0,0,202617
+2026,17,Singapore Grand Prix,marina_bay,HAM,Ferrari,3,6,6,8.0,Finished,1,0,0,202617
+2026,17,Singapore Grand Prix,marina_bay,LAW,RB F1 Team,8,7,7,6.0,Finished,1,0,0,202617
+2026,17,Singapore Grand Prix,marina_bay,HUL,Audi,10,8,8,4.0,Finished,1,0,0,202617
+2026,17,Singapore Grand Prix,marina_bay,RUS,Mercedes,19,9,9,2.0,Finished,1,0,0,202617
+2026,17,Singapore Grand Prix,marina_bay,HAD,Red Bull,22,10,10,1.0,Finished,1,0,0,202617
+2026,17,Singapore Grand Prix,marina_bay,GAS,Alpine F1 Team,7,11,11,0.0,Lapped,1,0,0,202617
+2026,17,Singapore Grand Prix,marina_bay,BEA,Haas F1 Team,11,12,12,0.0,Lapped,1,0,0,202617
+2026,17,Singapore Grand Prix,marina_bay,OCO,Haas F1 Team,12,13,13,0.0,Lapped,1,0,0,202617
+2026,17,Singapore Grand Prix,marina_bay,SAI,Williams,13,14,14,0.0,Lapped,1,0,0,202617
+2026,17,Singapore Grand Prix,marina_bay,LIN,RB F1 Team,9,15,15,0.0,Lapped,1,0,0,202617
+2026,17,Singapore Grand Prix,marina_bay,ALO,Aston Martin,20,16,16,0.0,Lapped,1,0,0,202617
+2026,17,Singapore Grand Prix,marina_bay,PER,Cadillac F1 Team,17,17,17,0.0,Lapped,1,0,0,202617
+2026,17,Singapore Grand Prix,marina_bay,ALB,Williams,16,18,18,0.0,Retired,1,0,0,202617
+2026,17,Singapore Grand Prix,marina_bay,BOT,Cadillac F1 Team,18,19,19,0.0,Lapped,1,0,0,202617
+2026,17,Singapore Grand Prix,marina_bay,STR,Aston Martin,21,20,R,0.0,Retired,0,0,0,202617
+2026,17,Singapore Grand Prix,marina_bay,COL,Alpine F1 Team,15,21,R,0.0,Retired,0,0,0,202617
+2026,17,Singapore Grand Prix,marina_bay,BOR,Audi,14,22,R,0.0,Retired,0,0,0,202617
+2026,18,United States Grand Prix,americas,ANT,Mercedes,1,1,1,25.0,Finished,1,1,1,202618
+2026,18,United States Grand Prix,americas,LEC,Ferrari,4,2,2,18.0,Finished,1,0,0,202618
+2026,18,United States Grand Prix,americas,VER,Red Bull,2,3,3,15.0,Finished,1,0,0,202618
+2026,18,United States Grand Prix,americas,HAM,Ferrari,5,4,4,12.0,Finished,1,0,0,202618
+2026,18,United States Grand Prix,americas,NOR,McLaren,8,5,5,10.0,Finished,1,0,0,202618
+2026,18,United States Grand Prix,americas,HAD,Red Bull,3,6,6,8.0,Finished,1,0,0,202618
+2026,18,United States Grand Prix,americas,PIA,McLaren,7,7,7,6.0,Finished,1,0,0,202618
+2026,18,United States Grand Prix,americas,RUS,Mercedes,6,8,8,4.0,Finished,1,0,0,202618
+2026,18,United States Grand Prix,americas,LAW,RB F1 Team,9,9,9,2.0,Finished,1,0,0,202618
+2026,18,United States Grand Prix,americas,GAS,Alpine F1 Team,10,10,10,1.0,Finished,1,0,0,202618
+2026,18,United States Grand Prix,americas,HUL,Audi,11,11,11,0.0,Finished,1,0,0,202618
+2026,18,United States Grand Prix,americas,LIN,RB F1 Team,14,12,12,0.0,Lapped,1,0,0,202618
+2026,18,United States Grand Prix,americas,BOR,Audi,21,13,13,0.0,Lapped,1,0,0,202618
+2026,18,United States Grand Prix,americas,OCO,Haas F1 Team,15,14,14,0.0,Lapped,1,0,0,202618
+2026,18,United States Grand Prix,americas,STR,Aston Martin,22,15,15,0.0,Lapped,1,0,0,202618
+2026,18,United States Grand Prix,americas,ALO,Aston Martin,12,16,16,0.0,Lapped,1,0,0,202618
+2026,18,United States Grand Prix,americas,ALB,Williams,17,17,17,0.0,Lapped,1,0,0,202618
+2026,18,United States Grand Prix,americas,SAI,Williams,16,18,18,0.0,Lapped,1,0,0,202618
+2026,18,United States Grand Prix,americas,PER,Cadillac F1 Team,18,19,19,0.0,Lapped,1,0,0,202618
+2026,18,United States Grand Prix,americas,BOT,Cadillac F1 Team,19,20,R,0.0,Retired,0,0,0,202618
+2026,18,United States Grand Prix,americas,COL,Alpine F1 Team,20,21,R,0.0,Retired,0,0,0,202618
+2026,18,United States Grand Prix,americas,BEA,Haas F1 Team,13,22,R,0.0,Retired,0,0,0,202618
+2026,19,Mexico City Grand Prix,rodriguez,VER,Red Bull,5,1,1,25.0,Finished,1,1,0,202619
+2026,19,Mexico City Grand Prix,rodriguez,HAM,Ferrari,1,2,2,18.0,Finished,1,0,1,202619
+2026,19,Mexico City Grand Prix,rodriguez,ANT,Mercedes,4,3,3,15.0,Finished,1,0,0,202619
+2026,19,Mexico City Grand Prix,rodriguez,LEC,Ferrari,3,4,4,12.0,Finished,1,0,0,202619
+2026,19,Mexico City Grand Prix,rodriguez,NOR,McLaren,6,5,5,10.0,Finished,1,0,0,202619
+2026,19,Mexico City Grand Prix,rodriguez,RUS,Mercedes,2,6,6,8.0,Finished,1,0,0,202619
+2026,19,Mexico City Grand Prix,rodriguez,LAW,RB F1 Team,22,7,7,6.0,Finished,1,0,0,202619
+2026,19,Mexico City Grand Prix,rodriguez,BOR,Audi,13,8,8,4.0,Finished,1,0,0,202619
+2026,19,Mexico City Grand Prix,rodriguez,HAD,Red Bull,7,9,9,2.0,Finished,1,0,0,202619
+2026,19,Mexico City Grand Prix,rodriguez,HIR,Haas F1 Team,18,10,10,1.0,Finished,1,0,0,202619
+2026,19,Mexico City Grand Prix,rodriguez,ALB,Williams,16,11,11,0.0,Finished,1,0,0,202619
+2026,19,Mexico City Grand Prix,rodriguez,SAI,Williams,15,12,12,0.0,Finished,1,0,0,202619
+2026,19,Mexico City Grand Prix,rodriguez,PIA,McLaren,12,13,13,0.0,Finished,1,0,0,202619
+2026,19,Mexico City Grand Prix,rodriguez,HUL,Audi,10,14,14,0.0,Finished,1,0,0,202619
+2026,19,Mexico City Grand Prix,rodriguez,COL,Alpine F1 Team,11,15,15,0.0,Finished,1,0,0,202619
+2026,19,Mexico City Grand Prix,rodriguez,PER,Cadillac F1 Team,20,16,16,0.0,Finished,1,0,0,202619
+2026,19,Mexico City Grand Prix,rodriguez,GAS,Alpine F1 Team,9,17,17,0.0,Finished,1,0,0,202619
+2026,19,Mexico City Grand Prix,rodriguez,LIN,RB F1 Team,8,18,R,0.0,Retired,0,0,0,202619
+2026,19,Mexico City Grand Prix,rodriguez,BEA,Haas F1 Team,14,19,R,0.0,Retired,0,0,0,202619
+2026,19,Mexico City Grand Prix,rodriguez,BOT,Cadillac F1 Team,21,20,R,0.0,Retired,0,0,0,202619
+2026,19,Mexico City Grand Prix,rodriguez,STR,Aston Martin,19,21,R,0.0,Retired,0,0,0,202619
+2026,19,Mexico City Grand Prix,rodriguez,ALO,Aston Martin,17,22,R,0.0,Retired,0,0,0,202619
+2026,20,Brazilian Grand Prix,interlagos,NOR,McLaren,1,1,1,25.0,Finished,1,1,1,202620
+2026,20,Brazilian Grand Prix,interlagos,VER,Red Bull,21,2,2,18.0,Finished,1,0,0,202620
+2026,20,Brazilian Grand Prix,interlagos,HAD,Red Bull,5,3,3,15.0,Finished,1,0,0,202620
+2026,20,Brazilian Grand Prix,interlagos,RUS,Mercedes,7,4,4,12.0,Finished,1,0,0,202620
+2026,20,Brazilian Grand Prix,interlagos,ANT,Mercedes,2,5,5,10.0,Finished,1,0,0,202620
+2026,20,Brazilian Grand Prix,interlagos,PIA,McLaren,10,6,6,8.0,Finished,1,0,0,202620
+2026,20,Brazilian Grand Prix,interlagos,LAW,RB F1 Team,3,7,7,6.0,Finished,1,0,0,202620
+2026,20,Brazilian Grand Prix,interlagos,LEC,Ferrari,14,8,8,4.0,Finished,1,0,0,202620
+2026,20,Brazilian Grand Prix,interlagos,HAM,Ferrari,20,9,9,2.0,Lapped,1,0,0,202620
+2026,20,Brazilian Grand Prix,interlagos,HUL,Audi,4,10,10,1.0,Lapped,1,0,0,202620
+2026,20,Brazilian Grand Prix,interlagos,LIN,RB F1 Team,18,11,11,0.0,Lapped,1,0,0,202620
+2026,20,Brazilian Grand Prix,interlagos,ALO,Aston Martin,8,12,12,0.0,Lapped,1,0,0,202620
+2026,20,Brazilian Grand Prix,interlagos,COL,Alpine F1 Team,13,13,13,0.0,Lapped,1,0,0,202620
+2026,20,Brazilian Grand Prix,interlagos,GAS,Alpine F1 Team,15,14,14,0.0,Lapped,1,0,0,202620
+2026,20,Brazilian Grand Prix,interlagos,ALB,Williams,9,15,15,0.0,Lapped,1,0,0,202620
+2026,20,Brazilian Grand Prix,interlagos,BOR,Audi,19,16,16,0.0,Lapped,1,0,0,202620
+2026,20,Brazilian Grand Prix,interlagos,BEA,Haas F1 Team,6,17,17,0.0,Lapped,1,0,0,202620
+2026,20,Brazilian Grand Prix,interlagos,PER,Cadillac F1 Team,22,18,18,0.0,Lapped,1,0,0,202620
+2026,20,Brazilian Grand Prix,interlagos,SAI,Williams,12,19,19,0.0,Lapped,1,0,0,202620
+2026,20,Brazilian Grand Prix,interlagos,CAM,Haas F1 Team,11,20,20,0.0,Lapped,1,0,0,202620
+2026,20,Brazilian Grand Prix,interlagos,STR,Aston Martin,16,21,R,0.0,Retired,0,0,0,202620
+2026,20,Brazilian Grand Prix,interlagos,BOT,Cadillac F1 Team,17,22,W,0.0,Did not start,0,0,0,202620
+2026,21,Las Vegas Grand Prix,vegas,VER,Red Bull,1,1,1,25.0,Finished,1,1,1,202621
+2026,21,Las Vegas Grand Prix,vegas,NOR,McLaren,3,2,2,18.0,Finished,1,0,0,202621
+2026,21,Las Vegas Grand Prix,vegas,PIA,McLaren,17,3,3,15.0,Finished,1,0,0,202621
+2026,21,Las Vegas Grand Prix,vegas,ANT,Mercedes,6,4,4,12.0,Finished,1,0,0,202621
+2026,21,Las Vegas Grand Prix,vegas,GAS,Alpine F1 Team,8,5,5,10.0,Finished,1,0,0,202621
+2026,21,Las Vegas Grand Prix,vegas,COL,Alpine F1 Team,9,6,6,8.0,Finished,1,0,0,202621
+2026,21,Las Vegas Grand Prix,vegas,HAM,Ferrari,11,7,7,6.0,Finished,1,0,0,202621
+2026,21,Las Vegas Grand Prix,vegas,SAI,Williams,20,8,8,4.0,Finished,1,0,0,202621
+2026,21,Las Vegas Grand Prix,vegas,RUS,Mercedes,2,9,9,2.0,Finished,1,0,0,202621
+2026,21,Las Vegas Grand Prix,vegas,LEC,Ferrari,10,10,10,1.0,Finished,1,0,0,202621
+2026,21,Las Vegas Grand Prix,vegas,HUL,Audi,12,11,11,0.0,Finished,1,0,0,202621
+2026,21,Las Vegas Grand Prix,vegas,BOR,Audi,13,12,12,0.0,Finished,1,0,0,202621
+2026,21,Las Vegas Grand Prix,vegas,BEA,Haas F1 Team,22,13,13,0.0,Finished,1,0,0,202621
+2026,21,Las Vegas Grand Prix,vegas,LAW,RB F1 Team,7,14,14,0.0,Finished,1,0,0,202621
+2026,21,Las Vegas Grand Prix,vegas,HAD,Red Bull,4,15,15,0.0,Finished,1,0,0,202621
+2026,21,Las Vegas Grand Prix,vegas,CAM,Haas F1 Team,15,16,16,0.0,Finished,1,0,0,202621
+2026,21,Las Vegas Grand Prix,vegas,STR,Aston Martin,21,17,17,0.0,Finished,1,0,0,202621
+2026,21,Las Vegas Grand Prix,vegas,BOT,Cadillac F1 Team,19,18,18,0.0,Finished,1,0,0,202621
+2026,21,Las Vegas Grand Prix,vegas,ALO,Aston Martin,18,19,19,0.0,Retired,1,0,0,202621
+2026,21,Las Vegas Grand Prix,vegas,LIN,RB F1 Team,5,20,R,0.0,Retired,0,0,0,202621
+2026,21,Las Vegas Grand Prix,vegas,PER,Cadillac F1 Team,16,21,R,0.0,Retired,0,0,0,202621
+2026,21,Las Vegas Grand Prix,vegas,ALB,Williams,14,22,W,0.0,Did not start,0,0,0,202621
+2026,22,Qatar Grand Prix,losail,ANT,Mercedes,2,1,1,25.0,Finished,1,1,0,202622
+2026,22,Qatar Grand Prix,losail,RUS,Mercedes,1,2,2,18.0,Finished,1,0,1,202622
+2026,22,Qatar Grand Prix,losail,PIA,McLaren,4,3,3,15.0,Finished,1,0,0,202622
+2026,22,Qatar Grand Prix,losail,VER,Red Bull,6,4,4,12.0,Finished,1,0,0,202622
+2026,22,Qatar Grand Prix,losail,NOR,McLaren,3,5,5,10.0,Finished,1,0,0,202622
+2026,22,Qatar Grand Prix,losail,HAM,Ferrari,9,6,6,8.0,Finished,1,0,0,202622
+2026,22,Qatar Grand Prix,losail,LEC,Ferrari,7,7,7,6.0,Finished,1,0,0,202622
+2026,22,Qatar Grand Prix,losail,HAD,Red Bull,5,8,8,4.0,Finished,1,0,0,202622
+2026,22,Qatar Grand Prix,losail,LAW,RB F1 Team,10,9,9,2.0,Lapped,1,0,0,202622
+2026,22,Qatar Grand Prix,losail,BOR,Audi,13,10,10,1.0,Lapped,1,0,0,202622
+2026,22,Qatar Grand Prix,losail,BEA,Haas F1 Team,11,11,11,0.0,Lapped,1,0,0,202622
+2026,22,Qatar Grand Prix,losail,HUL,Audi,15,12,12,0.0,Lapped,1,0,0,202622
+2026,22,Qatar Grand Prix,losail,COL,Alpine F1 Team,14,13,13,0.0,Lapped,1,0,0,202622
+2026,22,Qatar Grand Prix,losail,GAS,Alpine F1 Team,12,14,14,0.0,Lapped,1,0,0,202622
+2026,22,Qatar Grand Prix,losail,SAI,Williams,16,15,15,0.0,Lapped,1,0,0,202622
+2026,22,Qatar Grand Prix,losail,CAM,Haas F1 Team,18,16,16,0.0,Lapped,1,0,0,202622
+2026,22,Qatar Grand Prix,losail,ALB,Williams,17,17,17,0.0,Lapped,1,0,0,202622
+2026,22,Qatar Grand Prix,losail,PER,Cadillac F1 Team,22,18,18,0.0,Lapped,1,0,0,202622
+2026,22,Qatar Grand Prix,losail,BOT,Cadillac F1 Team,21,19,19,0.0,Lapped,1,0,0,202622
+2026,22,Qatar Grand Prix,losail,ALO,Aston Martin,19,20,R,0.0,Retired,0,0,0,202622
+2026,22,Qatar Grand Prix,losail,STR,Aston Martin,20,21,R,0.0,Retired,0,0,0,202622
+2026,22,Qatar Grand Prix,losail,LIN,RB F1 Team,8,22,R,0.0,Retired,0,0,0,202622

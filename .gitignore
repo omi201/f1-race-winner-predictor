@@ -1,0 +1,16 @@
+# Python
+.venv/
+__pycache__/
+*.pyc
+
+# FastF1 cache
+cache/
+
+# Secrets (never commit these)
+.env
+*.env
+
+# Editor / OS
+.vscode/
+.DS_Store
+Thumbs.db
