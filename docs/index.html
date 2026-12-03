@@ -1,0 +1,416 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>F1 Race Winner Predictor</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Titillium+Web:wght@400;600;700;900&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+<style>
+/* VOICE work: a live prediction page plus research paper that reads like a race-weekend data report
+   IDEA the timing tower and lap chart from a TV race broadcast
+   PICTURE a live grid simulator: reorder qualifying, win chances update
+   COLOUR white / carbon, racing red accent, quiet greys; night carbon
+   TYPE Titillium Web display + Inter text
+   LAYOUT title band with key figures, then simulator full width; stacks on phones */
+:root{color-scheme:light dark;--bg:light-dark(#ffffff,#0f0f14);--ink:light-dark(#15151e,#f2f2f5);--soft:light-dark(#5b5b66,#a9a9b6);--line:light-dark(#e3e3e8,#2a2a33);--panel:light-dark(#f4f4f6,#181820);--red:#e10600;--grey:light-dark(#c3c3cb,#4a4a55);--hit:light-dark(#15151e,#f2f2f5)}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+html{scroll-padding-top:72px}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.6 Inter,system-ui,sans-serif;overflow-x:clip}
+h1,h2,h3{font-family:"Titillium Web",Inter,sans-serif;line-height:1.05;letter-spacing:-.01em;margin:0;text-wrap:balance}
+h1{font-size:clamp(32px,5vw,52px);font-weight:900}
+h2{font-size:clamp(26px,3.4vw,36px);font-weight:700;margin-bottom:12px}
+h3{font-size:20px;font-weight:700;margin-bottom:6px}
+p{margin:0 0 14px;max-width:68ch}
+a{color:inherit;text-decoration-color:var(--red);text-underline-offset:3px}
+.band{padding-block:clamp(28px,4vw,56px);padding-inline:max(5vw,16px)}
+.wrap{max-width:1240px;margin:0 auto}
+.top{background:#15151e;color:#fff;border-top:6px solid var(--red)}
+.top .meta{color:#b8b8c4;margin-top:14px;font-size:15px}
+.top p.lead{font-size:18px;color:#e6e6ec;margin-top:16px;max-width:62ch}
+.kpis{display:grid;grid-template-columns:repeat(auto-fit,minmax(10em,1fr));gap:1px;background:#2c2c36;margin-top:28px;border:1px solid #2c2c36}
+.kpi{background:#15151e;padding:16px 18px}
+.kpi b{display:block;font:900 clamp(34px,5vw,48px)/1 "Titillium Web",sans-serif;color:#fff}
+.kpi b.r{color:#ff3b30}
+.kpi span{font-size:14px;color:#b8b8c4}
+nav.scroll{display:flex;gap:6px;overflow-x:auto;padding:10px max(5vw,16px);border-bottom:1px solid var(--line);background:var(--bg)}
+nav.scroll a{flex:none;text-decoration:none;font-weight:600;font-size:14px;padding:10px 12px;border-radius:6px;color:var(--soft)}
+nav.scroll a:hover,nav.scroll a:focus-visible{color:var(--ink);background:var(--panel)}
+@media(min-width:900px){nav.scroll{position:sticky;top:0;z-index:5}}
+.two{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:clamp(20px,4vw,56px);align-items:start}
+@media(max-width:820px){.two{grid-template-columns:minmax(0,1fr)}}
+.sim{display:grid;grid-template-columns:minmax(0,1.25fr) minmax(0,1fr);gap:clamp(20px,3vw,40px);align-items:start;margin-top:18px}
+@media(max-width:820px){.sim{grid-template-columns:minmax(0,1fr)}}
+.tower{border:1px solid var(--line);border-radius:8px;overflow:hidden}
+.row{display:grid;grid-template-columns:2.4em minmax(0,1fr) minmax(0,9em) 3.6em 88px;align-items:center;gap:8px;padding:4px 8px;border-bottom:1px solid var(--line);background:var(--bg);transition:background .2s}
+.row:last-child{border-bottom:0}
+.row.p1{background:color-mix(in srgb,var(--red) 9%,var(--bg))}
+.pos{font:700 18px "Titillium Web",sans-serif;text-align:center;color:var(--soft)}
+.row.p1 .pos{color:var(--red)}
+.who b{font-family:"Titillium Web",sans-serif;font-size:17px;margin-right:6px}
+.who span{font-size:13px;color:var(--soft);white-space:nowrap}
+.bar{height:10px;background:var(--panel);border-radius:5px;overflow:hidden}
+.bar i{display:block;height:100%;background:var(--grey);border-radius:5px;transition:width .35s}
+.row.top1 .bar i{background:var(--red)}
+.pct{text-align:right;font-variant-numeric:tabular-nums;font-weight:600;white-space:nowrap}
+.mv{display:flex;gap:4px;justify-content:flex-end}
+button{font:600 15px Inter,sans-serif;color:var(--ink);background:var(--panel);border:1px solid var(--line);border-radius:6px;min-height:44px;min-width:44px;cursor:pointer;padding:0 14px}
+button:hover{border-color:var(--soft)}
+button:focus-visible,a:focus-visible{outline:3px solid var(--red);outline-offset:2px}
+button[aria-pressed=true]{background:var(--ink);color:var(--bg);border-color:var(--ink)}
+.mv button{padding:0;min-width:40px;font-size:16px}
+.ctrl{display:flex;flex-wrap:wrap;gap:8px;margin:12px 0}
+.result{position:sticky;top:76px}
+.winner{background:#15151e;color:#fff;border-radius:8px;padding:20px;border-left:6px solid var(--red)}
+.winner small{color:#b8b8c4;font-size:14px}
+.winner .nm{font:900 clamp(28px,4vw,40px)/1.05 "Titillium Web",sans-serif;margin:6px 0}
+.winner .ch{font:900 clamp(44px,7vw,72px)/1 "Titillium Web",sans-serif;color:#ff3b30}
+.note{font-size:14px;color:var(--soft)}
+.strip{display:grid;grid-template-columns:repeat(22,minmax(0,1fr));gap:4px;margin:16px 0 8px}
+@media(max-width:700px){.strip{grid-template-columns:repeat(11,minmax(0,1fr))}}
+.cell{border:0;padding:6px 0;min-height:64px;border-radius:5px;background:var(--panel);display:flex;flex-direction:column;align-items:center;justify-content:center;font:700 13px "Titillium Web",sans-serif;color:var(--soft)}
+.cell.hit{background:var(--red);color:#fff}
+.cell em{font-style:normal;font-weight:400;font-size:13px}
+.cell[aria-current=true]{outline:3px solid var(--ink);outline-offset:1px}
+.detail{background:var(--panel);border-radius:8px;padding:14px 16px;min-height:86px}
+.hrow{display:grid;grid-template-columns:minmax(6em,9em) minmax(0,1fr) 3.4em;gap:10px;align-items:center;margin:6px 0;font-size:14px}
+.hrow .bar{height:16px;border-radius:3px}
+.hrow .bar i{border-radius:3px}
+.hrow .v{text-align:right;font-variant-numeric:tabular-nums;white-space:nowrap}
+.hrow.me .bar i{background:var(--red)}
+.hrow.me{font-weight:700}
+.fig{position:relative;min-height:360px}
+.fig>svg{position:absolute;inset:0;width:100%;height:100%}
+svg text{font:13px Inter,sans-serif;fill:var(--ink);paint-order:stroke;stroke:var(--bg);stroke-width:4px}
+.scroll{overflow-x:auto}
+table{border-collapse:collapse;width:100%;font-size:15px}
+th,td{text-align:left;padding:10px 12px;border-bottom:1px solid var(--line);vertical-align:top}
+th{font-weight:600;color:var(--soft);font-size:14px}
+td.n{text-align:right;font-variant-numeric:tabular-nums;white-space:nowrap}
+.pipe{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:0;margin:18px 0 24px;counter-reset:s}
+@media(max-width:700px){.pipe{grid-template-columns:minmax(0,1fr)}}
+.st{border-top:6px solid var(--ink);padding:12px 14px 0 0}
+.st:last-child{border-top-color:var(--red)}
+.st b{font:700 20px "Titillium Web",sans-serif;display:block}
+.st span{font-size:15px;color:var(--soft)}
+pre{background:var(--panel);border-radius:8px;padding:14px;font-size:14px;overflow-x:auto;margin:0 0 10px}
+code{font-size:14px;overflow-wrap:anywhere}
+ol.refs{padding-left:1.3em;font-size:15px}
+ol.refs li{margin-bottom:8px}
+.alt{background:var(--panel)}
+footer{border-top:6px solid var(--red);background:#15151e;color:#b8b8c4;font-size:14px}
+@media(max-width:600px){table{font-size:13px}th,td{padding:8px 6px}.row{grid-template-columns:2em minmax(0,1fr) 3.4em 84px}.row .bar{display:none}.stack thead{display:none}.stack tr{display:grid;padding-block:10px;border-bottom:1px solid var(--line)}.stack td{display:flex;justify-content:space-between;gap:12px;border:0;padding:3px 0}.stack td::before{content:attr(data-l);color:var(--soft)}}
+@media(prefers-reduced-motion:reduce){.bar i,.row{transition:none}}
+</style>
+</head>
+<body>
+
+<header class="band top">
+<div class="wrap">
+<h1>Qualifying decides most F1 races, and a simple model can show by how much</h1>
+<p class="lead">A machine-learning study of 114 Grands Prix (2022 to 2026) that predicts race winners from recent form and the starting grid, with a special feature for the pole sitter's win rate at each track. First target: the 2026 Abu Dhabi Grand Prix at Yas Marina.</p>
+<div class="meta">Saumya Desai · December 2026 · Python, FastF1, scikit-learn · <a href="https://github.com/omi201/f1-race-winner-predictor" style="color:#fff">Code on GitHub</a></div>
+<div class="kpis">
+<div class="kpi"><b>58%</b><span>of races won from pole (66 of 114)</span></div>
+<div class="kpi"><b class="r">15/22</b><span>2026 winners picked after qualifying</span></div>
+<div class="kpi"><b>7/22</b><span>picked before qualifying, from form only</span></div>
+<div class="kpi"><b>4/4</b><span>Yas Marina poles converted, 2022 to 2025</span></div>
+</div>
+</div>
+</header>
+
+<nav class="scroll" aria-label="Sections">
+<a href="#latest">Latest prediction</a><a href="#simulator">Simulator</a><a href="#abstract">Abstract</a><a href="#data">Data and method</a><a href="#pole">The pole effect</a><a href="#results">Results</a><a href="#ablation">What didn't help</a><a href="#limits">Limitations</a><a href="#repro">Reproduce</a><a href="#refs">References</a>
+</nav>
+
+<section class="band" id="latest">
+<div class="wrap">
+<h2 id="lTitle">Latest prediction</h2>
+<p class="note" id="lMeta"></p>
+<div class="sim">
+<div><div id="lBars"></div><p class="note" id="lBack" style="margin-top:12px"></p></div>
+<div class="result">
+<div class="winner"><small id="lMode">Predicted winner</small><div class="nm" id="lName">-</div><div id="lTeam" style="color:#d6d6de"></div><div class="ch" id="lPct">-</div><small id="lPole"></small></div>
+<p class="note" style="margin-top:14px">This section updates every time the model runs and the repo is pushed. Before qualifying it uses form only; after qualifying it adds the real grid.</p>
+</div>
+</div>
+</div>
+</section>
+
+<section class="band alt" id="simulator">
+<div class="wrap">
+<h2 id="sTitle">Try it: set the grid and watch the odds move</h2>
+<p>This is the after-qualifying model running live in your browser. Move drivers up or down the grid, or pick a preset. Recent form stays fixed at what each driver brings into this race.</p>
+<div class="ctrl" role="group" aria-label="Grid presets" id="presets"></div>
+<div class="sim">
+<div class="tower" id="tower" aria-live="polite"></div>
+<div class="result">
+<div class="winner"><small>Predicted winner from this grid</small><div class="nm" id="wName">-</div><div id="wTeam" style="color:#d6d6de"></div><div class="ch" id="wPct">-</div><small id="wPole"></small></div>
+<p class="note" style="margin-top:14px">How it works: each driver's features are standardised and passed through the logistic regression, then the scores are rescaled so the whole field adds to 100%.</p>
+</div>
+</div>
+</div>
+</section>
+
+<section class="band" id="abstract">
+<div class="wrap two">
+<div>
+<h2>Abstract</h2>
+<p>Formula 1 fans often say whoever starts on pole usually wins. This project measures that claim and builds it into a winner-prediction model. Using every race result from 2022 to the 2026 Qatar Grand Prix (2,322 driver results across 114 races), I engineered form, reliability, championship and track-history features, plus a pole-effect feature that blends a circuit's own pole conversion rate with the overall rate.</p>
+<p>A logistic regression trained on 2022 to 2025 and tested on the unseen 2026 season picked the winner in 7 of 22 races before qualifying (32%, about six times random guessing) and 15 of 22 after qualifying (68%). The after-qualifying model ties a "just pick the pole sitter" baseline, which shows the grid carries most of the signal. Four extra feature groups (weather, grid penalties, race pace and pit-stop speed) were tested one at a time and none improved results.</p>
+</div>
+<div>
+<h3>Key findings</h3>
+<table><tbody>
+<tr><td>Pole sitter wins</td><td class="n">58%</td></tr>
+<tr><td>Winners who started in the top 3</td><td class="n">88%</td></tr>
+<tr><td>Best model, after qualifying</td><td class="n">15 / 22</td></tr>
+<tr><td>Best model, before qualifying</td><td class="n">7 / 22</td></tr>
+<tr><td>Random guess among 22 drivers</td><td class="n">about 1 / 22</td></tr>
+<tr><td>Yas Marina blended pole rate</td><td class="n">82%</td></tr>
+</tbody></table>
+</div>
+</div>
+</section>
+
+<section class="band" id="data">
+<div class="wrap">
+<h2>Data and method: four steps from raw results to a win chance</h2>
+<div class="pipe">
+<div class="st"><b>Collect</b><span>Race and qualifying results from the free Jolpica (Ergast) API through FastF1, cached per season.</span></div>
+<div class="st"><b>Clean</b><span>Pit-lane starts moved to the back of the grid, finishers separated from retirements, races put in time order.</span></div>
+<div class="st"><b>Features</b><span>Built only from races before the one being predicted, so the model never sees the result.</span></div>
+<div class="st"><b>Model</b><span>Standardise, fit a logistic regression, rescale each race's field to 100%.</span></div>
+</div>
+<div class="two">
+<div class="scroll">
+<table class="stack">
+<thead><tr><th>Feature</th><th>What it measures</th></tr></thead>
+<tbody>
+<tr><td data-l="Feature"><code>driver_form_pts</code></td><td data-l="Measures">Average points, last 5 races</td></tr>
+<tr><td data-l="Feature"><code>driver_form_pos</code></td><td data-l="Measures">Average finishing position, last 5 races</td></tr>
+<tr><td data-l="Feature"><code>driver_dnf_rate</code></td><td data-l="Measures">Share of the last 10 races not finished</td></tr>
+<tr><td data-l="Feature"><code>season_pts_before</code></td><td data-l="Measures">Championship points before this race</td></tr>
+<tr><td data-l="Feature"><code>team_form_pts</code></td><td data-l="Measures">Team points per race, last 5</td></tr>
+<tr><td data-l="Feature"><code>track_avg_pos</code></td><td data-l="Measures">Driver's average finish at this circuit</td></tr>
+<tr><td data-l="Feature"><code>grid</code></td><td data-l="Measures">Starting position (after qualifying only)</td></tr>
+<tr><td data-l="Feature"><code>from_pole</code></td><td data-l="Measures">1 if starting first</td></tr>
+<tr><td data-l="Feature"><code>pole_edge</code></td><td data-l="Measures">Blended pole win rate here, given only to the pole sitter</td></tr>
+</tbody></table>
+</div>
+<div>
+<h3>The pole-effect formula</h3>
+<p>Most circuits only have four or five races in the data, so one lucky year would swing a raw rate wildly. The track rate is pulled toward the overall rate with a smoothing constant <i>k</i> = 3:</p>
+<pre>pole_rate_track = (wins_from_pole_here + k × overall_rate)
+                  / (races_here + k)</pre>
+<p>At Yas Marina: (4 + 3 × 0.58) / (4 + 3) = <b>0.82</b>. Every value is computed with <code>shift(1)</code>, so a race only ever sees earlier races.</p>
+<h3>What the model learned</h3>
+<div class="ctrl" role="group" aria-label="Model weights">
+<button id="wPre" aria-pressed="false">Before qualifying</button>
+<button id="wPost" aria-pressed="true">After qualifying</button>
+</div>
+<div id="weights"></div>
+<p class="note">Bar length is the standardised coefficient. Red pushes the win chance up, grey pushes it down. Points and finishing position overlap heavily (collinearity), so read those two together.</p>
+</div>
+</div>
+</div>
+</section>
+
+<section class="band alt" id="pole">
+<div class="wrap">
+<h2>The pole effect is real, and it varies a lot by circuit</h2>
+<div class="two">
+<div>
+<h3>Where 2022 to 2026 winners started</h3>
+<div id="gridBars"></div>
+<p class="note">66 of 114 winners started from pole, and 100 of 114 from the top three.</p>
+</div>
+<div>
+<h3>Pole conversion by circuit</h3>
+<div class="fig" id="circFig" style="min-height:520px"><svg id="circ" role="img" aria-label="Dot plot of pole win rate by circuit"></svg></div>
+<p class="note">Raw rate, circuits with 3 or more races. Yas Marina, Zandvoort and Suzuka sit at the top; Hungary, Monza and Spa, where overtaking or strategy matters more, sit at the bottom.</p>
+</div>
+</div>
+</div>
+</section>
+
+<section class="band" id="results">
+<div class="wrap">
+<h2>Results: tested on 22 races the model had never seen</h2>
+<p>Trained on 2022 to 2025, then run race by race through 2026. Each square is a round; red means the model's top pick won. Tap a round for details.</p>
+<div class="ctrl" role="group" aria-label="Which predictor">
+<button id="mPre" aria-pressed="false">Before qualifying · 7/22</button>
+<button id="mPost" aria-pressed="true">After qualifying · 15/22</button>
+<button id="mPole" aria-pressed="false">Just pick pole · 15/22</button>
+</div>
+<div class="strip" id="strip"></div>
+<div class="detail" id="detail"></div>
+<div class="two" style="margin-top:28px">
+<div class="scroll">
+<table>
+<thead><tr><th>Predictor</th><th style="text-align:right">Winners</th><th style="text-align:right">Winner in top 3</th></tr></thead>
+<tbody>
+<tr><td>Before qualifying</td><td class="n">7 / 22</td><td class="n">15 / 22</td></tr>
+<tr><td>After qualifying</td><td class="n">15 / 22</td><td class="n">20 / 22</td></tr>
+<tr><td>Always pick pole</td><td class="n">15 / 22</td><td class="n">n/a</td></tr>
+<tr><td>Random guess</td><td class="n">about 1 / 22</td><td class="n">about 3 / 22</td></tr>
+</tbody></table>
+</div>
+<div>
+<p>The after-qualifying model and the pole baseline agree on most rounds and miss together on races decided by strategy or incidents (Barcelona, Monza, Mexico City). The model's real value is the form-only prediction before qualifying, which is six times better than chance, and the full probability spread for every driver rather than a single name.</p>
+</div>
+</div>
+</div>
+</section>
+
+<section class="band alt" id="ablation">
+<div class="wrap two">
+<div>
+<h2>What didn't help, and why that matters</h2>
+<p>Each idea was built in its own script and compared with the base model on the same 2026 test. A feature was only kept if it picked more winners without losing top-3 hits. None passed.</p>
+<p>The likely reason: qualifying already encodes car pace, upgrades and driver confidence on that weekend. Daily rainfall is also too coarse, since a morning shower marks a dry race as wet (40 of 114 races were flagged).</p>
+</div>
+<div class="scroll">
+<table class="stack">
+<thead><tr><th>Added features</th><th>Before quali</th><th>After quali</th></tr></thead>
+<tbody>
+<tr><td data-l="Added">Weather, wet skill, grid penalties</td><td data-l="Before" class="n">7 → 7</td><td data-l="After" class="n">15 → 13</td></tr>
+<tr><td data-l="Added">Race pace (fastest-lap gap)</td><td data-l="Before" class="n">7 → 8</td><td data-l="After" class="n">15 → 15</td></tr>
+<tr><td data-l="Added">Pit-stop speed and botched stops</td><td data-l="Before" class="n">7 → 7</td><td data-l="After" class="n">15 → 14</td></tr>
+</tbody></table>
+<p class="note" style="margin-top:8px">Winners picked out of 22. Race pace's extra winner came with one fewer top-3 hit, so it counts as a tie.</p>
+</div>
+</div>
+</section>
+
+<section class="band" id="limits">
+<div class="wrap two">
+<div>
+<h2>Limitations</h2>
+<p><b>Small test set.</b> 22 races means one race is a 4.5-point swing in accuracy.</p>
+<p><b>No timing data.</b> Practice long runs, tyre data and lap-by-lap pace need an F1TV subscription through FastF1, so the model uses results only.</p>
+<p><b>Collinearity.</b> Form points and form position move together, which makes individual weights hard to read.</p>
+<p><b>Lineups.</b> For a season opener the model uses last season's drivers, so rookies and transfers are missing until they race.</p>
+</div>
+<div>
+<h2>Conclusion</h2>
+<p>Starting position is the single strongest predictor of an F1 win, and the pole effect is strongest at tracks like Yas Marina. A transparent logistic regression matches the pole baseline after qualifying and clearly beats chance before it. Adding more data types did not help; better signals would need lap-level timing.</p>
+<p>Next steps: practice-session pace, a ranking model that predicts the whole order, and checking the predictions against the actual Abu Dhabi result on December 6.</p>
+</div>
+</div>
+</section>
+
+<section class="band alt" id="repro">
+<div class="wrap two">
+<div>
+<h2>Reproduce it</h2>
+<pre id="code">git clone https://github.com/omi201/f1-race-winner-predictor
+cd f1-race-winner-predictor
+python -m venv .venv
+.venv\Scripts\activate
+pip install -r requirements.txt
+python f1_predictor.py</pre>
+<button id="copyCode">Copy commands</button>
+<p class="note" style="margin-top:10px">One file runs the whole pipeline for the next race on the calendar and saves charts plus a 2-page PDF report. Dependencies checked with pip-audit and bandit.</p>
+</div>
+<div>
+<h2>Cite this</h2>
+<pre id="cite">Desai, S. (2026). Qualifying decides most F1 races:
+predicting Grand Prix winners with form and the pole
+effect. GitHub: omi201/f1-race-winner-predictor</pre>
+<button id="copyCite">Copy citation</button>
+</div>
+</div>
+</section>
+
+<section class="band" id="refs">
+<div class="wrap">
+<h2>References</h2>
+<ol class="refs">
+<li>Schaefer, P. FastF1: Python package for Formula 1 data. <a href="https://docs.fastf1.dev/">docs.fastf1.dev</a></li>
+<li>Jolpica F1 API, the community successor to the Ergast API. <a href="https://github.com/jolpica/jolpica-f1">github.com/jolpica/jolpica-f1</a></li>
+<li>Pedregosa, F. et al. (2011). Scikit-learn: Machine Learning in Python. JMLR 12, 2825–2830. <a href="https://jmlr.org/papers/v12/pedregosa11a.html">jmlr.org</a></li>
+<li>Open-Meteo historical weather API (used for the weather ablation). <a href="https://open-meteo.com/">open-meteo.com</a></li>
+<li>McKinney, W. (2010). Data Structures for Statistical Computing in Python. Proc. SciPy. <a href="https://pandas.pydata.org/">pandas.pydata.org</a></li>
+</ol>
+</div>
+</section>
+
+<footer class="band"><div class="wrap">An independent student project, not affiliated with Formula 1. Data: Jolpica/Ergast via FastF1. For fun and learning, not betting advice.</div></footer>
+
+<script src="prediction.js"></script>
+<script>
+{
+const FALLBACK={race:{name:"Abu Dhabi Grand Prix",season:2026,round:23,date:"2026-12-06"},mode:"pre",updated:"2026-12-02",ranked:[["VER","Red Bull",0.3245],["ANT","Mercedes",0.2919],["NOR","McLaren",0.1279],["RUS","Mercedes",0.061],["PIA","McLaren",0.0464]],grid:null,names:{VER:"Max Verstappen",ANT:"Andrea Kimi Antonelli",NOR:"Lando Norris",RUS:"George Russell",PIA:"Oscar Piastri"},backtest:{season:2026,n:22,pre:7,post:15,pole:15},pole_rate:0.8195,track_races:4,model:{mean:[10.7139,4.953,0.1323,54.2166,9.873,10.4416,10.7136,0.0491,0.0257],scale:[4.4241,5.9572,0.1283,79.3454,10.8939,4.7764,5.9119,0.2161,0.1184],coef:[0.4391,1.0473,-0.2427,0.2253,0.1887,-0.0741,-1.2408,0.2381,0.1963],b:-5.418},drivers:[["VER","Red Bull",2.2,19,0,296,24.8,2.25],["ANT","Mercedes",2.8,17.4,0,396,26.2,15],["NOR","McLaren",3.6,14.6,0.1,241,23.4,3.75],["RUS","Mercedes",5.8,8.8,0,248,26.2,4.5],["PIA","McLaren",6.4,8.8,0,161,23.4,6]]};
+const P=(window.PREDICTION&&window.PREDICTION.drivers)?window.PREDICTION:FALLBACK;
+const M=P.model;
+const NAMES=Object.assign({ANT:"Andrea Kimi Antonelli",RUS:"George Russell",PIA:"Oscar Piastri",VER:"Max Verstappen",NOR:"Lando Norris",HAM:"Lewis Hamilton",LEC:"Charles Leclerc",GAS:"Pierre Gasly"},P.names||{});
+const nm=c=>NAMES[c]||c;
+const esc=t=>String(t).replace(/[&<>"']/g,ch=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[ch]));
+const D=P.drivers;
+const byCode=Object.fromEntries(D.map(d=>[d[0],d]));
+const pct=v=>(v*100).toFixed(v<0.01?1:0)+"%";
+const R0=P.race,BT=P.backtest;
+document.getElementById("lTitle").textContent=`Latest prediction: ${R0.season} ${R0.name}`;
+document.getElementById("lMeta").textContent=`Round ${R0.round} · race day ${R0.date} · ${P.mode==="post"?"after qualifying":"before qualifying"} · updated ${P.updated}`;
+const rk=P.ranked.slice(0,10),rmx=rk[0][2];
+document.getElementById("lBars").innerHTML=rk.map((r,i)=>`<div class="hrow${i===0?" me":""}"><span>${esc(nm(r[0]))}</span><div class="bar"><i style="width:${(r[2]/rmx*100).toFixed(1)}%"></i></div><span class="v">${pct(r[2])}</span></div>`).join("");
+document.getElementById("lMode").textContent=`Predicted winner · ${P.mode==="post"?"after":"before"} qualifying`;
+document.getElementById("lName").textContent=nm(rk[0][0]);
+document.getElementById("lTeam").textContent=rk[0][1];
+document.getElementById("lPct").textContent=pct(rk[0][2]);
+document.getElementById("lPole").textContent=`Pole sitters win ${Math.round(P.pole_rate*100)}% here (blended, ${P.track_races} past races)`;
+document.getElementById("lBack").textContent=`Backtest on ${BT.season}: ${BT.pre}/${BT.n} winners before qualifying, ${BT.post}/${BT.n} after, ${BT.pole}/${BT.n} by just picking pole.`;
+document.getElementById("sTitle").textContent=`Try it: set the ${R0.name.replace(" Grand Prix"," GP")} grid and watch the odds move`;
+const FORM=[...D].sort((a,b)=>b[3]-a[3]||a[2]-b[2]).map(d=>d[0]);
+const CHAMP=[...D].sort((a,b)=>b[5]-a[5]).map(d=>d[0]);
+const REAL=(P.grid||[]).filter(c=>byCode[c]);
+const onPole=c=>[c,...FORM.filter(x=>x!==c)];
+const presets={};
+if(REAL.length)presets.pReal=["Real qualifying grid",()=>[...REAL,...FORM.filter(c=>!REAL.includes(c))]];
+presets.pForm=["Grid by form",()=>[...FORM]];
+presets.pChamp=["Grid by championship",()=>[...CHAMP]];
+P.ranked.slice(0,3).forEach((r,i)=>{presets["pTop"+i]=[nm(r[0]).split(" ").pop()+" on pole",()=>onPole(r[0])]});
+const pids=Object.keys(presets);
+document.getElementById("presets").innerHTML=pids.map((id,i)=>`<button id="${id}" aria-pressed="${i===0}">${esc(presets[id][0])}</button>`).join("");
+let order=presets[pids[0]][1]();
+const tower=document.getElementById("tower");
+const odds=()=>{const s=order.map((c,i)=>{const d=byCode[c],g=i+1,fp=g===1?1:0;const x=[d[2],d[3],d[4],d[5],d[6],d[7],g,fp,fp*P.pole_rate];let z=M.b;x.forEach((v,k)=>{z+=M.coef[k]*(v-M.mean[k])/M.scale[k]});return 1/(1+Math.exp(-z))});const t=s.reduce((a,b)=>a+b,0);return s.map(v=>v/t)};
+const render=()=>{const p=odds(),mx=Math.max(...p),top=p.indexOf(mx);tower.innerHTML=order.map((c,i)=>{const d=byCode[c];return `<div class="row${i===0?" p1":""}${i===top?" top1":""}"><div class="pos">${i+1}</div><div class="who"><b>${esc(c)}</b><span>${esc(d[1])}</span></div><div class="bar"><i style="width:${(p[i]/mx*100).toFixed(1)}%"></i></div><div class="pct">${pct(p[i])}</div><div class="mv"><button data-i="${i}" data-d="-1" aria-label="Move ${esc(c)} up"${i===0?" disabled":""}>↑</button><button data-i="${i}" data-d="1" aria-label="Move ${esc(c)} down"${i===order.length-1?" disabled":""}>↓</button></div></div>`}).join("");const w=order[top];document.getElementById("wName").textContent=nm(w);document.getElementById("wTeam").textContent=byCode[w][1]+" · starts P"+(top+1);document.getElementById("wPct").textContent=(mx*100).toFixed(0)+"%";document.getElementById("wPole").textContent="Pole: "+nm(order[0]);};
+const setPressed=(ids,on)=>ids.forEach(id=>{const el=document.getElementById(id);if(el)el.setAttribute("aria-pressed",id===on?"true":"false")});
+pids.forEach(id=>document.getElementById(id).addEventListener("click",()=>{order=presets[id][1]();setPressed(pids,id);render()}));
+tower.addEventListener("click",e=>{const b=e.target.closest("button");if(!b)return;const i=+b.dataset.i,j=i+ +b.dataset.d;if(j<0||j>=order.length)return;[order[i],order[j]]=[order[j],order[i]];setPressed(pids,"");render();const nb=tower.querySelector(`button[data-i="${j}"][data-d="${b.dataset.d}"]`)||tower.querySelector(`button[data-i="${j}"]`);if(nb)nb.focus()});
+render();
+
+const W={pre:{"Avg points, last 5":1.569,"Avg finish, last 5":0.424,"Retirement rate":-0.229,"Season points":0.226,"Team points, last 5":0.188,"Track history":-0.019},post:{"Starting position":-1.316,"Avg points, last 5":1.163,"Avg finish, last 5":0.478,"Retirement rate":-0.273,"Season points":0.234,"Pole edge":0.207,"Starts on pole":0.155,"Team points, last 5":0.127,"Track history":-0.021}};
+const wEl=document.getElementById("weights");
+const drawW=k=>{const e=Object.entries(W[k]).sort((a,b)=>Math.abs(b[1])-Math.abs(a[1]));const mx=Math.max(...e.map(x=>Math.abs(x[1])));wEl.innerHTML=e.map(([n,v])=>`<div class="hrow${v>0?" me":""}"><span>${n}</span><div class="bar"><i style="width:${(Math.abs(v)/mx*100).toFixed(1)}%"></i></div><span class="v">${v>0?"+":"−"}${Math.abs(v).toFixed(2)}</span></div>`).join("");setPressed(["wPre","wPost"],k==="pre"?"wPre":"wPost")};
+document.getElementById("wPre").addEventListener("click",()=>drawW("pre"));
+document.getElementById("wPost").addEventListener("click",()=>drawW("post"));
+drawW("post");
+
+const G=[["P1",66],["P2",24],["P3",10],["P4",4],["P5–P6",4],["P7–P10",3],["P11+",3]];
+const gmx=66;
+document.getElementById("gridBars").innerHTML=G.map(([n,v],i)=>`<div class="hrow${i===0?" me":""}"><span>${n}</span><div class="bar"><i style="width:${(v/gmx*100).toFixed(1)}%"></i></div><span class="v">${v}</span></div>`).join("");
+
+const C=[["Zandvoort",5,5],["Suzuka",5,5],["Yas Marina",4,4],["Albert Park",4,5],["Interlagos",4,5],["Bahrain",4,4],["Marina Bay",4,5],["Monaco",4,5],["Montreal",3,5],["Red Bull Ring",3,5],["Mexico City",3,5],["Shanghai",3,3],["Baku",2,5],["Silverstone",2,5],["Las Vegas",2,4],["Jeddah",2,4],["Austin",2,5],["Barcelona",2,5],["Imola",2,3],["Spa",1,5],["Losail",1,4],["Miami",1,5],["Monza",1,5],["Hungaroring",1,5]].map(([n,w,r])=>[n,w/r,w,r]).sort((a,b)=>b[1]-a[1]||b[3]-a[3]);
+const sv=document.getElementById("circ");
+const drawC=()=>{const Wd=sv.clientWidth,H=sv.clientHeight,L=Wd<520?104:128,R=24,T=26,B=30,ih=(H-T-B)/C.length,x=v=>L+v*(Wd-L-R);let o="";[0,0.25,0.5,0.75,1].forEach(t=>{if(Wd<520&&(t===0.25||t===0.75))return;o+=`<line x1="${x(t)}" x2="${x(t)}" y1="${T-6}" y2="${H-B}" stroke="var(--line)"/><text x="${x(t)}" y="${H-10}" text-anchor="middle">${t*100}%</text>`});o+=`<line x1="${x(0.58)}" x2="${x(0.58)}" y1="${T-6}" y2="${H-B}" stroke="var(--soft)" stroke-dasharray="4 4"/><text x="${x(0.58)}" y="${T-10}" text-anchor="middle">all races 58%</text>`;C.forEach(([n,v,w,r],i)=>{const y=T+ih*(i+0.5),me=n==="Yas Marina";o+=`<line x1="${x(0)}" x2="${x(v)}" y1="${y}" y2="${y}" stroke="${me?"var(--red)":"var(--grey)"}" stroke-width="2"/><circle cx="${x(v)}" cy="${y}" r="${me?7:5}" fill="${me?"var(--red)":"var(--ink)"}"/><text x="${L-8}" y="${y+4}" text-anchor="end"${me?' font-weight="700"':""}>${n}</text>`});sv.innerHTML=o};
+const roC=new ResizeObserver(drawC);roC.observe(sv);
+
+const R=[[1,"Australia","RUS","RUS","VER","RUS"],[2,"China","ANT","ANT","VER","ANT"],[3,"Japan","ANT","ANT","RUS","ANT"],[4,"Miami","ANT","ANT","ANT","ANT"],[5,"Canada","ANT","RUS","ANT","RUS"],[6,"Monaco","ANT","ANT","ANT","ANT"],[7,"Barcelona","HAM","RUS","ANT","ANT"],[8,"Austria","RUS","RUS","ANT","RUS"],[9,"Britain","LEC","ANT","ANT","ANT"],[10,"Belgium","ANT","ANT","HAM","ANT"],[11,"Hungary","NOR","NOR","HAM","NOR"],[12,"Netherlands","NOR","NOR","HAM","NOR"],[13,"Italy","ANT","GAS","ANT","RUS"],[14,"Spain","ANT","NOR","ANT","NOR"],[15,"Azerbaijan","RUS","RUS","ANT","RUS"],[16,"Bahrain in Malaysia","VER","VER","ANT","VER"],[17,"Singapore","VER","VER","ANT","VER"],[18,"United States","ANT","ANT","ANT","ANT"],[19,"Mexico City","VER","HAM","ANT","HAM"],[20,"Brazil","NOR","NOR","VER","ANT"],[21,"Las Vegas","VER","VER","VER","VER"],[22,"Qatar","ANT","RUS","VER","ANT"]];
+let mode="post",sel=21;
+const strip=document.getElementById("strip"),det=document.getElementById("detail");
+const pick=r=>mode==="pre"?r[4]:mode==="post"?r[5]:r[3];
+const drawS=()=>{strip.innerHTML=R.map((r,i)=>`<button class="cell${pick(r)===r[2]?" hit":""}" data-i="${i}" aria-current="${i===sel}" aria-label="Round ${r[0]} ${r[1]}">R${r[0]}<em>${pick(r)}</em></button>`).join("");const r=R[sel],ok=pick(r)===r[2];det.innerHTML=`<h3>Round ${r[0]}: ${r[1]}</h3><div>Winner <b>${NAMES[r[2]]}</b> · pole ${NAMES[r[3]]}</div><div>Before quali picked <b>${r[4]}</b> · after quali picked <b>${r[5]}</b> · <span style="color:${ok?"var(--red)":"var(--soft)"};font-weight:700">${ok?"this predictor got it":"this predictor missed"}</span></div>`};
+strip.addEventListener("click",e=>{const b=e.target.closest(".cell");if(!b)return;sel=+b.dataset.i;drawS()});
+[["mPre","pre"],["mPost","post"],["mPole","pole"]].forEach(([id,m])=>document.getElementById(id).addEventListener("click",()=>{mode=m;setPressed(["mPre","mPost","mPole"],id);drawS()}));
+drawS();
+
+const copy=(btn,src)=>document.getElementById(btn).addEventListener("click",async e=>{try{await navigator.clipboard.writeText(document.getElementById(src).textContent);e.target.textContent="Copied"}catch(err){e.target.textContent="Select and copy the text above"}});
+copy("copyCode","code");copy("copyCite","cite");
+}
+</script>
+</body>
+</html>
