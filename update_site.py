@@ -4,24 +4,11 @@ Step: save the latest prediction for the website (GitHub Pages).
 This is a separate step. It does NOT change f1_predictor.py, it borrows its
 functions (same folder), runs the same prediction, and writes:
  
-    docs/prediction.js   the latest prediction, read by docs/index.html
- 
-docs/index.html is the interactive paper. It shows whatever is in
-prediction.js, so after every run + git push the website shows the new
-winner, the race name, and a grid simulator for that race.
- 
-Run it:
-    python update_site.py                          next race on the calendar
-    python update_site.py --season 2027 --round 1  a specific race
-Then:
-    git add docs
-    git commit -m "Update prediction"
-    git push
 """
  
 import argparse
 import json
-from datetime import datetime
+from datetime import datetime, timezone
 from pathlib import Path
  
 from fastf1.ergast import Ergast
@@ -29,6 +16,21 @@ from fastf1.ergast import Ergast
 import f1_predictor as f1
  
 DOCS_DIR = Path("docs")
+ 
+ 
+def race_start(ergast, race):
+    # Lights-out time in UTC, for the countdown on the website.
+    # Returns None if the calendar doesn't have a start time yet.
+    try:
+        cal = ergast.get_race_schedule(season=race["season"])
+        row = cal[cal["round"] == race["round"]].iloc[0]
+        hhmm = str(row["raceTime"])[:5]          # e.g. "13:00"
+        if len(hhmm) < 5 or hhmm[2] != ":":
+            return None
+        return f"{race['date']}T{hhmm}:00+00:00"
+    except Exception as e:
+        print(f"  no race start time ({e})")
+        return None
  
  
 def run_prediction(season=None, rnd=None):
@@ -78,9 +80,11 @@ def run_prediction(season=None, rnd=None):
  
     return {
         "race": {"name": race["name"], "season": race["season"], "round": race["round"],
-                 "date": str(race["date"]), "circuit": race["circuit"]},
+                 "date": str(race["date"]), "circuit": race["circuit"],
+                 "start": race_start(ergast, race)},
         "mode": "post" if after else "pre",
-        "updated": datetime.now().strftime("%Y-%m-%d %H:%M"),
+        # Saved in UTC; the website shows it in each visitor's own time zone
+        "updated": datetime.now(timezone.utc).isoformat(timespec="minutes"),
         "ranked": [[r["driverCode"], r["constructorName"], round(float(r["win_chance"]), 4)]
                    for _, r in ranked.iterrows()],
         "grid": grid,

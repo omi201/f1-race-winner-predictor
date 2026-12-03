@@ -67,6 +67,11 @@ button[aria-pressed=true]{background:var(--ink);color:var(--bg);border-color:var
 .winner .nm{font:900 clamp(28px,4vw,40px)/1.05 "Titillium Web",sans-serif;margin:6px 0}
 .winner .ch{font:900 clamp(44px,7vw,72px)/1 "Titillium Web",sans-serif;color:#ff3b30}
 .note{font-size:14px;color:var(--soft)}
+.clock{display:grid;grid-template-columns:repeat(auto-fit,minmax(13em,1fr));gap:1px;background:var(--line);border:1px solid var(--line);border-radius:8px;overflow:hidden;margin:6px 0 22px}
+.clock>div{background:var(--bg);padding:14px 18px}
+.clock small{display:block;font-size:14px;color:var(--soft)}
+.clock b{display:block;font:700 clamp(24px,3.4vw,34px)/1.15 "Titillium Web",sans-serif;font-variant-numeric:tabular-nums;white-space:nowrap}
+.clock .cd b{color:var(--red)}
 .strip{display:grid;grid-template-columns:repeat(22,minmax(0,1fr));gap:4px;margin:16px 0 8px}
 @media(max-width:700px){.strip{grid-template-columns:repeat(11,minmax(0,1fr))}}
 .cell{border:0;padding:6px 0;min-height:64px;border-radius:5px;background:var(--panel);display:flex;flex-direction:column;align-items:center;justify-content:center;font:700 13px "Titillium Web",sans-serif;color:var(--soft)}
@@ -128,6 +133,11 @@ footer{border-top:6px solid var(--red);background:#15151e;color:#b8b8c4;font-siz
 <div class="wrap">
 <h2 id="lTitle">Latest prediction</h2>
 <p class="note" id="lMeta"></p>
+<div class="clock" aria-live="off">
+<div class="cd"><small id="cdLabel">Lights out in</small><b id="cdVal">-</b></div>
+<div><small id="nowLabel">Your time</small><b id="nowVal">-</b></div>
+<div><small>Race start, your time</small><b id="startVal" style="font-size:clamp(18px,2.4vw,24px)">-</b></div>
+</div>
 <div class="sim">
 <div><div id="lBars"></div><p class="note" id="lBack" style="margin-top:12px"></p></div>
 <div class="result">
@@ -351,9 +361,17 @@ const esc=t=>String(t).replace(/[&<>"']/g,ch=>({"&":"&amp;","<":"&lt;",">":"&gt;
 const D=P.drivers;
 const byCode=Object.fromEntries(D.map(d=>[d[0],d]));
 const pct=v=>(v*100).toFixed(v<0.01?1:0)+"%";
+const when=u=>{const d=new Date(u);return isNaN(d)?u:d.toLocaleString(undefined,{dateStyle:"medium",timeStyle:"short"})};
 const R0=P.race,BT=P.backtest;
 document.getElementById("lTitle").textContent=`Latest prediction: ${R0.season} ${R0.name}`;
-document.getElementById("lMeta").textContent=`Round ${R0.round} · race day ${R0.date} · ${P.mode==="post"?"after qualifying":"before qualifying"} · updated ${P.updated}`;
+document.getElementById("lMeta").textContent=`Round ${R0.round} · race day ${R0.date} · ${P.mode==="post"?"after qualifying":"before qualifying"} · updated ${when(P.updated)}`;
+const START=R0.start?new Date(R0.start):null,TZ=(()=>{try{return Intl.DateTimeFormat().resolvedOptions().timeZone||""}catch(e){return ""}})();
+const two=n=>String(n).padStart(2,"0");
+const startEl=document.getElementById("startVal"),cdEl=document.getElementById("cdVal"),cdLab=document.getElementById("cdLabel"),nowEl=document.getElementById("nowVal");
+document.getElementById("nowLabel").textContent=TZ?"Your time ("+TZ.split("/").pop().replace(/_/g," ")+")":"Your time";
+startEl.textContent=START&&!isNaN(START)?START.toLocaleString(undefined,{weekday:"short",month:"short",day:"numeric",hour:"numeric",minute:"2-digit"}):"Time not published yet";
+const tick=()=>{const now=new Date();nowEl.textContent=now.toLocaleTimeString(undefined,{hour:"numeric",minute:"2-digit",second:"2-digit"});if(!START||isNaN(START)){cdEl.textContent=R0.date;cdLab.textContent="Race day";return}let ms=START-now;if(ms>0){const d=Math.floor(ms/864e5),h=Math.floor(ms/36e5)%24,m=Math.floor(ms/6e4)%60,s=Math.floor(ms/1e3)%60;cdLab.textContent="Lights out in";cdEl.textContent=(d?d+"d ":"")+two(h)+"h "+two(m)+"m "+two(s)+"s"}else if(ms>-2*36e5){cdLab.textContent="Status";cdEl.textContent="Race is on 🏁"}else{cdLab.textContent="Status";cdEl.textContent="Race finished"}};
+tick();const clockTimer=setInterval(tick,1000);
 const rk=P.ranked.slice(0,10),rmx=rk[0][2];
 document.getElementById("lBars").innerHTML=rk.map((r,i)=>`<div class="hrow${i===0?" me":""}"><span>${esc(nm(r[0]))}</span><div class="bar"><i style="width:${(r[2]/rmx*100).toFixed(1)}%"></i></div><span class="v">${pct(r[2])}</span></div>`).join("");
 document.getElementById("lMode").textContent=`Predicted winner · ${P.mode==="post"?"after":"before"} qualifying`;

@@ -3,7 +3,6 @@
 #   Thursday 12:00 UTC  = before-qualifying pick for the race week
 #   Saturday 12:00 UTC  = after qualifying for most European / Middle East races
 #   Saturday 23:30 UTC  = after qualifying for races in the Americas
-# You can also run it any time: GitHub > Actions > Update prediction > Run workflow
  
 name: Update prediction
  
