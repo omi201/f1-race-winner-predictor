@@ -153,6 +153,12 @@ def main():
         print(f"{e} Keeping the last prediction and adding its result.")
 
     result = race_result(Ergast(), pred["race"])
+    saved = load_saved()
+    same_race = saved and [saved["race"]["season"], saved["race"]["round"]] == \
+        [pred["race"]["season"], pred["race"]["round"]]
+    if not result and same_race:
+        # API hasn't published the result yet, so keep the one already on the site
+        result = saved.get("result")
     if result:
         pred["result"] = result
         print(f"Race result: {pred['names'].get(result['winner'], result['winner'])} won")
