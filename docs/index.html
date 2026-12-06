@@ -379,6 +379,7 @@ document.getElementById("lName").textContent=nm(rk[0][0]);
 document.getElementById("lTeam").textContent=rk[0][1];
 document.getElementById("lPct").textContent=pct(rk[0][2]);
 document.getElementById("lPole").textContent=`Pole sitters win ${Math.round(P.pole_rate*100)}% here (blended, ${P.track_races} past races)`;
+if(P.result&&P.result.winner){const W=P.result.winner,pick=rk[0],wr=P.ranked.find(r=>r[0]===W);document.getElementById("lTitle").textContent=`Result: ${R0.season} ${R0.name}`;document.getElementById("lMode").textContent="🏁 Race winner";document.getElementById("lName").textContent=nm(W);document.getElementById("lTeam").textContent=wr?wr[1]:"";document.getElementById("lPct").textContent="P1";document.getElementById("lPole").textContent=(W===pick[0]?"The model called it ✅ ":`Model's pick was ${nm(pick[0])} (${pct(pick[2])}). `)+(wr?`It gave ${nm(W).split(" ").pop()} ${pct(wr[2])}. `:"")+"Podium: "+P.result.podium.map(c=>nm(c).split(" ").pop()).join(", ");document.querySelectorAll("#lBars .hrow").forEach((el,i)=>{if(rk[i][0]===W)el.firstElementChild.textContent+=" 🏁"})}
 document.getElementById("lBack").textContent=`Backtest on ${BT.season}: ${BT.pre}/${BT.n} winners before qualifying, ${BT.post}/${BT.n} after, ${BT.pole}/${BT.n} by just picking pole.`;
 document.getElementById("sTitle").textContent=`Try it: set the ${R0.name.replace(" Grand Prix"," GP")} grid and watch the odds move`;
 const FORM=[...D].sort((a,b)=>b[3]-a[3]||a[2]-b[2]).map(d=>d[0]);

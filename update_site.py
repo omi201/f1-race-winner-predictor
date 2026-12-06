@@ -33,6 +33,28 @@ def race_start(ergast, race):
         return None
  
  
+def race_result(ergast, race):
+    # Top 3 from the official results, or None if the race isn't published yet.
+    try:
+        res = ergast.get_race_results(season=race["season"], round=race["round"]).content
+        if not res or res[0].empty:
+            return None
+        podium = res[0].sort_values("position")["driverCode"].head(3).tolist()
+        return {"winner": podium[0], "podium": podium}
+    except Exception as e:
+        print(f"  no race result yet ({e})")
+        return None
+
+
+def load_saved():
+    # The prediction already on the website, as a dict (None if there isn't one).
+    path = DOCS_DIR / "prediction.js"
+    if not path.exists():
+        return None
+    text = path.read_text(encoding="utf-8").split("=", 1)[1].strip().rstrip(";")
+    return json.loads(text)
+
+
 def run_prediction(season=None, rnd=None):
     ergast = Ergast()
     race = f1.find_race(ergast, season, rnd)
@@ -120,7 +142,20 @@ def main():
     if args.round and not args.season:
         parser.error("--round needs --season too")
  
-    pred = run_prediction(args.season, args.round)
+    try:
+        pred = run_prediction(args.season, args.round)
+    except SystemExit as e:
+        # Off-season: next year's calendar isn't out yet. Keep the last
+        # prediction on the site and add how that race actually finished.
+        pred = None if args.season else load_saved()
+        if pred is None:
+            raise
+        print(f"{e} Keeping the last prediction and adding its result.")
+
+    result = race_result(Ergast(), pred["race"])
+    if result:
+        pred["result"] = result
+        print(f"Race result: {pred['names'].get(result['winner'], result['winner'])} won")
     path = save_for_site(pred)
     top = pred["ranked"][0]
     print(f"\nPredicted winner: {pred['names'].get(top[0], top[0])} ({top[2]:.0%}), "

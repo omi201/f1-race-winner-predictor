@@ -1,7 +1,8 @@
 # Runs the predictor on GitHub's computers and updates the website.
 # Times are UTC (Toronto is UTC-5):
 #   Thursday 12:00 UTC  = before-qualifying pick for the race week
-#   Saturday 12:00 UTC  = after qualifying for most European / Middle East races
+#   Saturday 18:00 UTC  = after qualifying for most European / Middle East races
+#   Monday   12:00 UTC  = adds the real race result once it's published
 #   Saturday 23:30 UTC  = after qualifying for races in the Americas
  
 name: Update prediction
@@ -9,8 +10,9 @@ name: Update prediction
 on:
   schedule:
     - cron: "0 12 * * 4"
-    - cron: "0 12 * * 6"
+    - cron: "0 18 * * 6"
     - cron: "30 23 * * 6"
+    - cron: "0 12 * * 1"
   workflow_dispatch:
  
 permissions:

@@ -65,9 +65,9 @@ Qualifying already captures most of what these add.
 
 **Before qualifying:** 🥇 VER (Red Bull) 32% · 🥈 ANT (Mercedes) 29% · 🥉 NOR (McLaren) 13%
 
-**After qualifying:** _to be updated on Saturday, Dec 5_
+**After qualifying:** 🥇 HAD (Red Bull) 33% · 🥈 ANT (Mercedes) 26% · 🥉 VER (Red Bull) 21%
 
-**Actual result:** _Sunday, Dec 6_
+**Actual result:** 🏁 **Max Verstappen (Red Bull) won**, passing Piastri on the second-to-last lap. Piastri was 2nd and Antonelli 3rd. The before-qualifying pick was right. After qualifying, the model went with pole sitter Hadjar, who didn't win, and had Verstappen 3rd at 21%.
 
 ## Run it yourself
 
